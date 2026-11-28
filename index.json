@@ -1,7 +1,11 @@
 {
   "cronici": [
-    "cronici/2026-11-28-video-levante-racing.json",
     "cronici/2026-11-28-video-betis-rayo.json",
+    "cronici/2026-11-28-video-levante-racing.json",
+    "cronici/2026-11-28-stire-ratiu-rayo-betis-cartuja-integralist.json",
+    "cronici/2026-11-28-stire-cordea-patronul-nu-minte-voluntari.json",
+    "cronici/2026-11-28-stire-sumudica-jucatorii-m-au-facut-sa-raman-voluntari.json",
+    "cronici/2026-11-28-stire-gustavo-varela-nu-ma-gandesc-la-ce-va-veni-malen.json",
     "cronici/2026-11-28-poveste-jucator-zsolt-muzsnay.json",
     "cronici/2026-11-28-stire-florentin-petre-gnahore-trebuia-inteles.json",
     "cronici/2026-11-28-stire-ucar-hagi-sistem-patru-fundasi-arbitru.json",
@@ -197,9 +201,7 @@
     "cronici/2026-11-26-stire-ivanovici-editorial-brighton-craiova-targul-de-craciun.json",
     "cronici/2026-11-26-stire-hurzeler-laurentiu-popescu-portar-grozav.json",
     "cronici/2026-11-26-stire-cicaldau-brighton-calificare-de-ce-nu.json",
-    "cronici/2026-11-26-stire-dragomir-nsimba-popescu-premier-league-hagi.json",
-    "cronici/2026-11-26-stire-sandoi-brighton-niciun-remarcat-craiova.json",
-    "cronici/2026-11-26-stire-mutu-brighton-craiova-nu-a-avut-ce-sa-invete.json"
+    "cronici/2026-11-26-stire-dragomir-nsimba-popescu-premier-league-hagi.json"
   ],
   "actualizate": [
     "cronici/2026-11-27-stire-corbu-ferencvaros-celje-nu-avem-scuze.json",
