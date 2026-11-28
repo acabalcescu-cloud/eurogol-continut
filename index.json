@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-28-poveste-jucator-ionut-lupescu.json",
     "cronici/2026-11-28-stire-iordanescu-debut-watford-derby-0-0.json",
     "cronici/2026-11-28-stire-florin-maxim-corvinul-farul-prima-repriza-nu-am-fost-noi.json",
     "cronici/2026-11-28-stire-sabau-farul-apatici-corvinul-play-off.json",
@@ -198,8 +199,7 @@
     "cronici/2026-11-27-stire-spalletti-massara-juventus-omonia-ekhator.json",
     "cronici/2026-11-26-stire-amorim-milan-olympiacos-ne-schimba-viitorul.json",
     "cronici/2026-11-26-stire-vochin-note-brighton-craiova-doar-popescu.json",
-    "cronici/2026-11-26-stire-besiktas-beer-sheva-batumi-meci-oprit.json",
-    "cronici/2026-11-26-stire-dragomir-pafos-midtjylland-83-minute.json"
+    "cronici/2026-11-26-stire-besiktas-beer-sheva-batumi-meci-oprit.json"
   ],
   "actualizate": [
     "cronici/2026-11-28-stire-cordea-patronul-nu-minte-voluntari.json",
