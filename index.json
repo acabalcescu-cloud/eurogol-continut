@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-11-28-stire-libertadores-centenario-amsterdam-colombes.json",
+    "cronici/2026-11-27-stire-musiala-recidiva-ruptura-musculara.json",
+    "cronici/2026-11-28-stire-tmw-dragusin-protejatul-lui-paratici.json",
+    "cronici/2026-11-28-stire-dinamo-slatina-cazare-craiova.json",
+    "cronici/2026-11-28-stire-mm-stoica-dinamo-nu-e-criza-podium.json",
+    "cronici/2026-11-28-stire-barcauan-hagi-niciunul-nu-e-bun.json",
     "cronici/2026-11-28-stire-filia-respect-pe-teren-superliga-onu.json",
     "cronici/2026-11-28-stire-pancu-dor-meci-european-giulesti.json",
     "cronici/2026-11-28-stire-pancu-contracte-expira-un-loz.json",
@@ -193,13 +199,7 @@
     "cronici/2026-11-26-stire-pavel-badea-mari-cu-cei-mici-mici-cu-cei-mari.json",
     "cronici/2026-11-26-stire-ilie-dumitrescu-brighton-cel-mai-dificil-adversar.json",
     "cronici/2026-11-26-stire-alexandru-barbu-editorial-craiova-fotbal-inapoiat.json",
-    "cronici/2026-11-26-stire-berceanu-editorial-brighton-craiova-prastia.json",
-    "cronici/2026-11-26-stire-analiza-fanatik-romani-in-anglia-29-infrangeri.json",
-    "cronici/2026-11-26-stire-marica-fcsb-aroganti-ambitioneaza-adversarii.json",
-    "cronici/2026-11-26-stire-mm-stoica-iordanescu-watford-nu-are-handicap.json",
-    "cronici/2026-11-26-stire-balaj-screciu-rosu-brighton-atac-cu-talpa.json",
-    "cronici/2026-11-26-stire-badea-craiova-brighton-lupta-de-supravietuire.json",
-    "cronici/2026-11-26-stire-carlos-augusto-prelungire-inter-2031.json"
+    "cronici/2026-11-26-stire-berceanu-editorial-brighton-craiova-prastia.json"
   ],
   "actualizate": [
     "cronici/2026-11-27-stire-werder-gladbach-3-3-fullkrug-honorat.json",
