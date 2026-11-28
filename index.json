@@ -1,5 +1,7 @@
 {
   "cronici": [
+    "cronici/2026-11-28-video-poli-timisoara-bihor.json",
+    "cronici/2026-11-28-video-voluntari-cfr-cluj.json",
     "cronici/2026-11-28-video-betis-rayo.json",
     "cronici/2026-11-28-video-levante-racing.json",
     "cronici/2026-11-28-stire-ratiu-rayo-betis-cartuja-integralist.json",
@@ -197,11 +199,7 @@
     "cronici/2026-11-26-stire-tanase-omonia-juventus-scos-la-pauza.json",
     "cronici/2026-11-26-stire-florucz-union-lech-penalty-ratat-gol.json",
     "cronici/2026-11-26-stire-kadioglu-brighton-craiova-lucescu-foarte-trist.json",
-    "cronici/2026-11-26-stire-prunea-brighton-craiova-au-scapat-ieftin.json",
-    "cronici/2026-11-26-stire-ivanovici-editorial-brighton-craiova-targul-de-craciun.json",
-    "cronici/2026-11-26-stire-hurzeler-laurentiu-popescu-portar-grozav.json",
-    "cronici/2026-11-26-stire-cicaldau-brighton-calificare-de-ce-nu.json",
-    "cronici/2026-11-26-stire-dragomir-nsimba-popescu-premier-league-hagi.json"
+    "cronici/2026-11-26-stire-prunea-brighton-craiova-au-scapat-ieftin.json"
   ],
   "actualizate": [
     "cronici/2026-11-28-stire-cordea-patronul-nu-minte-voluntari.json",
