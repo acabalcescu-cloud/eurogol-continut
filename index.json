@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-28-poveste-jucator-marius-lacatus.json",
     "cronici/2026-11-28-stire-reghecampf-ofri-arad-schimbat-gradinescu.json",
     "cronici/2026-11-28-stire-becali-ofri-arad-echipa-a-doua.json",
     "cronici/2026-11-28-stire-becali-lista-iarna-cretu-miculescu-olaru.json",
@@ -198,8 +199,7 @@
     "cronici/2026-11-27-stire-janikian-corinthians-fara-saf-arena-un-miliard.json",
     "cronici/2026-11-27-stire-varga-cordea-eroare-octombrie-189000-euro.json",
     "cronici/2026-11-27-stire-balint-brighton-craiova-sens-unic-pe-interzis.json",
-    "cronici/2026-11-27-stire-marian-iancu-rotaru-craiova-nu-poate-vinde-nimic.json",
-    "cronici/2026-11-27-stire-brighton-craiova-cifre-123-km-658-pase.json"
+    "cronici/2026-11-27-stire-marian-iancu-rotaru-craiova-nu-poate-vinde-nimic.json"
   ],
   "actualizate": [
     "cronici/2026-11-28-stire-lazio-torino-1-2-gattuso-sase-puncte-inter.json",
