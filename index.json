@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-11-28-video-torino-lazio.json",
+    "cronici/2026-11-28-video-malaga-athletic.json",
+    "cronici/2026-11-28-video-elche-atletico.json",
     "cronici/2026-11-28-video-corvinul-farul.json",
     "cronici/2026-11-28-video-hamburg-bayern.json",
     "cronici/2026-11-28-stire-mm-stoica-u-cluj-nu-se-bate-la-titlu-chipciu.json",
@@ -196,14 +199,10 @@
     "cronici/2026-11-27-stire-nicoara-ead-drepturi-tv-cateva-zile.json",
     "cronici/2026-11-27-poveste-dinamo-2023-24.json",
     "cronici/2026-11-27-stire-mitran-editorial-craiova-nota-4-lectia-de-engleza.json",
-    "cronici/2026-11-27-stire-rotaru-brighton-baza-lancing-50-milioane.json",
-    "cronici/2026-11-27-stire-craiova-calcule-un-punct-play-off-conference.json",
-    "cronici/2026-11-27-stire-romania-u17-camerun-calcule-locul-trei.json",
-    "cronici/2026-11-27-stire-sapunaru-kirita-iordanescu-watford-groapa-cu-lei.json",
-    "cronici/2026-11-27-poveste-steaua-2022-23.json",
-    "cronici/2026-11-27-stire-dorival-rafinha-pleaca-sao-paulo.json"
+    "cronici/2026-11-27-stire-rotaru-brighton-baza-lancing-50-milioane.json"
   ],
   "actualizate": [
+    "cronici/2026-11-28-stire-lazio-torino-1-2-gattuso-sase-puncte-inter.json",
     "cronici/2026-11-28-stire-sabau-farul-apatici-corvinul-play-off.json",
     "cronici/2026-11-28-stire-cordea-patronul-nu-minte-voluntari.json",
     "cronici/2026-11-28-stire-sumudica-jucatorii-m-au-facut-sa-raman-voluntari.json",
