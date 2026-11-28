@@ -1,5 +1,7 @@
 {
   "cronici": [
+    "cronici/2026-11-28-video-hamburg-bayern.json",
+    "cronici/2026-11-28-video-corvinul-farul.json",
     "cronici/2026-11-28-stire-giovanni-becali-n-am-adus-niciodata-jucator-fcsb.json",
     "cronici/2026-11-28-stire-mm-stoica-boutoutaou-doar-craiova-rapid-salariu.json",
     "cronici/2026-11-28-stire-u-cluj-progresul-spartac-intrare-libera-1-decembrie.json",
@@ -197,9 +199,7 @@
     "cronici/2026-11-27-stire-sapunaru-kirita-iordanescu-watford-groapa-cu-lei.json",
     "cronici/2026-11-27-poveste-steaua-2022-23.json",
     "cronici/2026-11-27-stire-dorival-rafinha-pleaca-sao-paulo.json",
-    "cronici/2026-11-27-stire-corbu-ferencvaros-celje-nu-avem-scuze.json",
-    "cronici/2026-11-26-stire-debeljuh-kauno-zalgiris-riga-penalty.json",
-    "cronici/2026-11-26-stire-ingvar-jonsson-portar-islanda-euro-2016-a-murit.json"
+    "cronici/2026-11-27-stire-corbu-ferencvaros-celje-nu-avem-scuze.json"
   ],
   "actualizate": [
     "cronici/2026-11-28-stire-sabau-farul-apatici-corvinul-play-off.json",
