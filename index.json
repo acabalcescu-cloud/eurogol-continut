@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-29-poveste-jucator-florin-raducioiu.json",
     "cronici/2026-11-29-stire-alex-telles-botafogo-din-vina-noastra.json",
     "cronici/2026-11-29-stire-independiente-velez-penalty-semifinale-clausura.json",
     "cronici/2026-11-29-stire-janikian-ales-presedinte-corinthians.json",
@@ -198,10 +199,12 @@
     "cronici/2026-11-27-stire-gsp-analiza-tactica-brighton-craiova.json",
     "cronici/2026-11-27-stire-iftime-ortiz-doru-popa-escaldes.json",
     "cronici/2026-11-27-poveste-steaua-2023-24.json",
-    "cronici/2026-11-27-stire-reghecampf-cisotti-garita-revin-csikszereda.json",
-    "cronici/2026-11-27-stire-becali-decar-fcsb-3-milioane.json"
+    "cronici/2026-11-27-stire-reghecampf-cisotti-garita-revin-csikszereda.json"
   ],
   "actualizate": [
+    "cronici/2026-11-03-stire-raducioiu-revine-dinamo-cornel-dinu.json",
+    "cronici/2026-11-04-poveste-anul-1993.json",
+    "cronici/2026-11-03-poveste-romania-argentina-1994.json",
     "cronici/2026-11-04-poveste-anul-1990.json",
     "cronici/2026-11-03-poveste-craiova-1982-83.json",
     "cronici/2026-11-03-poveste-craiova-1979-80.json",
@@ -412,7 +415,6 @@
     "cronici/2026-11-12-poveste-rapid-1999.json",
     "cronici/2026-11-04-poveste-anul-1999.json",
     "cronici/2026-11-04-poveste-anul-1998.json",
-    "cronici/2026-11-04-poveste-anul-1993.json",
     "cronici/2026-11-03-poveste-craiova-1980-81.json",
     "cronici/2026-11-03-poveste-craiova-1990-91.json",
     "cronici/2026-11-03-stire-becali-lucescu-a-vrut-la-fcsb.json",
