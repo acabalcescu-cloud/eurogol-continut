@@ -1,5 +1,7 @@
 {
   "cronici": [
+    "cronici/2026-11-29-video-valencia-osasuna.json",
+    "cronici/2026-11-29-video-otelul-uta.json",
     "cronici/2026-11-29-poveste-jucator-stefan-preda.json",
     "cronici/2026-11-29-stire-florentin-petre-terek-kadirov-prima-impartita.json",
     "cronici/2026-11-29-stire-sumudica-mitrita-fcsb-zero-la-suta-tradare.json",
@@ -197,9 +199,7 @@
     "cronici/2026-11-28-stire-hulk-pahar-maracana-23-de-ani.json",
     "cronici/2026-11-28-stire-estrela-amadora-acord-flamengo-ianis-stoica.json",
     "cronici/2026-11-27-stire-premier-league-drepturi-tv-wolves-inter.json",
-    "cronici/2026-11-27-stire-cfr-petrolul-judecata-frf-depunctare.json",
-    "cronici/2026-11-28-poveste-dinamo-2025-26.json",
-    "cronici/2026-11-27-stire-mihalcea-uta-i-am-pacalit-o-data.json"
+    "cronici/2026-11-27-stire-cfr-petrolul-judecata-frf-depunctare.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-1995.json",
