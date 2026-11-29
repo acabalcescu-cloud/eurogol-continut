@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-11-29-stire-barcauan-iordanescu-poarta-anglia-olaroiu.json",
+    "cronici/2026-11-29-stire-sima-cinci-goluri-angers-lens-2-5.json",
+    "cronici/2026-11-29-stire-abel-ferreira-cel-mai-bun-an-pescuit-sosa.json",
     "cronici/2026-11-29-poveste-jucator-rodion-camataru.json",
     "cronici/2026-11-29-stire-carlos-miguel-palmeiras-titlul-parintilor.json",
     "cronici/2026-11-29-stire-chivu-inter-genoa-echipa-de-batut.json",
@@ -196,10 +199,7 @@
     "cronici/2026-11-27-stire-palmeiras-finala-libertadores-campanie-chinuita-abel.json",
     "cronici/2026-11-27-stire-iordanescu-prima-conferinta-watford-timpul-inamic.json",
     "cronici/2026-11-27-stire-rotaru-stanciu-agentul-exclus-doar-u-cluj.json",
-    "cronici/2026-11-27-stire-rotaru-buget-30-milioane-champions-league.json",
-    "cronici/2026-11-27-stire-lovin-iordanescu-watford-stirea-finalului-de-an.json",
-    "cronici/2026-11-27-stire-mourinho-alaves-mbappe-bellingham-randament.json",
-    "cronici/2026-11-27-stire-cannavaro-20-ani-balonul-de-aur-zidane.json"
+    "cronici/2026-11-27-stire-rotaru-buget-30-milioane-champions-league.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-1990.json",
