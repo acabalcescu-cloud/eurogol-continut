@@ -1,5 +1,7 @@
 {
   "cronici": [
+    "cronici/2026-11-29-video-paderborn-schalke.json",
+    "cronici/2026-11-29-video-stuttgart-frankfurt.json",
     "cronici/2026-11-29-stire-prunea-cristea-radunovic-va-semna-fcsb.json",
     "cronici/2026-11-29-stire-nemzeti-sport-cornerele-csikszereda-fcsb.json",
     "cronici/2026-11-29-stire-firenzeviola-dragusin-rabdarea-pe-terminate-udinese.json",
@@ -197,11 +199,10 @@
     "cronici/2026-11-27-stire-ianis-hagi-gol-lovitura-libera-konyaspor.json",
     "cronici/2026-11-27-stire-mm-stoica-lukic-din-alt-film-u-cluj.json",
     "cronici/2026-11-27-stire-gardos-mironica-dragus-salariul-trebuie-sa-livrezi.json",
-    "cronici/2026-11-27-stire-uefa-ancheta-marseille-levski-besiktas-hapoel.json",
-    "cronici/2026-11-27-stire-bruno-fernandes-prelungire-manchester-united-2028.json",
-    "cronici/2026-11-27-stire-romania-u17-camerun-3-1-eliminata.json"
+    "cronici/2026-11-27-stire-uefa-ancheta-marseille-levski-besiktas-hapoel.json"
   ],
   "actualizate": [
+    "cronici/2026-11-28-stire-paderborn-schalke-8-1-marino-hat-trick.json",
     "cronici/2026-11-29-stire-florin-maxim-yeboah-produs-pentru-export.json",
     "cronici/2026-11-29-stire-sumudica-ofri-arad-jenant-solidaritatea-jucatorilor.json",
     "cronici/2026-11-02-poveste-sevilla-1986.json",
