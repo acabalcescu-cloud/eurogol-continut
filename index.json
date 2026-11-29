@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-11-29-video-freiburg-leipzig.json",
+    "cronici/2026-11-29-video-roma-monza.json",
+    "cronici/2026-11-29-video-sassuolo-napoli.json",
     "cronici/2026-11-29-video-udinese-fiorentina.json",
     "cronici/2026-11-29-video-deportivo-barcelona.json",
     "cronici/2026-11-29-stire-ionut-radu-celta-villarreal-mikautadze-cinci-etape.json",
@@ -196,14 +199,10 @@
     "cronici/2026-11-28-stire-apostu-becali-ramadan-irational.json",
     "cronici/2026-11-28-stire-puscas-ianis-hagi-dragus-salariu-alanyaspor.json",
     "cronici/2026-11-28-stire-puscas-lupu-iordanescu-watford-hurzeler-pipinsried.json",
-    "cronici/2026-11-28-stire-becali-atacant-olandez-verificati-la-sange.json",
-    "cronici/2026-11-27-stire-werder-gladbach-3-3-fullkrug-honorat.json",
-    "cronici/2026-11-28-stire-palmeiras-kombi-ilha-solteira-montevideo.json",
-    "cronici/2026-11-28-poveste-jucator-dorin-mateut.json",
-    "cronici/2026-11-28-stire-justin-stefan-raspuns-rotaru-guvernanta-drepturi-tv.json",
-    "cronici/2026-11-28-stire-rotaru-al-hamlawi-cinci-milioane-bonus-palestina.json"
+    "cronici/2026-11-28-stire-becali-atacant-olandez-verificati-la-sange.json"
   ],
   "actualizate": [
+    "cronici/2026-11-29-stire-ionut-radu-celta-villarreal-mikautadze-cinci-etape.json",
     "cronici/2026-11-29-stire-raphinha-hat-trick-deportivo-barcelona-yamal-mbappe.json",
     "cronici/2026-11-29-stire-presa-italiana-dragusin-note-udinese-fiorentina.json",
     "cronici/2026-11-04-poveste-anul-2000.json",
