@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-29-poveste-jucator-stefan-preda.json",
     "cronici/2026-11-29-stire-florentin-petre-terek-kadirov-prima-impartita.json",
     "cronici/2026-11-29-stire-sumudica-mitrita-fcsb-zero-la-suta-tradare.json",
     "cronici/2026-11-29-stire-hagi-popescu-barcelona-127-de-ani.json",
@@ -198,10 +199,10 @@
     "cronici/2026-11-27-stire-premier-league-drepturi-tv-wolves-inter.json",
     "cronici/2026-11-27-stire-cfr-petrolul-judecata-frf-depunctare.json",
     "cronici/2026-11-28-poveste-dinamo-2025-26.json",
-    "cronici/2026-11-27-stire-mihalcea-uta-i-am-pacalit-o-data.json",
-    "cronici/2026-11-27-stire-rotaru-lpf-polonia-120-milioane-viziune.json"
+    "cronici/2026-11-27-stire-mihalcea-uta-i-am-pacalit-o-data.json"
   ],
   "actualizate": [
+    "cronici/2026-11-04-poveste-anul-1995.json",
     "cronici/2026-11-03-poveste-romania-argentina-1994.json",
     "cronici/2026-11-03-poveste-craiova-1990-91.json",
     "cronici/2026-11-28-stire-paderborn-schalke-8-1-marino-hat-trick.json",
@@ -438,7 +439,6 @@
     "cronici/2026-11-03-poveste-craiova-1980-81.json",
     "cronici/2026-11-03-stire-becali-lucescu-a-vrut-la-fcsb.json",
     "cronici/2026-11-06-poveste-anul-2015.json",
-    "cronici/2026-11-04-poveste-anul-1995.json",
     "cronici/2026-11-04-poveste-anul-1997.json",
     "cronici/2026-11-04-poveste-anul-1996.json",
     "cronici/2026-11-14-stire-portugalia-danemarca-1-4-prima-seara-fara-ronaldo.json",
