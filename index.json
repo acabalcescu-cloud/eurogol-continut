@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-11-29-stire-tite-botafogo-santos-decide-conducerea.json",
+    "cronici/2026-11-29-stire-joao-paulo-magalhaes-botafogo-ploaie-de-goluri-ratate.json",
+    "cronici/2026-11-29-stire-leo-coelho-botafogo-doar-noi-ne-putem-scoate.json",
+    "cronici/2026-11-29-stire-janikian-credibilitate-audit-100-de-zile.json",
     "cronici/2026-11-29-poveste-jucator-florin-raducioiu.json",
     "cronici/2026-11-29-stire-alex-telles-botafogo-din-vina-noastra.json",
     "cronici/2026-11-29-stire-independiente-velez-penalty-semifinale-clausura.json",
@@ -195,11 +199,7 @@
     "cronici/2026-11-27-stire-rotaru-nsimba-fcsb-medii-turbulente.json",
     "cronici/2026-11-27-stire-lovin-mm-stoica-fcsb-saturatie.json",
     "cronici/2026-11-27-stire-becali-nu-a-vazut-brighton-craiova.json",
-    "cronici/2026-11-27-stire-golazo-coeficient-romania-sub-andorra.json",
-    "cronici/2026-11-27-stire-gsp-analiza-tactica-brighton-craiova.json",
-    "cronici/2026-11-27-stire-iftime-ortiz-doru-popa-escaldes.json",
-    "cronici/2026-11-27-poveste-steaua-2023-24.json",
-    "cronici/2026-11-27-stire-reghecampf-cisotti-garita-revin-csikszereda.json"
+    "cronici/2026-11-27-stire-golazo-coeficient-romania-sub-andorra.json"
   ],
   "actualizate": [
     "cronici/2026-11-03-stire-raducioiu-revine-dinamo-cornel-dinu.json",
