@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-11-29-stire-angelescu-vulturar-nationala-craiova-dinamo.json",
+    "cronici/2026-11-29-stire-cosmescu-iftime-grozavu-botosani.json",
+    "cronici/2026-11-29-stire-stanciu-hagi-voi-veni-ionut-radu.json",
+    "cronici/2026-11-29-stire-razvan-marin-aek-paok-3-2-zini.json",
+    "cronici/2026-11-29-stire-dortmund-leverkusen-1-2-primul-esec.json",
+    "cronici/2026-11-29-stire-joe-hart-walcott-brooks-arsenal-city.json",
     "cronici/2026-11-29-poveste-jucator-daniel-prodan.json",
     "cronici/2026-11-29-stire-felip-ortiz-debut-0-5-nu-regret-un-antrenament.json",
     "cronici/2026-11-29-stire-pancu-fundasii-la-40-de-metri-uta-cupa.json",
@@ -193,13 +199,7 @@
     "cronici/2026-11-28-poveste-jucator-daniel-timofte.json",
     "cronici/2026-11-28-video-werder-gladbach.json",
     "cronici/2026-11-28-stire-becali-mitrita-prea-oltean.json",
-    "cronici/2026-11-28-stire-apostu-refuzat-presedinte-fcsb-demnitate.json",
-    "cronici/2026-11-28-stire-stelea-hagi-invat-la-varsta-asta.json",
-    "cronici/2026-11-28-stire-becali-lutu-singurul-om-de-incredere.json",
-    "cronici/2026-11-28-stire-dani-coman-arges-termen-2-decembrie-matos.json",
-    "cronici/2026-11-28-stire-ethan-mbappe-prelungire-lille-2029.json",
-    "cronici/2026-11-28-stire-bogdan-andone-luvambo-fara-strategie-cartonase.json",
-    "cronici/2026-11-28-stire-laszlo-balint-iordanescu-licenta-pro-portughezi.json"
+    "cronici/2026-11-28-stire-apostu-refuzat-presedinte-fcsb-demnitate.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-1995.json",
