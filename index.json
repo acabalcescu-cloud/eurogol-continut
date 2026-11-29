@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-11-29-stire-iordanescu-apel-romani-millwall-vicarage-road.json",
+    "cronici/2026-11-29-stire-mm-stoica-rapid-titlu-sub-nicio-forma-craiova.json",
+    "cronici/2026-11-29-stire-angelescu-stojilkovic-letal-12-goluri.json",
+    "cronici/2026-11-29-stire-tanase-omonia-presa-cipriota-dezamagire.json",
+    "cronici/2026-11-30-stire-racovitan-steaua-rosie-interes-fara-oferta.json",
+    "cronici/2026-11-29-stire-cassierra-amenintari-cu-moartea-atletico-mineiro.json",
     "cronici/2026-11-29-stire-alibec-autocar-benzinarie-farul-sabau.json",
     "cronici/2026-11-29-stire-mm-stoica-n-am-adus-niciun-jucator-ofri-arad.json",
     "cronici/2026-11-29-stire-mm-stoica-joao-paulo-stoian-pozitii-fcsb.json",
@@ -193,13 +199,7 @@
     "cronici/2026-11-28-stire-libertadores-centenario-amsterdam-colombes.json",
     "cronici/2026-11-27-stire-musiala-recidiva-ruptura-musculara.json",
     "cronici/2026-11-28-stire-tmw-dragusin-protejatul-lui-paratici.json",
-    "cronici/2026-11-28-stire-dinamo-slatina-cazare-craiova.json",
-    "cronici/2026-11-28-stire-mm-stoica-dinamo-nu-e-criza-podium.json",
-    "cronici/2026-11-28-stire-barcauan-hagi-niciunul-nu-e-bun.json",
-    "cronici/2026-11-28-stire-filia-respect-pe-teren-superliga-onu.json",
-    "cronici/2026-11-28-stire-pancu-dor-meci-european-giulesti.json",
-    "cronici/2026-11-28-stire-pancu-contracte-expira-un-loz.json",
-    "cronici/2026-11-28-stire-veron-libertadores-jucator-presedinte.json"
+    "cronici/2026-11-28-stire-dinamo-slatina-cazare-craiova.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-1995.json",
