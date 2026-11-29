@@ -1,5 +1,7 @@
 {
   "cronici": [
+    "cronici/2026-11-29-video-deportivo-barcelona.json",
+    "cronici/2026-11-29-video-udinese-fiorentina.json",
     "cronici/2026-11-29-stire-angelescu-boutoutaou-45000-extravaganta.json",
     "cronici/2026-11-29-stire-razvan-lucescu-al-sadd-al-wakrah-blestemata.json",
     "cronici/2026-11-29-stire-octavian-popescu-levadiakos-ofi-opt-meciuri-fara-gol.json",
@@ -197,9 +199,7 @@
     "cronici/2026-11-28-stire-rotaru-al-hamlawi-cinci-milioane-bonus-palestina.json",
     "cronici/2026-11-28-stire-sumudica-cfr-pana-pe-19-decembrie-strategie.json",
     "cronici/2026-11-28-stire-zavaleanu-cfr-biliboc-nu-vindem-cu-orice-pret.json",
-    "cronici/2026-11-28-stire-braglia-inter-chivu-va-pierde-titlul.json",
-    "cronici/2026-11-28-stire-dioszegi-sepsi-u-cluj-meci-pe-telefon.json",
-    "cronici/2026-11-28-video-venezia-bologna.json"
+    "cronici/2026-11-28-stire-braglia-inter-chivu-va-pierde-titlul.json"
   ],
   "actualizate": [
     "cronici/2026-11-29-stire-raphinha-hat-trick-deportivo-barcelona-yamal-mbappe.json",
