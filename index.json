@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-11-29-stire-alibec-autocar-benzinarie-farul-sabau.json",
+    "cronici/2026-11-29-stire-mm-stoica-n-am-adus-niciun-jucator-ofri-arad.json",
+    "cronici/2026-11-29-stire-mm-stoica-joao-paulo-stoian-pozitii-fcsb.json",
+    "cronici/2026-11-29-stire-como-juventus-3-0-kolo-muani-vicario-ultrasi.json",
+    "cronici/2026-11-30-stire-fabregas-como-nu-va-fi-niciodata-juventus.json",
+    "cronici/2026-11-29-stire-jardim-flamengo-subiect-inchis-lino-jucatorul-anului.json",
     "cronici/2026-11-29-stire-angelescu-vulturar-nationala-craiova-dinamo.json",
     "cronici/2026-11-29-stire-cosmescu-iftime-grozavu-botosani.json",
     "cronici/2026-11-29-stire-stanciu-hagi-voi-veni-ionut-radu.json",
@@ -193,13 +199,7 @@
     "cronici/2026-11-28-stire-filia-respect-pe-teren-superliga-onu.json",
     "cronici/2026-11-28-stire-pancu-dor-meci-european-giulesti.json",
     "cronici/2026-11-28-stire-pancu-contracte-expira-un-loz.json",
-    "cronici/2026-11-28-stire-veron-libertadores-jucator-presedinte.json",
-    "cronici/2026-11-28-stire-moldovan-imprumut-reziliat-revine-atletico.json",
-    "cronici/2026-11-28-stire-hamroun-retras-antrenor-licenta-b.json",
-    "cronici/2026-11-28-poveste-jucator-daniel-timofte.json",
-    "cronici/2026-11-28-video-werder-gladbach.json",
-    "cronici/2026-11-28-stire-becali-mitrita-prea-oltean.json",
-    "cronici/2026-11-28-stire-apostu-refuzat-presedinte-fcsb-demnitate.json"
+    "cronici/2026-11-28-stire-veron-libertadores-jucator-presedinte.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-1995.json",
