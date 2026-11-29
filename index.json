@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-29-poveste-jucator-ilie-dumitrescu.json",
     "cronici/2026-11-29-stire-suciu-fcsb-insolventa-sponsori-unguri.json",
     "cronici/2026-11-29-stire-mourinho-soto-grado-courtois-alaves.json",
     "cronici/2026-11-29-stire-puscas-garantii-bancare-insolvente-superliga.json",
@@ -198,14 +199,13 @@
     "cronici/2026-11-27-stire-suciu-csikszereda-neplatiti-fcsb-zilele-trec.json",
     "cronici/2026-11-27-stire-mm-stoica-brighton-craiova-box-un-punct.json",
     "cronici/2026-11-27-stire-fabricio-perez-estudiantes-finala-libertadores.json",
-    "cronici/2026-11-27-stire-brahim-diaz-prelungire-real-madrid-2031.json",
-    "cronici/2026-11-27-stire-rotaru-nsimba-fcsb-medii-turbulente.json"
+    "cronici/2026-11-27-stire-brahim-diaz-prelungire-real-madrid-2031.json"
   ],
   "actualizate": [
+    "cronici/2026-11-03-poveste-romania-argentina-1994.json",
     "cronici/2026-11-28-stire-real-madrid-alaves-1-2-huijsen-bellingham-mourinho.json",
     "cronici/2026-11-03-stire-raducioiu-revine-dinamo-cornel-dinu.json",
     "cronici/2026-11-04-poveste-anul-1993.json",
-    "cronici/2026-11-03-poveste-romania-argentina-1994.json",
     "cronici/2026-11-04-poveste-anul-1990.json",
     "cronici/2026-11-03-poveste-craiova-1982-83.json",
     "cronici/2026-11-03-poveste-craiova-1979-80.json",
