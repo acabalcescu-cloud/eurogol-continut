@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-11-29-stire-nuno-campos-infrastructura-guvern-antrenori-portughezi.json",
+    "cronici/2026-11-29-stire-beldeanu-dudu-georgescu-resita-dinamo.json",
+    "cronici/2026-11-29-stire-danut-lupu-u-cluj-sepsi-bergodi-plimbau.json",
+    "cronici/2026-11-29-stire-perica-neftchi-campion-uzbekistan.json",
+    "cronici/2026-11-28-stire-gattuso-nu-uit-incapabil-lazio-sarri.json",
+    "cronici/2026-11-29-stire-giay-flaco-lopez-argentinienii-palmeiras.json",
     "cronici/2026-11-29-poveste-jucator-florin-prunea.json",
     "cronici/2026-11-29-video-stuttgart-frankfurt.json",
     "cronici/2026-11-29-video-paderborn-schalke.json",
@@ -193,13 +199,7 @@
     "cronici/2026-11-27-stire-ricardo-sousa-petrolul-singurul-vinovat-sunt-eu.json",
     "cronici/2026-11-27-stire-dani-coman-luvambo-amenda-tudose.json",
     "cronici/2026-11-27-stire-garutti-jumatate-roman-arges.json",
-    "cronici/2026-11-27-stire-ilie-dumitrescu-doicaru-fcsb-lovitura.json",
-    "cronici/2026-11-27-stire-prunea-ionut-radu-nu-l-as-mai-convoca.json",
-    "cronici/2026-11-27-poveste-steaua-2024-25.json",
-    "cronici/2026-11-27-stire-dragomir-fcsb-fara-play-off-craiova-campioana.json",
-    "cronici/2026-11-27-stire-uefa-amenda-frf-zenica-bilete-injumatatite.json",
-    "cronici/2026-11-27-stire-mm-stoica-gheorghita-paun-purpuriu-nu-rosu.json",
-    "cronici/2026-11-27-stire-levski-cere-masa-verde-marseille-uefa.json"
+    "cronici/2026-11-27-stire-ilie-dumitrescu-doicaru-fcsb-lovitura.json"
   ],
   "actualizate": [
     "cronici/2026-11-03-poveste-romania-argentina-1994.json",
