@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-29-poveste-jucator-florin-prunea.json",
     "cronici/2026-11-29-video-stuttgart-frankfurt.json",
     "cronici/2026-11-29-video-paderborn-schalke.json",
     "cronici/2026-11-29-stire-rotaru-infern-pe-oblemenco-revansa-dinamo.json",
@@ -198,12 +199,11 @@
     "cronici/2026-11-27-stire-dragomir-fcsb-fara-play-off-craiova-campioana.json",
     "cronici/2026-11-27-stire-uefa-amenda-frf-zenica-bilete-injumatatite.json",
     "cronici/2026-11-27-stire-mm-stoica-gheorghita-paun-purpuriu-nu-rosu.json",
-    "cronici/2026-11-27-stire-levski-cere-masa-verde-marseille-uefa.json",
-    "cronici/2026-11-27-stire-baciu-panduru-stanciu-u-cluj-forta.json",
-    "cronici/2026-11-27-video-u-cluj-sepsi.json",
-    "cronici/2026-11-27-stire-ianis-hagi-gol-lovitura-libera-konyaspor.json"
+    "cronici/2026-11-27-stire-levski-cere-masa-verde-marseille-uefa.json"
   ],
   "actualizate": [
+    "cronici/2026-11-03-poveste-romania-argentina-1994.json",
+    "cronici/2026-11-03-poveste-craiova-1990-91.json",
     "cronici/2026-11-28-stire-paderborn-schalke-8-1-marino-hat-trick.json",
     "cronici/2026-11-29-stire-florin-maxim-yeboah-produs-pentru-export.json",
     "cronici/2026-11-29-stire-sumudica-ofri-arad-jenant-solidaritatea-jucatorilor.json",
@@ -223,7 +223,6 @@
     "cronici/2026-11-28-stire-dawa-capul-sus-arad-fcsb-fara-interviu.json",
     "cronici/2026-11-28-stire-eduard-pap-csikszereda-salarii-trei-luni.json",
     "cronici/2026-11-28-stire-dragus-primul-gol-fcsb-arad.json",
-    "cronici/2026-11-03-poveste-romania-argentina-1994.json",
     "cronici/2026-11-03-stire-raducioiu-revine-dinamo-cornel-dinu.json",
     "cronici/2026-11-04-poveste-anul-1993.json",
     "cronici/2026-11-04-poveste-anul-1990.json",
@@ -437,7 +436,6 @@
     "cronici/2026-11-04-poveste-anul-1999.json",
     "cronici/2026-11-04-poveste-anul-1998.json",
     "cronici/2026-11-03-poveste-craiova-1980-81.json",
-    "cronici/2026-11-03-poveste-craiova-1990-91.json",
     "cronici/2026-11-03-stire-becali-lucescu-a-vrut-la-fcsb.json",
     "cronici/2026-11-06-poveste-anul-2015.json",
     "cronici/2026-11-04-poveste-anul-1995.json",
