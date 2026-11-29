@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-11-29-video-frosinone-parma.json",
+    "cronici/2026-11-29-video-real-madrid-alaves.json",
+    "cronici/2026-11-29-video-inter-genoa.json",
     "cronici/2026-11-29-video-fcsb-csikszereda.json",
     "cronici/2026-11-29-video-palmeiras-estudiantes.json",
     "cronici/2026-11-29-stire-chivu-provedel-pepo-concurenta-poarta-inter.json",
@@ -196,21 +199,18 @@
     "cronici/2026-11-27-stire-florin-maxim-farul-abstractie-de-clasament.json",
     "cronici/2026-11-27-stire-rotaru-arana-aduce-cu-mitrita.json",
     "cronici/2026-11-27-stire-abel-ferreira-america-de-sud-ajunge.json",
-    "cronici/2026-11-27-stire-bastoni-intindere-cvadriceps-trei-saptamani-inter.json",
-    "cronici/2026-11-27-stire-becali-ramadan-impresar-350000-renunta.json",
-    "cronici/2026-11-27-stire-rotaru-boutoutaou-l-am-vrut-acum-un-an.json",
-    "cronici/2026-11-27-stire-constantea-nistor-nicio-discutie-plecare.json",
-    "cronici/2026-11-27-poveste-dinamo-2024-25.json",
-    "cronici/2026-11-27-stire-joao-paulo-sampaio-palmeiras-puterea-lui-nu.json"
+    "cronici/2026-11-27-stire-bastoni-intindere-cvadriceps-trei-saptamani-inter.json"
   ],
   "actualizate": [
+    "cronici/2026-11-28-stire-real-madrid-alaves-1-2-huijsen-bellingham-mourinho.json",
+    "cronici/2026-11-29-stire-chivu-inter-genoa-echipa-de-batut.json",
+    "cronici/2026-11-28-stire-presa-italiana-note-chivu-inter-genoa-4-0.json",
     "cronici/2026-11-29-stire-muslera-retragere-centenario-estudiantes.json",
     "cronici/2026-11-29-stire-carlos-miguel-palmeiras-titlul-parintilor.json",
     "cronici/2026-11-29-stire-abel-ferreira-gustavo-gomez-recorduri-palmeiras.json",
     "cronici/2026-11-29-stire-abel-ferreira-cel-mai-bun-an-pescuit-sosa.json",
     "cronici/2026-11-29-stire-mourinho-soto-grado-courtois-alaves.json",
     "cronici/2026-11-28-stire-bobcek-tripla-frosinone-parma-birligea.json",
-    "cronici/2026-11-29-stire-chivu-inter-genoa-echipa-de-batut.json",
     "cronici/2026-11-28-stire-becali-ofri-arad-echipa-a-doua.json",
     "cronici/2026-11-28-stire-becali-dragus-calcaie-il-sun-maine.json",
     "cronici/2026-11-28-stire-ilie-dumitrescu-schimbarile-lui-becali-nu-reghecampf.json",
@@ -218,7 +218,6 @@
     "cronici/2026-11-28-stire-eduard-pap-csikszereda-salarii-trei-luni.json",
     "cronici/2026-11-28-stire-dragus-primul-gol-fcsb-arad.json",
     "cronici/2026-11-03-poveste-romania-argentina-1994.json",
-    "cronici/2026-11-28-stire-real-madrid-alaves-1-2-huijsen-bellingham-mourinho.json",
     "cronici/2026-11-03-stire-raducioiu-revine-dinamo-cornel-dinu.json",
     "cronici/2026-11-04-poveste-anul-1993.json",
     "cronici/2026-11-04-poveste-anul-1990.json",
