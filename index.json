@@ -1,7 +1,12 @@
 {
   "cronici": [
-    "cronici/2026-11-29-video-deportivo-barcelona.json",
     "cronici/2026-11-29-video-udinese-fiorentina.json",
+    "cronici/2026-11-29-video-deportivo-barcelona.json",
+    "cronici/2026-11-29-stire-ionut-radu-celta-villarreal-mikautadze-cinci-etape.json",
+    "cronici/2026-11-29-stire-mm-stoica-lista-a-fcsb-trei-straini-ies.json",
+    "cronici/2026-11-29-stire-maresca-pozitie-naturala-portar-scuze-arsenal.json",
+    "cronici/2026-11-29-stire-neville-gyokeres-var-a-vrut-egalul.json",
+    "cronici/2026-11-29-stire-donnarumma-cosmar-emirates-neville-carragher.json",
     "cronici/2026-11-29-stire-angelescu-boutoutaou-45000-extravaganta.json",
     "cronici/2026-11-29-stire-razvan-lucescu-al-sadd-al-wakrah-blestemata.json",
     "cronici/2026-11-29-stire-octavian-popescu-levadiakos-ofi-opt-meciuri-fara-gol.json",
@@ -196,10 +201,7 @@
     "cronici/2026-11-28-stire-palmeiras-kombi-ilha-solteira-montevideo.json",
     "cronici/2026-11-28-poveste-jucator-dorin-mateut.json",
     "cronici/2026-11-28-stire-justin-stefan-raspuns-rotaru-guvernanta-drepturi-tv.json",
-    "cronici/2026-11-28-stire-rotaru-al-hamlawi-cinci-milioane-bonus-palestina.json",
-    "cronici/2026-11-28-stire-sumudica-cfr-pana-pe-19-decembrie-strategie.json",
-    "cronici/2026-11-28-stire-zavaleanu-cfr-biliboc-nu-vindem-cu-orice-pret.json",
-    "cronici/2026-11-28-stire-braglia-inter-chivu-va-pierde-titlul.json"
+    "cronici/2026-11-28-stire-rotaru-al-hamlawi-cinci-milioane-bonus-palestina.json"
   ],
   "actualizate": [
     "cronici/2026-11-29-stire-raphinha-hat-trick-deportivo-barcelona-yamal-mbappe.json",
