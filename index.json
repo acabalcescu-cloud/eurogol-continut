@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-29-poveste-jucator-rodion-camataru.json",
     "cronici/2026-11-29-stire-carlos-miguel-palmeiras-titlul-parintilor.json",
     "cronici/2026-11-29-stire-chivu-inter-genoa-echipa-de-batut.json",
     "cronici/2026-11-29-stire-muslera-retragere-centenario-estudiantes.json",
@@ -198,10 +199,12 @@
     "cronici/2026-11-27-stire-rotaru-buget-30-milioane-champions-league.json",
     "cronici/2026-11-27-stire-lovin-iordanescu-watford-stirea-finalului-de-an.json",
     "cronici/2026-11-27-stire-mourinho-alaves-mbappe-bellingham-randament.json",
-    "cronici/2026-11-27-stire-cannavaro-20-ani-balonul-de-aur-zidane.json",
-    "cronici/2026-11-27-stire-raducioiu-mercenar-bari-nu-ma-justific.json"
+    "cronici/2026-11-27-stire-cannavaro-20-ani-balonul-de-aur-zidane.json"
   ],
   "actualizate": [
+    "cronici/2026-11-04-poveste-anul-1990.json",
+    "cronici/2026-11-03-poveste-craiova-1982-83.json",
+    "cronici/2026-11-03-poveste-craiova-1979-80.json",
     "cronici/2026-11-28-stire-lazio-torino-1-2-gattuso-sase-puncte-inter.json",
     "cronici/2026-11-28-stire-sabau-farul-apatici-corvinul-play-off.json",
     "cronici/2026-11-28-stire-cordea-patronul-nu-minte-voluntari.json",
@@ -229,7 +232,6 @@
     "cronici/2026-11-04-poveste-anul-2000.json",
     "cronici/2026-11-06-poveste-anul-2024.json",
     "cronici/2026-11-11-poveste-dinamo-1989-90.json",
-    "cronici/2026-11-04-poveste-anul-1990.json",
     "cronici/2026-11-26-stire-hurzeler-laurentiu-popescu-portar-grozav.json",
     "cronici/2026-11-26-stire-sumudica-sorescu-burca-l-as-lua-maine.json",
     "cronici/2026-11-25-stire-al-hamlawi-contuzie-nu-a-plecat-brighton.json",
@@ -411,7 +413,6 @@
     "cronici/2026-11-04-poveste-anul-1999.json",
     "cronici/2026-11-04-poveste-anul-1998.json",
     "cronici/2026-11-04-poveste-anul-1993.json",
-    "cronici/2026-11-03-poveste-craiova-1979-80.json",
     "cronici/2026-11-03-poveste-craiova-1980-81.json",
     "cronici/2026-11-03-poveste-craiova-1990-91.json",
     "cronici/2026-11-03-stire-becali-lucescu-a-vrut-la-fcsb.json",
