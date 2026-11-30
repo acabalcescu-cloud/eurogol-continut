@@ -1,5 +1,7 @@
 {
   "cronici": [
+    "cronici/2026-11-30-video-dortmund-leverkusen.json",
+    "cronici/2026-11-30-video-rapid-botosani.json",
     "cronici/2026-11-30-stire-fesnic-craiova-dinamo-aceeasi-brigada-tbilisi.json",
     "cronici/2026-11-29-stire-spalletti-kolo-muani-biletel-obligatii.json",
     "cronici/2026-11-29-stire-lamine-yamal-60-pase-decisive-neymar-cruyff.json",
@@ -197,9 +199,7 @@
     "cronici/2026-11-28-stire-sabau-farul-apatici-corvinul-play-off.json",
     "cronici/2026-11-28-stire-fc-arges-amenda-silveanu-tarnovanu.json",
     "cronici/2026-11-28-stire-manchester-united-brentford-0-4-pochettino-old-trafford.json",
-    "cronici/2026-11-28-stire-paderborn-schalke-8-1-marino-hat-trick.json",
-    "cronici/2026-11-28-stire-kimmich-rosu-hamburg-vuskovic-revenire.json",
-    "cronici/2026-11-28-stire-pirvu-voluntari-cupa-juniori-cfr.json"
+    "cronici/2026-11-28-stire-paderborn-schalke-8-1-marino-hat-trick.json"
   ],
   "actualizate": [
     "cronici/2026-11-29-stire-dortmund-leverkusen-1-2-primul-esec.json",
