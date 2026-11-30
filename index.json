@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-11-30-video-premier-league-golurile-etapei-12.json",
+    "cronici/2026-11-30-video-real-sociedad-sevilla.json",
+    "cronici/2026-11-30-video-como-juventus.json",
     "cronici/2026-11-30-video-rapid-botosani.json",
     "cronici/2026-11-30-video-dortmund-leverkusen.json",
     "cronici/2026-11-30-stire-stanciu-ianis-hagi-nedrept-danut-lupu.json",
@@ -196,12 +199,7 @@
     "cronici/2026-11-28-stire-lazio-torino-1-2-gattuso-sase-puncte-inter.json",
     "cronici/2026-11-28-stire-giovanni-becali-n-am-adus-niciodata-jucator-fcsb.json",
     "cronici/2026-11-28-stire-mm-stoica-boutoutaou-doar-craiova-rapid-salariu.json",
-    "cronici/2026-11-28-stire-u-cluj-progresul-spartac-intrare-libera-1-decembrie.json",
-    "cronici/2026-11-28-stire-seedorf-corinthians-gremio-o-finala-in-plus.json",
-    "cronici/2026-11-28-poveste-jucator-ionut-lupescu.json",
-    "cronici/2026-11-28-stire-iordanescu-debut-watford-derby-0-0.json",
-    "cronici/2026-11-28-stire-florin-maxim-corvinul-farul-prima-repriza-nu-am-fost-noi.json",
-    "cronici/2026-11-28-stire-sabau-farul-apatici-corvinul-play-off.json"
+    "cronici/2026-11-28-stire-u-cluj-progresul-spartac-intrare-libera-1-decembrie.json"
   ],
   "actualizate": [
     "cronici/2026-11-29-stire-dortmund-leverkusen-1-2-primul-esec.json",
