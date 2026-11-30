@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-30-poveste-jucator-gheorghe-mihali.json",
     "cronici/2026-11-29-stire-pavel-badea-mitrita-finul-lui-rotaru-becali.json",
     "cronici/2026-11-29-stire-fiorentina-pastreaza-vanoli-primul-responsabil-dragusin.json",
     "cronici/2026-11-30-stire-jardim-boto-flamengo-despartire-gallego-conceicao.json",
@@ -198,10 +199,13 @@
     "cronici/2026-11-28-stire-hulubei-afan-salarii-intarziate-superliga.json",
     "cronici/2026-11-28-stire-mancini-scudetto-roma-inter-cea-mai-buna.json",
     "cronici/2026-11-28-video-poli-timisoara-bihor.json",
-    "cronici/2026-11-28-video-voluntari-cfr-cluj.json",
-    "cronici/2026-11-28-video-betis-rayo.json"
+    "cronici/2026-11-28-video-voluntari-cfr-cluj.json"
   ],
   "actualizate": [
+    "cronici/2026-11-09-stire-mihali-burca-hagi-decizia-corecta.json",
+    "cronici/2026-11-14-poveste-dinamo-1994-95.json",
+    "cronici/2026-11-13-poveste-dinamo-1993-94.json",
+    "cronici/2026-11-03-poveste-romania-argentina-1994.json",
     "cronici/2026-11-04-poveste-anul-1994.json",
     "cronici/2026-11-04-poveste-anul-1995.json",
     "cronici/2026-11-16-stire-zece-ani-fara-didi-prodan.json",
@@ -210,7 +214,6 @@
     "cronici/2026-11-29-stire-presa-italiana-dragusin-note-udinese-fiorentina.json",
     "cronici/2026-11-04-poveste-anul-2000.json",
     "cronici/2026-11-04-poveste-anul-1998.json",
-    "cronici/2026-11-03-poveste-romania-argentina-1994.json",
     "cronici/2026-11-03-poveste-craiova-1990-91.json",
     "cronici/2026-11-28-stire-paderborn-schalke-8-1-marino-hat-trick.json",
     "cronici/2026-11-29-stire-florin-maxim-yeboah-produs-pentru-export.json",
