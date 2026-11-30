@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-11-30-stire-silviu-lung-bancu-record-dinamo.json",
+    "cronici/2026-11-30-stire-cosmescu-gutea-cel-mai-bun-under-peste-matei.json",
+    "cronici/2026-11-30-stire-curelea-fcsb-atacanti-fundasi-descatusare.json",
+    "cronici/2026-11-30-stire-mitran-editorial-brighton-craiova-dinamo.json",
+    "cronici/2026-11-30-stire-amarandei-debut-sampdoria-cremonese.json",
+    "cronici/2026-11-30-stire-razvan-marin-paok-scos-din-lupta-titlu.json",
     "cronici/2026-11-30-video-premier-league-golurile-etapei-12.json",
     "cronici/2026-11-30-video-real-sociedad-sevilla.json",
     "cronici/2026-11-30-video-como-juventus.json",
@@ -193,13 +199,7 @@
     "cronici/2026-11-28-video-malaga-athletic.json",
     "cronici/2026-11-28-video-elche-atletico.json",
     "cronici/2026-11-28-video-corvinul-farul.json",
-    "cronici/2026-11-28-video-hamburg-bayern.json",
-    "cronici/2026-11-28-stire-mm-stoica-u-cluj-nu-se-bate-la-titlu-chipciu.json",
-    "cronici/2026-11-28-stire-chivu-stankovic-mereu-o-idee-genoa.json",
-    "cronici/2026-11-28-stire-lazio-torino-1-2-gattuso-sase-puncte-inter.json",
-    "cronici/2026-11-28-stire-giovanni-becali-n-am-adus-niciodata-jucator-fcsb.json",
-    "cronici/2026-11-28-stire-mm-stoica-boutoutaou-doar-craiova-rapid-salariu.json",
-    "cronici/2026-11-28-stire-u-cluj-progresul-spartac-intrare-libera-1-decembrie.json"
+    "cronici/2026-11-28-video-hamburg-bayern.json"
   ],
   "actualizate": [
     "cronici/2026-11-29-stire-dortmund-leverkusen-1-2-primul-esec.json",
