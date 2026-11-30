@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-30-poveste-jucator-constantin-galca.json",
     "cronici/2026-11-30-video-chindia-ramnicu-valcea.json",
     "cronici/2026-11-30-poveste-jucator-basarab-panduru.json",
     "cronici/2026-11-30-video-metaloglobus-cetatea-suceava.json",
@@ -198,10 +199,11 @@
     "cronici/2026-11-29-stire-chivu-inter-genoa-echipa-de-batut.json",
     "cronici/2026-11-29-stire-muslera-retragere-centenario-estudiantes.json",
     "cronici/2026-11-28-stire-florentin-petre-ma-intorc-la-dinamo-licente.json",
-    "cronici/2026-11-28-stire-rasism-williams-malaga-athletic-laliga.json",
-    "cronici/2026-11-28-stire-dennis-man-go-ahead-eagles-a-treia-oara-rezerva.json"
+    "cronici/2026-11-28-stire-rasism-williams-malaga-athletic-laliga.json"
   ],
   "actualizate": [
+    "cronici/2026-11-06-stire-adi-popa-becali-galca-rusescu-iasi-2015.json",
+    "cronici/2026-11-06-poveste-anul-2015.json",
     "cronici/2026-11-30-stire-corriere-chivu-si-a-reparat-apararea.json",
     "cronici/2026-11-14-poveste-steaua-1994-95.json",
     "cronici/2026-11-14-poveste-steaua-1993-94.json",
@@ -458,7 +460,6 @@
     "cronici/2026-11-04-poveste-anul-1999.json",
     "cronici/2026-11-03-poveste-craiova-1980-81.json",
     "cronici/2026-11-03-stire-becali-lucescu-a-vrut-la-fcsb.json",
-    "cronici/2026-11-06-poveste-anul-2015.json",
     "cronici/2026-11-04-poveste-anul-1997.json",
     "cronici/2026-11-04-poveste-anul-1996.json",
     "cronici/2026-11-14-stire-portugalia-danemarca-1-4-prima-seara-fara-ronaldo.json",
