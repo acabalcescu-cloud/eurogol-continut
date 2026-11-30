@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-11-30-poveste-jucator-corneliu-papura.json",
     "cronici/2026-11-30-stire-silviu-lung-bancu-record-dinamo.json",
     "cronici/2026-11-30-stire-cosmescu-gutea-cel-mai-bun-under-peste-matei.json",
     "cronici/2026-11-30-stire-curelea-fcsb-atacanti-fundasi-descatusare.json",
@@ -198,8 +199,7 @@
     "cronici/2026-11-28-video-torino-lazio.json",
     "cronici/2026-11-28-video-malaga-athletic.json",
     "cronici/2026-11-28-video-elche-atletico.json",
-    "cronici/2026-11-28-video-corvinul-farul.json",
-    "cronici/2026-11-28-video-hamburg-bayern.json"
+    "cronici/2026-11-28-video-corvinul-farul.json"
   ],
   "actualizate": [
     "cronici/2026-11-29-stire-dortmund-leverkusen-1-2-primul-esec.json",
