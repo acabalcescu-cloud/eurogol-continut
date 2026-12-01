@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-01-poveste-jucator-ovidiu-stanga.json",
     "cronici/2026-11-30-poveste-jucator-constantin-galca.json",
     "cronici/2026-11-30-video-chindia-ramnicu-valcea.json",
     "cronici/2026-11-30-poveste-jucator-basarab-panduru.json",
@@ -198,10 +199,11 @@
     "cronici/2026-11-29-stire-carlos-miguel-palmeiras-titlul-parintilor.json",
     "cronici/2026-11-29-stire-chivu-inter-genoa-echipa-de-batut.json",
     "cronici/2026-11-29-stire-muslera-retragere-centenario-estudiantes.json",
-    "cronici/2026-11-28-stire-florentin-petre-ma-intorc-la-dinamo-licente.json",
-    "cronici/2026-11-28-stire-rasism-williams-malaga-athletic-laliga.json"
+    "cronici/2026-11-28-stire-florentin-petre-ma-intorc-la-dinamo-licente.json"
   ],
   "actualizate": [
+    "cronici/2026-11-04-poveste-anul-1998.json",
+    "cronici/2026-11-27-poveste-jucator-gheorghe-hagi.json",
     "cronici/2026-11-06-stire-adi-popa-becali-galca-rusescu-iasi-2015.json",
     "cronici/2026-11-06-poveste-anul-2015.json",
     "cronici/2026-11-30-stire-corriere-chivu-si-a-reparat-apararea.json",
@@ -227,7 +229,6 @@
     "cronici/2026-11-29-stire-raphinha-hat-trick-deportivo-barcelona-yamal-mbappe.json",
     "cronici/2026-11-29-stire-presa-italiana-dragusin-note-udinese-fiorentina.json",
     "cronici/2026-11-04-poveste-anul-2000.json",
-    "cronici/2026-11-04-poveste-anul-1998.json",
     "cronici/2026-11-03-poveste-craiova-1990-91.json",
     "cronici/2026-11-28-stire-paderborn-schalke-8-1-marino-hat-trick.json",
     "cronici/2026-11-29-stire-florin-maxim-yeboah-produs-pentru-export.json",
