@@ -1,5 +1,7 @@
 {
   "cronici": [
+    "cronici/2026-12-01-video-lecce-atalanta.json",
+    "cronici/2026-12-01-video-cagliari-milan.json",
     "cronici/2026-12-01-video-besiktas-galatasaray.json",
     "cronici/2026-12-01-video-craiova-dinamo.json",
     "cronici/2026-12-01-poveste-jucator-viorel-moldovan.json",
@@ -197,9 +199,7 @@
     "cronici/2026-11-29-stire-boca-palmeiras-recopa-februarie-istorie.json",
     "cronici/2026-11-29-stire-palmeiras-intercontinental-toluca-psg-185-milioane.json",
     "cronici/2026-11-29-stire-barcauan-iordanescu-poarta-anglia-olaroiu.json",
-    "cronici/2026-11-29-stire-sima-cinci-goluri-angers-lens-2-5.json",
-    "cronici/2026-11-29-stire-abel-ferreira-cel-mai-bun-an-pescuit-sosa.json",
-    "cronici/2026-11-29-poveste-jucator-rodion-camataru.json"
+    "cronici/2026-11-29-stire-sima-cinci-goluri-angers-lens-2-5.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-2000.json",
