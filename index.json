@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-07-video-frosinone-inter.json",
+    "cronici/2026-12-07-video-uta-voluntari.json",
+    "cronici/2026-12-07-video-botosani-u-cluj.json",
+    "cronici/2026-12-07-video-petrolul-craiova.json",
+    "cronici/2026-12-07-video-cfr-cluj-rapid.json",
     "cronici/2026-12-01-poveste-jucator-marian-ivan.json",
     "cronici/2026-12-01-video-lecce-atalanta.json",
     "cronici/2026-12-01-video-cagliari-milan.json",
@@ -194,12 +199,7 @@
     "cronici/2026-11-29-stire-janikian-credibilitate-audit-100-de-zile.json",
     "cronici/2026-11-29-poveste-jucator-florin-raducioiu.json",
     "cronici/2026-11-29-stire-alex-telles-botafogo-din-vina-noastra.json",
-    "cronici/2026-11-29-stire-independiente-velez-penalty-semifinale-clausura.json",
-    "cronici/2026-11-29-stire-janikian-ales-presedinte-corinthians.json",
-    "cronici/2026-11-29-stire-eustace-derby-gol-anulat-iordanescu-watford.json",
-    "cronici/2026-11-29-stire-boca-palmeiras-recopa-februarie-istorie.json",
-    "cronici/2026-11-29-stire-palmeiras-intercontinental-toluca-psg-185-milioane.json",
-    "cronici/2026-11-29-stire-barcauan-iordanescu-poarta-anglia-olaroiu.json"
+    "cronici/2026-11-29-stire-independiente-velez-penalty-semifinale-clausura.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-2000.json",
