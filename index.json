@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-12-07-stire-program-romania-preliminarii-euro-2028-belarus.json",
+    "cronici/2026-12-07-stire-petrolul-craiova-incidente-jandarmi-romanchuk-eliminat.json",
+    "cronici/2026-12-07-stire-dorinel-munteanu-ganea-dan-petrescu-grupa-euro-2028.json",
+    "cronici/2026-12-07-stire-marica-iorgulescu-suedia-hagi-ce-ai-invatat.json",
+    "cronici/2026-12-07-stire-ioanitoaia-superliga-12-echipe-ger-euro-2028.json",
+    "cronici/2026-12-07-stire-nicolescu-cirjan-pret-metalist-dinamo.json",
     "cronici/2026-12-07-stire-romania-grupa-e-euro-2028-suedia-belarus.json",
     "cronici/2026-12-07-stire-tuchel-romania-tara-cu-traditie.json",
     "cronici/2026-12-07-stire-mutu-grupa-romaniei-locul-3-zero-noroc.json",
@@ -193,13 +199,7 @@
     "cronici/2026-11-29-stire-rivalii-avocati-despagubiri-manchester-city.json",
     "cronici/2026-11-29-stire-bbc-arsenal-city-meciul-cu-asterisc.json",
     "cronici/2026-11-29-stire-dani-coman-charpentier-venit-nepregatit.json",
-    "cronici/2026-11-29-stire-mm-stoica-ortiz-botosani-miron-dumiter.json",
-    "cronici/2026-11-29-stire-maniacs-petrolul-coregrafie-sfantul-andrei.json",
-    "cronici/2026-11-29-stire-manchester-united-aparare-1930-retrogradare.json",
-    "cronici/2026-11-29-poveste-jucator-ilie-dumitrescu.json",
-    "cronici/2026-11-29-stire-suciu-fcsb-insolventa-sponsori-unguri.json",
-    "cronici/2026-11-29-stire-mourinho-soto-grado-courtois-alaves.json",
-    "cronici/2026-11-29-stire-puscas-garantii-bancare-insolvente-superliga.json"
+    "cronici/2026-11-29-stire-mm-stoica-ortiz-botosani-miron-dumiter.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-2000.json",
