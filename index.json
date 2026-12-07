@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-07-poveste-jucator-dumitru-stangaciu.json",
     "cronici/2026-12-07-video-frosinone-inter.json",
     "cronici/2026-12-07-video-uta-voluntari.json",
     "cronici/2026-12-07-video-botosani-u-cluj.json",
@@ -198,8 +199,7 @@
     "cronici/2026-11-29-stire-leo-coelho-botafogo-doar-noi-ne-putem-scoate.json",
     "cronici/2026-11-29-stire-janikian-credibilitate-audit-100-de-zile.json",
     "cronici/2026-11-29-poveste-jucator-florin-raducioiu.json",
-    "cronici/2026-11-29-stire-alex-telles-botafogo-din-vina-noastra.json",
-    "cronici/2026-11-29-stire-independiente-velez-penalty-semifinale-clausura.json"
+    "cronici/2026-11-29-stire-alex-telles-botafogo-din-vina-noastra.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-2000.json",
