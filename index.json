@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-07-stire-inter-fundas-ianuarie-marotta-baccin-chivu.json",
+    "cronici/2026-12-07-stire-petrolul-plan-reorganizare-confirmat-tribunal.json",
+    "cronici/2026-12-07-stire-fcsb-mulahusejnovic-vojvodina-oferta-refuzata.json",
+    "cronici/2026-12-07-stire-lutu-kairat-craiova-suporteri-surpriza.json",
+    "cronici/2026-12-07-stire-piscitelli-revenire-superliga-u-cluj.json",
     "cronici/2026-12-07-stire-program-romania-preliminarii-euro-2028-belarus.json",
     "cronici/2026-12-07-stire-petrolul-craiova-incidente-jandarmi-romanchuk-eliminat.json",
     "cronici/2026-12-07-stire-dorinel-munteanu-ganea-dan-petrescu-grupa-euro-2028.json",
@@ -194,12 +199,7 @@
     "cronici/2026-11-29-video-inter-genoa.json",
     "cronici/2026-11-29-video-fcsb-csikszereda.json",
     "cronici/2026-11-29-video-palmeiras-estudiantes.json",
-    "cronici/2026-11-29-stire-chivu-provedel-pepo-concurenta-poarta-inter.json",
-    "cronici/2026-11-29-stire-gonzalez-fuertes-bellingham-var-corect.json",
-    "cronici/2026-11-29-stire-rivalii-avocati-despagubiri-manchester-city.json",
-    "cronici/2026-11-29-stire-bbc-arsenal-city-meciul-cu-asterisc.json",
-    "cronici/2026-11-29-stire-dani-coman-charpentier-venit-nepregatit.json",
-    "cronici/2026-11-29-stire-mm-stoica-ortiz-botosani-miron-dumiter.json"
+    "cronici/2026-11-29-stire-chivu-provedel-pepo-concurenta-poarta-inter.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-2000.json",
