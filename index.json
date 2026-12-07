@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-07-stire-ilie-dumitrescu-alibec-legenda-farul-sabau.json",
+    "cronici/2026-12-07-stire-burca-sepsi-corvinul-am-stricat-ce-am-construit.json",
+    "cronici/2026-12-07-stire-marius-avram-petrolul-craiova-penalty-eliminare-vega.json",
+    "cronici/2026-12-07-stire-rodri-raphinha-cel-mai-bun-jucator-haaland.json",
+    "cronici/2026-12-07-stire-allegri-napoli-brugge-sedinta-miercuri.json",
     "cronici/2026-12-07-poveste-jucator-anton-dobos.json",
     "cronici/2026-12-07-stire-florin-maxim-corvinul-cinci-victorii-franculescu.json",
     "cronici/2026-12-07-stire-romulus-gabor-hagi-fara-lider-academii.json",
@@ -194,12 +199,7 @@
     "cronici/2026-11-28-stire-gattuso-nu-uit-incapabil-lazio-sarri.json",
     "cronici/2026-11-29-stire-giay-flaco-lopez-argentinienii-palmeiras.json",
     "cronici/2026-11-29-poveste-jucator-florin-prunea.json",
-    "cronici/2026-11-29-video-stuttgart-frankfurt.json",
-    "cronici/2026-11-29-video-paderborn-schalke.json",
-    "cronici/2026-11-29-stire-rotaru-infern-pe-oblemenco-revansa-dinamo.json",
-    "cronici/2026-11-29-stire-nuno-campos-craiova-favorita-mentalitate-dinamo.json",
-    "cronici/2026-11-29-stire-cirjan-teren-inghetat-dinamo-craiova.json",
-    "cronici/2026-11-29-stire-stanciu-6-milioane-china-tata-stelist.json"
+    "cronici/2026-11-29-video-stuttgart-frankfurt.json"
   ],
   "actualizate": [
     "cronici/2026-11-30-stire-pantilimon-reghecampf-ofri-arad-il-poti-termina.json",
