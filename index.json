@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-12-07-stire-romania-grupa-e-euro-2028-suedia-belarus.json",
+    "cronici/2026-12-07-stire-tuchel-romania-tara-cu-traditie.json",
+    "cronici/2026-12-07-stire-mutu-grupa-romaniei-locul-3-zero-noroc.json",
+    "cronici/2026-12-07-stire-cfr-petrolul-audiere-frf-verdict-miercuri.json",
+    "cronici/2026-12-07-stire-coelho-arbitraj-atat-de-evident-cartu-tudor.json",
+    "cronici/2026-12-07-stire-chivu-giaccherini-behrami-presuntuosi.json",
     "cronici/2026-12-07-poveste-jucator-dumitru-stangaciu.json",
     "cronici/2026-12-07-video-frosinone-inter.json",
     "cronici/2026-12-07-video-uta-voluntari.json",
@@ -193,13 +199,7 @@
     "cronici/2026-11-29-poveste-jucator-ilie-dumitrescu.json",
     "cronici/2026-11-29-stire-suciu-fcsb-insolventa-sponsori-unguri.json",
     "cronici/2026-11-29-stire-mourinho-soto-grado-courtois-alaves.json",
-    "cronici/2026-11-29-stire-puscas-garantii-bancare-insolvente-superliga.json",
-    "cronici/2026-11-29-stire-tite-botafogo-santos-decide-conducerea.json",
-    "cronici/2026-11-29-stire-joao-paulo-magalhaes-botafogo-ploaie-de-goluri-ratate.json",
-    "cronici/2026-11-29-stire-leo-coelho-botafogo-doar-noi-ne-putem-scoate.json",
-    "cronici/2026-11-29-stire-janikian-credibilitate-audit-100-de-zile.json",
-    "cronici/2026-11-29-poveste-jucator-florin-raducioiu.json",
-    "cronici/2026-11-29-stire-alex-telles-botafogo-din-vina-noastra.json"
+    "cronici/2026-11-29-stire-puscas-garantii-bancare-insolvente-superliga.json"
   ],
   "actualizate": [
     "cronici/2026-11-04-poveste-anul-2000.json",
