@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-07-poveste-jucator-anton-dobos.json",
     "cronici/2026-12-07-stire-florin-maxim-corvinul-cinci-victorii-franculescu.json",
     "cronici/2026-12-07-stire-romulus-gabor-hagi-fara-lider-academii.json",
     "cronici/2026-12-07-stire-valdano-mourinho-discurs-arbitraj-excesiv.json",
@@ -198,12 +199,7 @@
     "cronici/2026-11-29-stire-rotaru-infern-pe-oblemenco-revansa-dinamo.json",
     "cronici/2026-11-29-stire-nuno-campos-craiova-favorita-mentalitate-dinamo.json",
     "cronici/2026-11-29-stire-cirjan-teren-inghetat-dinamo-craiova.json",
-    "cronici/2026-11-29-stire-stanciu-6-milioane-china-tata-stelist.json",
-    "cronici/2026-11-29-stire-laimer-operat-bayern-infirmerie.json",
-    "cronici/2026-11-29-stire-prunea-cristea-radunovic-va-semna-fcsb.json",
-    "cronici/2026-11-29-stire-nemzeti-sport-cornerele-csikszereda-fcsb.json",
-    "cronici/2026-11-29-stire-firenzeviola-dragusin-rabdarea-pe-terminate-udinese.json",
-    "cronici/2026-11-29-stire-sumudica-ofri-arad-jenant-solidaritatea-jucatorilor.json"
+    "cronici/2026-11-29-stire-stanciu-6-milioane-china-tata-stelist.json"
   ],
   "actualizate": [
     "cronici/2026-11-30-stire-pantilimon-reghecampf-ofri-arad-il-poti-termina.json",
