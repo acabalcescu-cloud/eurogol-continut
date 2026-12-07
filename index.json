@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-07-video-bologna-roma.json",
+    "cronici/2026-12-07-video-barcelona-celta.json",
+    "cronici/2026-12-07-video-napoli-lecce.json",
+    "cronici/2026-12-07-video-sepsi-corvinul.json",
     "cronici/2026-12-07-stire-ilie-dumitrescu-alibec-legenda-farul-sabau.json",
     "cronici/2026-12-07-stire-burca-sepsi-corvinul-am-stricat-ce-am-construit.json",
     "cronici/2026-12-07-stire-marius-avram-petrolul-craiova-penalty-eliminare-vega.json",
@@ -195,13 +199,12 @@
     "cronici/2026-11-29-stire-nuno-campos-infrastructura-guvern-antrenori-portughezi.json",
     "cronici/2026-11-29-stire-beldeanu-dudu-georgescu-resita-dinamo.json",
     "cronici/2026-11-29-stire-danut-lupu-u-cluj-sepsi-bergodi-plimbau.json",
-    "cronici/2026-11-29-stire-perica-neftchi-campion-uzbekistan.json",
-    "cronici/2026-11-28-stire-gattuso-nu-uit-incapabil-lazio-sarri.json",
-    "cronici/2026-11-29-stire-giay-flaco-lopez-argentinienii-palmeiras.json",
-    "cronici/2026-11-29-poveste-jucator-florin-prunea.json",
-    "cronici/2026-11-29-video-stuttgart-frankfurt.json"
+    "cronici/2026-11-29-stire-perica-neftchi-campion-uzbekistan.json"
   ],
   "actualizate": [
+    "cronici/2026-12-07-stire-prunea-ploiesti-unde-sunt-stewarzii.json",
+    "cronici/2026-12-07-stire-florin-maxim-corvinul-cinci-victorii-franculescu.json",
+    "cronici/2026-12-07-stire-burca-sepsi-corvinul-am-stricat-ce-am-construit.json",
     "cronici/2026-11-30-stire-pantilimon-reghecampf-ofri-arad-il-poti-termina.json",
     "cronici/2026-11-04-poveste-anul-2000.json",
     "cronici/2026-11-28-poveste-jucator-marius-lacatus.json",
