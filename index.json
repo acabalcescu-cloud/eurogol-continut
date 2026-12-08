@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-08-poveste-jucator-lucian-marinescu.json",
     "cronici/2026-12-08-stire-pochettino-leipzig-protest-regula-75-minute.json",
     "cronici/2026-12-08-stire-messi-doliu-tatal-espn-an-cu-an.json",
     "cronici/2026-12-07-stire-euro-u21-2029-austria-preliminarii-liga-a-liga-b.json",
@@ -198,8 +199,7 @@
     "cronici/2026-11-29-stire-razvan-lucescu-al-sadd-al-wakrah-blestemata.json",
     "cronici/2026-11-29-stire-octavian-popescu-levadiakos-ofi-opt-meciuri-fara-gol.json",
     "cronici/2026-11-29-stire-timber-doku-par-var-fara-rosu.json",
-    "cronici/2026-11-29-stire-flick-real-madrid-nu-ne-influenteaza-pedri.json",
-    "cronici/2026-11-29-stire-manchester-united-protest-carrington-politie.json"
+    "cronici/2026-11-29-stire-flick-real-madrid-nu-ne-influenteaza-pedri.json"
   ],
   "actualizate": [
     "cronici/2026-12-07-stire-fcsb-mulahusejnovic-vojvodina-oferta-refuzata.json",
