@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-08-poveste-jucator-adrian-ilie.json",
     "cronici/2026-12-08-stire-fc-arges-craiova-reprogramat-28-ianuarie.json",
     "cronici/2026-12-08-stire-dani-coman-garita-radunovic-fc-arges.json",
     "cronici/2026-12-08-stire-nicolescu-dinamo-club-liber-sigla.json",
@@ -198,8 +199,7 @@
     "cronici/2026-11-29-stire-cassierra-amenintari-cu-moartea-atletico-mineiro.json",
     "cronici/2026-11-29-stire-alibec-autocar-benzinarie-farul-sabau.json",
     "cronici/2026-11-29-stire-mm-stoica-n-am-adus-niciun-jucator-ofri-arad.json",
-    "cronici/2026-11-29-stire-mm-stoica-joao-paulo-stoian-pozitii-fcsb.json",
-    "cronici/2026-11-29-stire-como-juventus-3-0-kolo-muani-vicario-ultrasi.json"
+    "cronici/2026-11-29-stire-mm-stoica-joao-paulo-stoian-pozitii-fcsb.json"
   ],
   "actualizate": [
     "cronici/2026-12-08-stire-nuno-campos-cirjan-capitan-adevarat.json",
