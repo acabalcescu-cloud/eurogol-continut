@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-12-08-stire-chivu-gazzetta-paradox-inter-puncte.json",
+    "cronici/2026-12-08-stire-mutu-dobre-fcsb-destabilizare-rapid.json",
+    "cronici/2026-12-08-stire-manchester-united-consortiu-saudit-glazer.json",
     "cronici/2026-12-08-poveste-jucator-gabriel-popescu.json",
     "cronici/2026-12-08-stire-istvan-kovacs-roma-sporting-tirana.json",
     "cronici/2026-12-08-stire-raphinha-100-goluri-radiografie.json",
@@ -196,10 +199,7 @@
     "cronici/2026-11-29-video-roma-monza.json",
     "cronici/2026-11-29-video-sassuolo-napoli.json",
     "cronici/2026-11-29-video-udinese-fiorentina.json",
-    "cronici/2026-11-29-video-deportivo-barcelona.json",
-    "cronici/2026-11-29-stire-ionut-radu-celta-villarreal-mikautadze-cinci-etape.json",
-    "cronici/2026-11-29-stire-mm-stoica-lista-a-fcsb-trei-straini-ies.json",
-    "cronici/2026-11-29-stire-maresca-pozitie-naturala-portar-scuze-arsenal.json"
+    "cronici/2026-11-29-video-deportivo-barcelona.json"
   ],
   "actualizate": [
     "cronici/2026-12-07-stire-fcsb-mulahusejnovic-vojvodina-oferta-refuzata.json",
