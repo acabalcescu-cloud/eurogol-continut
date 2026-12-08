@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-12-08-stire-marica-demisie-burleanu-frf.json",
+    "cronici/2026-12-08-stire-fcsb-boutoutaou-becali-reghecampf-sepsi.json",
+    "cronici/2026-12-08-stire-emil-boc-cfr-depunctare-derby-cluj.json",
+    "cronici/2026-12-08-stire-dragusin-refuzat-oferta-arabia-saudita.json",
+    "cronici/2026-12-08-stire-cassano-apara-chivu-inter-frosinone.json",
+    "cronici/2026-12-08-stire-piturca-goian-grupa-euro-2028.json",
     "cronici/2026-12-08-video-milan-parma.json",
     "cronici/2026-12-08-video-juventus-udinese.json",
     "cronici/2026-12-08-video-sevilla-malaga.json",
@@ -193,18 +199,7 @@
     "cronici/2026-11-29-stire-angelescu-vulturar-nationala-craiova-dinamo.json",
     "cronici/2026-11-29-stire-cosmescu-iftime-grozavu-botosani.json",
     "cronici/2026-11-29-stire-stanciu-hagi-voi-veni-ionut-radu.json",
-    "cronici/2026-11-29-stire-razvan-marin-aek-paok-3-2-zini.json",
-    "cronici/2026-11-29-stire-dortmund-leverkusen-1-2-primul-esec.json",
-    "cronici/2026-11-29-stire-joe-hart-walcott-brooks-arsenal-city.json",
-    "cronici/2026-11-29-poveste-jucator-daniel-prodan.json",
-    "cronici/2026-11-29-stire-felip-ortiz-debut-0-5-nu-regret-un-antrenament.json",
-    "cronici/2026-11-29-stire-pancu-fundasii-la-40-de-metri-uta-cupa.json",
-    "cronici/2026-11-29-stire-andrei-miron-total-nepregatiti-botosani.json",
-    "cronici/2026-11-29-stire-vulturar-gol-stangul-suspendat-cfr.json",
-    "cronici/2026-11-29-stire-stojilkovic-dubla-cadou-fanii-lider.json",
-    "cronici/2026-11-29-stire-jean-pavel-drone-acid-gazon-ghencea.json",
-    "cronici/2026-11-29-video-freiburg-leipzig.json",
-    "cronici/2026-11-29-video-roma-monza.json"
+    "cronici/2026-11-29-stire-razvan-marin-aek-paok-3-2-zini.json"
   ],
   "actualizate": [
     "cronici/2026-12-08-stire-nuno-campos-cirjan-capitan-adevarat.json",
