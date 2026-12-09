@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-10-stire-dortmund-inter-penalty-oliver-martinez-bisseck.json",
+    "cronici/2026-12-10-stire-mourinho-arsenal-real-2-4-jucatorii-sa-vorbeasca.json",
+    "cronici/2026-12-10-stire-presa-italiana-dortmund-inter-spence-chivu-nota.json",
+    "cronici/2026-12-10-stire-inter-thuram-zielinski-accidentati-dortmund.json",
     "cronici/2026-12-09-stire-spalletti-chivu-merita-tot-juventus-giulesti.json",
     "cronici/2026-12-09-stire-dinamo-bellaarouch-verreth-revin-voluntari.json",
     "cronici/2026-12-09-stire-zavaleanu-cfr-nu-are-echipa-de-retrogradare.json",
@@ -195,11 +199,7 @@
     "cronici/2026-12-01-video-besiktas-galatasaray.json",
     "cronici/2026-12-01-video-craiova-dinamo.json",
     "cronici/2026-12-01-poveste-jucator-viorel-moldovan.json",
-    "cronici/2026-12-01-poveste-jucator-ion-vladoiu.json",
-    "cronici/2026-12-01-poveste-jucator-ovidiu-stanga.json",
-    "cronici/2026-11-30-poveste-jucator-constantin-galca.json",
-    "cronici/2026-11-30-video-chindia-ramnicu-valcea.json",
-    "cronici/2026-11-30-poveste-jucator-basarab-panduru.json"
+    "cronici/2026-12-01-poveste-jucator-ion-vladoiu.json"
   ],
   "actualizate": [
     "cronici/2026-12-07-stire-fcsb-mulahusejnovic-vojvodina-oferta-refuzata.json",
