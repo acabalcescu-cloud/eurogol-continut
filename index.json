@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-09-poveste-jucator-costica-stefanescu.json",
     "cronici/2026-12-09-video-premier-league-golurile-etapei-14.json",
     "cronici/2026-12-09-poveste-jucator-vasile-iordache.json",
     "cronici/2026-12-09-poveste-jucator-dumitru-moraru.json",
@@ -198,8 +199,7 @@
     "cronici/2026-11-30-stire-atletico-mineiro-vasco-0-2-protest-menin.json",
     "cronici/2026-11-30-stire-marcone-independiente-river-jucam-pentru-suporteri.json",
     "cronici/2026-11-30-poveste-jucator-miodrag-belodedici.json",
-    "cronici/2026-11-29-stire-iordanescu-apel-romani-millwall-vicarage-road.json",
-    "cronici/2026-11-29-stire-mm-stoica-rapid-titlu-sub-nicio-forma-craiova.json"
+    "cronici/2026-11-29-stire-iordanescu-apel-romani-millwall-vicarage-road.json"
   ],
   "actualizate": [
     "cronici/2026-12-08-stire-cassano-apara-chivu-inter-frosinone.json",
