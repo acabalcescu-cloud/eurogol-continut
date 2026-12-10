@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-12-10-stire-zavaleanu-cfr-tas-sute-de-mii-faliment.json",
+    "cronici/2026-12-10-stire-claudiu-tudor-naum-petrolul-bani-primarii.json",
+    "cronici/2026-12-10-stire-boc-invitatie-hagi-nationala-cluj.json",
+    "cronici/2026-12-10-stire-kobel-operatie-genunchi-dortmund.json",
+    "cronici/2026-12-09-stire-kmi-city-penalty-gyokeres-timber-arsenal.json",
+    "cronici/2026-12-10-stire-emery-aston-villa-contract-2031.json",
     "cronici/2026-12-10-stire-courtois-arbitraj-laliga-champions-rajatabla.json",
     "cronici/2026-12-10-stire-mourinho-pressing-arsenal-analiza-bbc.json",
     "cronici/2026-12-10-stire-nistor-reziliere-u-cluj-poli-timisoara-ianuarie.json",
@@ -193,13 +199,7 @@
     "cronici/2026-12-07-stire-florin-andrei-raport-romanchuk-petrolul-craiova.json",
     "cronici/2026-12-07-stire-belarus-spectatori-uefa-romania-euro-2028.json",
     "cronici/2026-12-07-stire-mm-stoica-nu-revine-fcsb-charalambous.json",
-    "cronici/2026-12-07-video-bologna-roma.json",
-    "cronici/2026-12-07-video-barcelona-celta.json",
-    "cronici/2026-12-07-video-napoli-lecce.json",
-    "cronici/2026-12-07-video-sepsi-corvinul.json",
-    "cronici/2026-12-07-stire-mihaila-manea-transfer-rizespor.json",
-    "cronici/2026-12-07-stire-maresca-incredere-khaldoon-soriano-barcelona.json",
-    "cronici/2026-12-07-stire-rusescu-pisiceala-hanca-romanchuk.json"
+    "cronici/2026-12-07-video-bologna-roma.json"
   ],
   "actualizate": [
     "cronici/2026-12-10-stire-dioszegi-sepsi-gaura-mol-cinci-jucatori-salarii.json",
