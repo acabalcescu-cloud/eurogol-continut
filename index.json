@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-10-stire-nicolescu-stadion-dinamo-2029-primaria.json",
+    "cronici/2026-12-10-stire-mihalcea-uta-depunctare-te-afecteaza.json",
+    "cronici/2026-12-10-stire-robert-nita-cfr-intelegere-jucatori-faliment.json",
+    "cronici/2026-12-10-stire-sumudica-muhar-70000-euro-depunctare.json",
+    "cronici/2026-12-10-stire-cfr-roata-faget-tribunal-cluj-amana.json",
     "cronici/2026-12-10-stire-beldie-editorial-hagi-18-echipe-cine-castiga-din-12.json",
     "cronici/2026-12-10-stire-rusescu-kairat-craiova-se-califica-in-seara-asta.json",
     "cronici/2026-12-10-stire-capatina-kairat-gual-tuyakbaev-periculosi.json",
@@ -194,14 +199,10 @@
     "cronici/2026-12-07-stire-ofri-arad-kairat-craiova-sistem-revenire.json",
     "cronici/2026-12-07-stire-alex-dobre-fcsb-rusescu-rapid-contract.json",
     "cronici/2026-12-07-stire-chivu-finalist-globe-soccer-awards.json",
-    "cronici/2026-12-07-stire-ilie-dumitrescu-alibec-legenda-farul-sabau.json",
-    "cronici/2026-12-07-stire-burca-sepsi-corvinul-am-stricat-ce-am-construit.json",
-    "cronici/2026-12-07-stire-marius-avram-petrolul-craiova-penalty-eliminare-vega.json",
-    "cronici/2026-12-07-stire-rodri-raphinha-cel-mai-bun-jucator-haaland.json",
-    "cronici/2026-12-07-stire-allegri-napoli-brugge-sedinta-miercuri.json",
-    "cronici/2026-12-07-poveste-jucator-anton-dobos.json"
+    "cronici/2026-12-07-stire-ilie-dumitrescu-alibec-legenda-farul-sabau.json"
   ],
   "actualizate": [
+    "cronici/2026-12-10-stire-dioszegi-sepsi-gaura-mol-cinci-jucatori-salarii.json",
     "cronici/2026-12-07-stire-fcsb-mulahusejnovic-vojvodina-oferta-refuzata.json",
     "cronici/2026-12-08-stire-cassano-apara-chivu-inter-frosinone.json",
     "cronici/2026-12-08-stire-nuno-campos-cirjan-capitan-adevarat.json",
