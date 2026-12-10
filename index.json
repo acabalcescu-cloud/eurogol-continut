@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-12-10-stire-otelul-depunctat-un-punct-documente-licentiere.json",
+    "cronici/2026-12-10-stire-burleanu-fifa-patru-meciuri-fereastra-greseala.json",
+    "cronici/2026-12-10-stire-balanescu-gutea-nicio-oferta-scrisa-fcsb.json",
     "cronici/2026-12-10-stire-dorinel-munteanu-craiova-proiect-resita.json",
     "cronici/2026-12-10-stire-dioszegi-sepsi-gaura-mol-cinci-jucatori-salarii.json",
     "cronici/2026-12-10-stire-gardos-tanase-fcsb-lider-muhar-capitan.json",
@@ -196,10 +199,7 @@
     "cronici/2026-12-07-stire-giovanni-becali-dragus-ghilotina.json",
     "cronici/2026-12-07-stire-mbappe-complot-rapire-sase-tineri-arestati.json",
     "cronici/2026-12-07-stire-agent-gutea-top-5-fcsb-tatonari.json",
-    "cronici/2026-12-07-video-lazio-atalanta.json",
-    "cronici/2026-12-07-video-schalke-dortmund.json",
-    "cronici/2026-12-07-video-atletico-madrid-betis.json",
-    "cronici/2026-12-07-video-athletic-real-madrid.json"
+    "cronici/2026-12-07-video-lazio-atalanta.json"
   ],
   "actualizate": [
     "cronici/2026-12-07-stire-fcsb-mulahusejnovic-vojvodina-oferta-refuzata.json",
