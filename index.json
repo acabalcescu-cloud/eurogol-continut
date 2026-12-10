@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-11-stire-corbu-lech-poznan-ferencvaros-prima-infrangere.json",
+    "cronici/2026-12-11-stire-craiova-locul-8-conference-brann-gent.json",
+    "cronici/2026-12-11-stire-burleanu-u18-echipe-satelit-liga-2.json",
+    "cronici/2026-12-10-stire-mitran-panduru-coelho-contract-craiova.json",
+    "cronici/2026-12-10-stire-panduru-romanchuk-galben-alunecare-copenhaga.json",
     "cronici/2026-12-10-stire-arutyunyan-scuze-kairat-craiova-mingea-lunga.json",
     "cronici/2026-12-10-stire-chiribici-o-zi-sef-botosani-iftime.json",
     "cronici/2026-12-10-stire-ionut-radu-celta-marseille-1-1-parada-67.json",
@@ -194,12 +199,7 @@
     "cronici/2026-12-08-poveste-jucator-gabriel-popescu.json",
     "cronici/2026-12-08-stire-istvan-kovacs-roma-sporting-tirana.json",
     "cronici/2026-12-08-stire-raphinha-100-goluri-radiografie.json",
-    "cronici/2026-12-08-stire-river-buget-2027-monumental-acoperis.json",
-    "cronici/2026-12-08-stire-cristi-balaj-petrolul-craiova-play-on.json",
-    "cronici/2026-12-08-stire-nuno-campos-cirjan-capitan-adevarat.json",
-    "cronici/2026-12-08-stire-luis-enrique-aston-villa-psg-mercato-mbaye.json",
-    "cronici/2026-12-08-poveste-jucator-lucian-marinescu.json",
-    "cronici/2026-12-08-stire-pochettino-leipzig-protest-regula-75-minute.json"
+    "cronici/2026-12-08-stire-river-buget-2027-monumental-acoperis.json"
   ],
   "actualizate": [
     "cronici/2026-12-10-stire-dioszegi-sepsi-gaura-mol-cinci-jucatori-salarii.json",
