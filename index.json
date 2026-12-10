@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-10-stire-courtois-arbitraj-laliga-champions-rajatabla.json",
+    "cronici/2026-12-10-stire-mourinho-pressing-arsenal-analiza-bbc.json",
+    "cronici/2026-12-10-stire-nistor-reziliere-u-cluj-poli-timisoara-ianuarie.json",
+    "cronici/2026-12-09-stire-razvan-marin-aek-galatasaray-3-3-buruk-rota.json",
     "cronici/2026-12-10-stire-nicolescu-stadion-dinamo-2029-primaria.json",
     "cronici/2026-12-10-stire-mihalcea-uta-depunctare-te-afecteaza.json",
     "cronici/2026-12-10-stire-robert-nita-cfr-intelegere-jucatori-faliment.json",
@@ -195,11 +199,7 @@
     "cronici/2026-12-07-video-sepsi-corvinul.json",
     "cronici/2026-12-07-stire-mihaila-manea-transfer-rizespor.json",
     "cronici/2026-12-07-stire-maresca-incredere-khaldoon-soriano-barcelona.json",
-    "cronici/2026-12-07-stire-rusescu-pisiceala-hanca-romanchuk.json",
-    "cronici/2026-12-07-stire-ofri-arad-kairat-craiova-sistem-revenire.json",
-    "cronici/2026-12-07-stire-alex-dobre-fcsb-rusescu-rapid-contract.json",
-    "cronici/2026-12-07-stire-chivu-finalist-globe-soccer-awards.json",
-    "cronici/2026-12-07-stire-ilie-dumitrescu-alibec-legenda-farul-sabau.json"
+    "cronici/2026-12-07-stire-rusescu-pisiceala-hanca-romanchuk.json"
   ],
   "actualizate": [
     "cronici/2026-12-10-stire-dioszegi-sepsi-gaura-mol-cinci-jucatori-salarii.json",
