@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-12-10-stire-vinicius-zero-minute-arsenal-mourinho-primul-aparator.json",
+    "cronici/2026-12-10-stire-bellingham-mourinho-privilegiu-arsenal-real.json",
+    "cronici/2026-12-10-stire-giovanni-becali-mazilu-lipseste-ambitia.json",
     "cronici/2026-12-10-stire-chivu-dupa-dortmund-am-acceptat-nedreptatea.json",
     "cronici/2026-12-10-stire-capello-chivu-asteapta-ziua-de-maine-dortmund.json",
     "cronici/2026-12-09-stire-ratiu-titular-rayo-athletic-0-5-portile-inchise.json",
@@ -196,10 +199,7 @@
     "cronici/2026-12-07-video-botosani-u-cluj.json",
     "cronici/2026-12-07-video-petrolul-craiova.json",
     "cronici/2026-12-07-video-cfr-cluj-rapid.json",
-    "cronici/2026-12-01-poveste-jucator-marian-ivan.json",
-    "cronici/2026-12-01-video-lecce-atalanta.json",
-    "cronici/2026-12-01-video-cagliari-milan.json",
-    "cronici/2026-12-01-video-besiktas-galatasaray.json"
+    "cronici/2026-12-01-poveste-jucator-marian-ivan.json"
   ],
   "actualizate": [
     "cronici/2026-12-07-stire-fcsb-mulahusejnovic-vojvodina-oferta-refuzata.json",
