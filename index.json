@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-10-stire-robert-nita-hapoel-beer-sheva-giulesti-juventus.json",
+    "cronici/2026-12-09-stire-liverpool-porto-1-2-sainz-farioli-anfield.json",
+    "cronici/2026-12-09-stire-alexandru-crisan-fost-arbitru-liga-1-a-murit.json",
+    "cronici/2026-12-09-stire-olaroiu-al-jazira-arkadag-primul-loc-grupa.json",
     "cronici/2026-12-10-stire-dennis-man-rezerva-psv-atletico-stewart.json",
     "cronici/2026-12-10-stire-dumitrescu-badea-tzolis-a-jucat-pentru-madrid.json",
     "cronici/2026-12-10-stire-arteta-real-madrid-ciudat-konsa-mbappe.json",
@@ -195,11 +199,7 @@
     "cronici/2026-12-07-stire-tuchel-romania-tara-cu-traditie.json",
     "cronici/2026-12-07-stire-mutu-grupa-romaniei-locul-3-zero-noroc.json",
     "cronici/2026-12-07-stire-cfr-petrolul-audiere-frf-verdict-miercuri.json",
-    "cronici/2026-12-07-stire-coelho-arbitraj-atat-de-evident-cartu-tudor.json",
-    "cronici/2026-12-07-stire-chivu-giaccherini-behrami-presuntuosi.json",
-    "cronici/2026-12-07-poveste-jucator-dumitru-stangaciu.json",
-    "cronici/2026-12-07-video-frosinone-inter.json",
-    "cronici/2026-12-07-video-uta-voluntari.json"
+    "cronici/2026-12-07-stire-coelho-arbitraj-atat-de-evident-cartu-tudor.json"
   ],
   "actualizate": [
     "cronici/2026-12-07-stire-fcsb-mulahusejnovic-vojvodina-oferta-refuzata.json",
