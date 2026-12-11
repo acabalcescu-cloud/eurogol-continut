@@ -1,5 +1,11 @@
 {
   "cronici": [
+    "cronici/2026-12-11-stire-sao-paulo-presedinte-marcelo-portugal-gouvea-tatal.json",
+    "cronici/2026-12-11-stire-sunderland-le-bris-milano-sadiki-accidentari.json",
+    "cronici/2026-12-11-stire-camarda-primul-gol-milan-sunderland-3-0-amorim.json",
+    "cronici/2026-12-11-stire-atletico-madrid-simone-inzaghi-inlocuitor-simeone.json",
+    "cronici/2026-12-11-stire-chivu-inzaghi-comparatie-infrangeri-champions-inter.json",
+    "cronici/2026-12-11-stire-cosmin-matei-sepsi-dopaj-februarie-contract.json",
     "cronici/2026-12-11-stire-echeverri-prestianni-benfica-ofi-6-1-prieteni.json",
     "cronici/2026-12-11-stire-celtic-hogh-omonia-penalty-oneill-no-10.json",
     "cronici/2026-12-11-stire-hurzeler-brighton-monaco-2-2-am-aruncat-victoria.json",
@@ -193,13 +199,7 @@
     "cronici/2026-12-08-stire-piturca-goian-grupa-euro-2028.json",
     "cronici/2026-12-08-video-milan-parma.json",
     "cronici/2026-12-08-video-juventus-udinese.json",
-    "cronici/2026-12-08-video-sevilla-malaga.json",
-    "cronici/2026-12-08-video-fiorentina-cagliari.json",
-    "cronici/2026-12-08-video-dinamo-otelul.json",
-    "cronici/2026-12-08-stire-panduru-craiova-next-level.json",
-    "cronici/2026-12-08-stire-prunea-belarus-grupa-grea-euro-2028.json",
-    "cronici/2026-12-08-stire-uefa-euro-u21-2029-austria-format-nou.json",
-    "cronici/2026-12-08-stire-chivu-gazzetta-paradox-inter-puncte.json"
+    "cronici/2026-12-08-video-sevilla-malaga.json"
   ],
   "actualizate": [
     "cronici/2026-12-10-stire-dioszegi-sepsi-gaura-mol-cinci-jucatori-salarii.json",
