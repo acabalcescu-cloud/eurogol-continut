@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-11-stire-craiova-record-puncte-europa-cfr-fcsb-rapid.json",
+    "cronici/2026-12-11-stire-presa-kazahstan-kairat-craiova-dezastru-gual.json",
+    "cronici/2026-12-11-stire-film-steaua-1986-szabo-attila-acasa-printre-eroi.json",
+    "cronici/2026-12-11-stire-marotta-chivu-mercato-ianuarie-inter-calhanoglu.json",
+    "cronici/2026-12-11-stire-olise-bayern-picior-hoffenheim-200-milioane.json",
     "cronici/2026-12-11-stire-sabau-alibec-subiect-inchis-protejez-grupul.json",
     "cronici/2026-12-11-stire-iordanescu-watford-birmingham-3-3-gradinita.json",
     "cronici/2026-12-11-stire-cantona-yamal-barcelona-manchester-united-de-sus.json",
@@ -194,14 +199,10 @@
     "cronici/2026-12-09-stire-bilbija-arbitru-kairat-craiova-vitebsk.json",
     "cronici/2026-12-09-stire-hagi-obiectiv-generatia-noastra-baraj-estonia.json",
     "cronici/2026-12-09-stire-hagi-bilant-2026-luna-neagra-planificare.json",
-    "cronici/2026-12-09-stire-chivu-dortmund-sa-fim-inter.json",
-    "cronici/2026-12-09-stire-dinamo-soro-prelungire-contract.json",
-    "cronici/2026-12-09-stire-kompany-bayern-slavia-3-5-fcsb.json",
-    "cronici/2026-12-09-stire-becali-renunta-gutea-am-nevoie-sa-castig.json",
-    "cronici/2026-12-09-poveste-jucator-costica-stefanescu.json",
-    "cronici/2026-12-09-video-premier-league-golurile-etapei-14.json"
+    "cronici/2026-12-09-stire-chivu-dortmund-sa-fim-inter.json"
   ],
   "actualizate": [
+    "cronici/2026-12-10-stire-copenhaga-lugano-1-1-cornelius-accidentat-craiova.json",
     "cronici/2026-12-10-stire-dioszegi-sepsi-gaura-mol-cinci-jucatori-salarii.json",
     "cronici/2026-12-07-stire-fcsb-mulahusejnovic-vojvodina-oferta-refuzata.json",
     "cronici/2026-12-08-stire-cassano-apara-chivu-inter-frosinone.json",
