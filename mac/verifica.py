@@ -26,6 +26,9 @@ import unicodedata
 import urllib.parse
 import xml.etree.ElementTree as ET
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import motor  # noqa: E402
+
 DEPOZIT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STARE = os.path.join(DEPOZIT, '.stare-mac')
 VAZUTE_LOCAL = os.path.join(STARE, 'vazute-local.json')
@@ -211,11 +214,11 @@ def main():
     unelte = ['Read', 'Write', 'Edit', 'Glob', 'Grep', 'WebSearch', 'Bash(git:*)', 'Bash(python3:*)', 'Bash(node:*)',
               'Bash(curl:*)', 'Bash(ls:*)', 'Bash(cat:*)', 'Bash(head:*)', 'Bash(grep:*)', 'Bash(wc:*)', 'Bash(date:*)']
     start = time.time()
-    r = subprocess.run(['claude', '-p', prompt, '--allowedTools', *unelte, '--max-turns', '80', '--output-format', 'text'],
-                       cwd=DEPOZIT, capture_output=True, text=True, timeout=3600)
-    raport = (r.stdout or r.stderr or '').strip()
+    # Motorul comun al redacției (mac/motor.py): Claude, model local sau auto, după ~/.config/redactie/motor.json.
+    raport, motor_folosit = motor.ruleaza(['claude', '-p', prompt, '--allowedTools', *unelte, '--max-turns', '80',
+                                           '--output-format', 'text'], 'eg.stiri', DEPOZIT, timeout=3600)
     prima = raport.splitlines()[0] if raport else 'Fără raport'
-    jurnal(f'Claude a terminat în {int(time.time() - start)}s: {prima}')
+    jurnal(f'Agentul ({motor_folosit}) a terminat în {int(time.time() - start)}s: {prima}')
     with open(os.path.join(STARE, 'ultimul-raport.txt'), 'w', encoding='utf-8') as f:
         f.write(raport)
     vazute_local = set(incarca(VAZUTE_LOCAL, []))
