@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-11-stire-denis-oncescu-portar-fundeni-dinamo.json",
+    "cronici/2026-12-11-stire-drammeh-u-cluj-craiova-contract.json",
+    "cronici/2026-12-11-stire-pochettino-ferguson-ianuarie-richarlison-united.json",
+    "cronici/2026-12-11-stire-malaga-funes-demis-barcelona-francis-bravo.json",
     "cronici/2026-12-11-stire-plzen-kovac-bournemouth-3-2.json",
     "cronici/2026-12-11-stire-boca-arruabarrena-marchesin-romero-plecari.json",
     "cronici/2026-12-11-stire-dibu-martinez-birmingham-cimitir-chelsea-villa.json",
@@ -195,11 +199,7 @@
     "cronici/2026-12-08-stire-dani-coman-garita-radunovic-fc-arges.json",
     "cronici/2026-12-08-stire-nicolescu-dinamo-club-liber-sigla.json",
     "cronici/2026-12-08-stire-dinamo-codrut-sandu-rechemare-corvinul.json",
-    "cronici/2026-12-08-stire-cosmescu-nuno-campos-discurs-obositor.json",
-    "cronici/2026-12-08-stire-textor-fifa-gremio-mirassol-botafogo.json",
-    "cronici/2026-12-08-stire-marica-demisie-burleanu-frf.json",
-    "cronici/2026-12-08-stire-fcsb-boutoutaou-becali-reghecampf-sepsi.json",
-    "cronici/2026-12-08-stire-emil-boc-cfr-depunctare-derby-cluj.json"
+    "cronici/2026-12-08-stire-cosmescu-nuno-campos-discurs-obositor.json"
   ],
   "actualizate": [
     "cronici/2026-12-10-stire-dioszegi-sepsi-gaura-mol-cinci-jucatori-salarii.json",
