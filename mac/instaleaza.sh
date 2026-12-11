@@ -17,6 +17,20 @@ cat > "$PLIST" <<PL
  <key>StandardErrorPath</key><string>$DEPOZIT/.stare-mac/launchd.log</string>
 </dict></plist>
 PL
-launchctl bootout "gui/$(id -u)" "$PLIST" 2>/dev/null || true
-launchctl bootstrap "gui/$(id -u)" "$PLIST"
+# porneste_agent <plist>: reactivează agentul (poate fi dezactivat cu launchctl disable), îl reîncarcă și reîncearcă;
+# eroarea „Bootstrap failed: 5” nu mai oprește instalarea celorlalte rutine.
+porneste_agent() {
+  local p="$1" eticheta; eticheta="$(basename "$1" .plist)"
+  plutil -lint -s "$p" || { echo "  $eticheta: plist invalid"; return 0; }
+  launchctl bootout "gui/$(id -u)" "$p" 2>/dev/null || launchctl bootout "gui/$(id -u)/$eticheta" 2>/dev/null || true
+  launchctl enable "gui/$(id -u)/$eticheta" 2>/dev/null || true
+  for i in 1 2 3 4 5; do
+    launchctl bootstrap "gui/$(id -u)" "$p" 2>/dev/null && { echo "  pornit: $eticheta"; return 0; }
+    launchctl print "gui/$(id -u)/$eticheta" >/dev/null 2>&1 && { echo "  pornit (deja incarcat): $eticheta"; return 0; }
+    sleep 2
+  done
+  echo "  NU am putut porni $eticheta: $(launchctl bootstrap "gui/$(id -u)" "$p" 2>&1 | head -1)"
+  return 0
+}
+porneste_agent "$PLIST"
 echo "Instalat. Test fără Claude: python3 mac/verifica.py --doar-lista"
