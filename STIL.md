@@ -57,5 +57,5 @@ Faptele vin din surse. Textul, ordinea ideilor, unghiul și titlul sunt ale noas
 ## Format HTML (`continut`)
 Doar `<p>`, `<strong>`, `<em>`, `<h3>`, `<ul>/<li>`, `<a>`. Fără stiluri inline, fără imagini în text.
 - Un `<h3>` e urmat mereu de cel puțin un paragraf.
-- La final: `<p><em>Surse:</em> …</p>` cu linkuri.
+- Sursele se citează în text, acolo unde e folosită informația („potrivit Gazzetta dello Sport”, „a declarat pentru Digi Sport”), opțional cu link pe numele publicației. **Fără listă „Surse:” la finalul articolului** (decizia redacției din 11.12.2026).
 - Legături interne: `<a href="ps:<id>">text</a>` spre articolele noastre (verifică întâi că fișierul există în `cronici/`).
