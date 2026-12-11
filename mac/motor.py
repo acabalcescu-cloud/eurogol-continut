@@ -141,6 +141,41 @@ def _env_baza():
     return env
 
 
+_AJUTOR = None
+
+
+def _optiuni_claude():
+    """Opțiunile pe care le cunoaște `claude` instalat pe Mac (versiunile vechi nu le au pe toate)."""
+    global _AJUTOR
+    if _AJUTOR is None:
+        try:
+            _AJUTOR = subprocess.run(['claude', '--help'], capture_output=True, text=True, timeout=30).stdout or ''
+        except (OSError, subprocess.SubprocessError):
+            _AJUTOR = ''
+    return _AJUTOR
+
+
+def _optiuni_suple(comanda):
+    """Pentru modelul local: doar uneltele rutinei, fără servere MCP, skill-uri și comenzi.
+    Instrucțiunile trimise modelului scad mult, deci fiecare pas al agentului e mult mai rapid."""
+    ajutor, extra = _optiuni_claude(), []
+    if '--tools' in ajutor and '--tools' not in comanda and '--allowedTools' in comanda:
+        nume, i = [], comanda.index('--allowedTools') + 1
+        while i < len(comanda) and not comanda[i].startswith('--'):
+            for t in comanda[i].replace(',', ' ').split():
+                t = t.split('(')[0].strip()
+                if t and t != 'WebSearch' and t not in nume:
+                    nume.append(t)
+            i += 1
+        if nume:
+            extra += ['--tools', ','.join(nume)]
+    if '--strict-mcp-config' in ajutor and '--strict-mcp-config' not in comanda:
+        extra.append('--strict-mcp-config')
+    if '--disable-slash-commands' in ajutor and '--disable-slash-commands' not in comanda:
+        extra.append('--disable-slash-commands')
+    return extra
+
+
 def pregateste_local(comanda, model, server, ciorne):
     """Aceeași comandă `claude -p ...`, dar cu modelul din Ollama (Claude Code vorbește cu Ollama direct)."""
     comanda = list(comanda)
@@ -151,6 +186,7 @@ def pregateste_local(comanda, model, server, ciorne):
     comanda = [c for c in comanda if c != 'WebSearch']  # serviciu Anthropic, nu există local
     if '--model' not in comanda:
         comanda += ['--model', model]
+    comanda += _optiuni_suple(comanda)
     env = _env_baza()
     env['ANTHROPIC_BASE_URL'] = server.rstrip('/')
     env['ANTHROPIC_AUTH_TOKEN'] = 'ollama'
