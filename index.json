@@ -1,5 +1,7 @@
 {
   "cronici": [
+    "cronici/2026-12-12-stire-becali-tanase-revine-fcsb-impresari-30000.json",
+    "cronici/2026-12-12-stire-burca-sepsi-fcsb-lipsa-de-curaj-teren.json",
     "cronici/2026-12-12-stire-becali-dragus-caterinca-fcsb-sepsi.json",
     "cronici/2026-12-12-stire-radunovic-fcsb-o-saptamana-prelungire.json",
     "cronici/2026-12-12-stire-manchester-city-chelsea-3-3-colwill-var.json",
@@ -197,9 +199,7 @@
     "cronici/2026-12-11-stire-pochettino-ferguson-ianuarie-richarlison-united.json",
     "cronici/2026-12-11-stire-malaga-funes-demis-barcelona-francis-bravo.json",
     "cronici/2026-12-11-stire-plzen-kovac-bournemouth-3-2.json",
-    "cronici/2026-12-11-stire-boca-arruabarrena-marchesin-romero-plecari.json",
-    "cronici/2026-12-11-stire-dibu-martinez-birmingham-cimitir-chelsea-villa.json",
-    "cronici/2026-12-11-stire-thiago-silva-psg-omagiu-parc-des-princes.json"
+    "cronici/2026-12-11-stire-boca-arruabarrena-marchesin-romero-plecari.json"
   ],
   "actualizate": [
     "cronici/2026-12-09-stire-manea-ianis-hagi-nu-am-oferta-scrisa-interes-real.json",
