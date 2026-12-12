@@ -427,17 +427,17 @@ function eg_import_coperta( $id, $art, $cale ) {
 /** Creează articolul. Întoarce ID-ul, 0 dacă exista deja, sau WP_Error. */
 /** Intervalul dintre două articole noi publicate, în minute: ales la întâmplare între MIN și MAX (media ~26 de minute, cam 55 de articole în 24 de ore). 0 = fără limită. */
 if ( ! defined( 'EG_INTERVAL_MIN' ) ) {
-	define( 'EG_INTERVAL_MIN', 18 );
+	define( 'EG_INTERVAL_MIN', 12 );
 }
 if ( ! defined( 'EG_INTERVAL_MAX' ) ) {
-	define( 'EG_INTERVAL_MAX', 34 );
+	define( 'EG_INTERVAL_MAX', 20 );
 }
 
 /**
  * Următorul loc liber în programul de publicare: un interval variabil (EG_INTERVAL_MIN–EG_INTERVAL_MAX minute) după ultimul articol
  * publicat sau programat, și nu înainte de data dorită (sau de acum).
  */
-function eg_import_slot( $data, $tz ) {
+function eg_import_slot( $data, $tz, $rezerva = true ) {
 	$min = (int) apply_filters( 'eg_interval_min', EG_INTERVAL_MIN );
 	$max = max( $min, (int) apply_filters( 'eg_interval_max', EG_INTERVAL_MAX ) );
 	if ( $max <= 0 ) {
@@ -448,8 +448,76 @@ function eg_import_slot( $data, $tz ) {
 	$dorit  = $data ? max( $data->getTimestamp(), time() ) : time();
 	$ultimul = (int) get_option( 'eg_ultima_publicare', 0 );
 	$slot   = max( $dorit, $ultimul + $pas );
-	update_option( 'eg_ultima_publicare', $slot, false );
+	if ( $rezerva ) {
+		update_option( 'eg_ultima_publicare', $slot, false );
+	}
 	return ( new DateTimeImmutable( '@' . $slot ) )->setTimezone( $tz );
+}
+
+/* Întârzierea maximă la coadă (decizia lui George, 12.12.2026): o știre care ar apărea la mai mult de 6 ore
+ * după momentul dorit nu mai e știre și rămâne ciornă, ca site-ul să nu publice noutăți vechi. */
+if ( ! defined( 'EG_INTARZIERE_MAX' ) ) {
+	define( 'EG_INTARZIERE_MAX', 6 * HOUR_IN_SECONDS );
+}
+
+/**
+ * O singură dată (12.12.2026): coada de articole programate e reluată de la zero. Articolele programate care
+ * ar depăși întârzierea maximă (scrise de mult) trec pe ciornă; celelalte primesc locuri noi, de acum, în ritmul nou.
+ */
+add_action( EG_IMPORT_HOOK, 'eg_import_curata_coada', 5 );
+function eg_import_curata_coada() {
+	if ( get_option( 'eg_coada_curatata' ) ) {
+		return;
+	}
+	if ( ! get_option( 'eg_coada_inceput' ) ) {
+		update_option( 'eg_coada_inceput', time(), false );
+		delete_option( 'eg_ultima_publicare' ); // coada pornește de acum
+	}
+	// Pe bucăți de câte 200, ca rularea să nu depășească timpul maxim al serverului; restul la următorul import (5 minute).
+	$ids = get_posts(
+		array(
+			'post_type'        => 'post',
+			'post_status'      => 'future',
+			'posts_per_page'   => 200,
+			'fields'           => 'ids',
+			'orderby'          => 'date',
+			'order'            => 'ASC',
+			'suppress_filters' => true,
+			'meta_query'       => array(
+				array( 'key' => '_eg_id', 'compare' => 'EXISTS' ),
+				array( 'key' => '_eg_coada_reluata', 'compare' => 'NOT EXISTS' ),
+			),
+		)
+	);
+	if ( ! $ids ) {
+		update_option( 'eg_coada_curatata', time(), false );
+		eg_import_jurnal( 'Coada reluată complet: ' . (int) get_option( 'eg_coada_ciorne', 0 ) . ' articole vechi trecute pe ciornă, ' . (int) get_option( 'eg_coada_reprogramate', 0 ) . ' reprogramate în ritmul nou.' );
+		return;
+	}
+	$tz     = wp_timezone();
+	$ciorne = 0;
+	$reprog = 0;
+	foreach ( $ids as $id ) {
+		$p = get_post( $id );
+		update_post_meta( $id, '_eg_coada_reluata', '1' );
+		if ( get_post_meta( $id, '_eg_video', true ) ) {
+			continue; // articolele video au ora lor, nu stau la coada știrilor
+		}
+		// Momentul în care știrea a intrat la coadă = data importului (ultima modificare a articolului programat).
+		$intrat = strtotime( $p->post_modified_gmt . ' UTC' );
+		if ( eg_import_slot( null, $tz, false )->getTimestamp() - $intrat > EG_INTARZIERE_MAX ) {
+			update_post_meta( $id, '_eg_expirat', '1' );
+			wp_update_post( array( 'ID' => $id, 'post_status' => 'draft' ) );
+			$ciorne++;
+			continue;
+		}
+		$loc = eg_import_slot( null, $tz )->format( 'Y-m-d H:i:s' );
+		wp_update_post( array( 'ID' => $id, 'post_status' => 'future', 'edit_date' => true, 'post_date' => $loc, 'post_date_gmt' => get_gmt_from_date( $loc ) ) );
+		$reprog++;
+	}
+	update_option( 'eg_coada_ciorne', (int) get_option( 'eg_coada_ciorne', 0 ) + $ciorne, false );
+	update_option( 'eg_coada_reprogramate', (int) get_option( 'eg_coada_reprogramate', 0 ) + $reprog, false );
+	eg_import_jurnal( 'Coada: ' . $ciorne . ' articole vechi pe ciornă, ' . $reprog . ' reprogramate (bucată de ' . count( $ids ) . ').' );
 }
 
 function eg_import_articol( $art, $cale ) {
@@ -472,11 +540,20 @@ function eg_import_articol( $art, $cale ) {
 			$data = null;
 		}
 	}
-	$status = ( 'draft' === ( $art['status'] ?? '' ) ) ? 'draft' : 'publish';
-	// Cadența: articolele noi apar la 18–34 de minute unul de altul (interval variabil); cele în plus așteaptă la coadă.
+	$status  = ( 'draft' === ( $art['status'] ?? '' ) ) ? 'draft' : 'publish';
+	$expirat = false;
+	// Cadența: articolele noi apar la 12–20 de minute unul de altul (interval variabil); cele în plus așteaptă la coadă.
 	// Articolele video nu stau la coada știrilor: apar la ora din „data_publicare”.
 	if ( 'publish' === $status && 'video' !== ( $art['tip'] ?? '' ) ) {
-		$data = eg_import_slot( $data, $tz );
+		$dorit = $data ? max( $data->getTimestamp(), time() ) : time();
+		$slot  = eg_import_slot( $data, $tz, false );
+		if ( $slot->getTimestamp() - $dorit > EG_INTARZIERE_MAX ) {
+			// Ar sta prea mult la coadă: rămâne ciornă (vezi EG_INTARZIERE_MAX).
+			$status = 'draft';
+			$expirat = true;
+		} else {
+			$data = eg_import_slot( $data, $tz );
+		}
 	}
 	if ( 'publish' === $status && $data && $data->getTimestamp() > time() + 60 ) {
 		$status = 'future';
@@ -499,6 +576,7 @@ function eg_import_articol( $art, $cale ) {
 			'_eg_autor_explicit' => empty( $art['autor'] ) ? '' : '1',
 			'_eg_video_rezumat' => esc_url_raw( (string) ( $art['video'] ?? '' ) ),
 			'_eg_video_sursa'   => sanitize_text_field( (string) ( $art['video_sursa'] ?? '' ) ),
+			'_eg_expirat'    => $expirat ? '1' : '',
 			'_eg_clasament'  => array_key_exists( 'clasament', $art ) ? ( $art['clasament'] ? sanitize_title( $art['clasament'] ) : 'nu' ) : '',
 		),
 	);

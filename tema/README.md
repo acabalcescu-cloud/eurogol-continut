@@ -38,3 +38,8 @@ Categoria vine din câmpul `categorie` al articolului. Slug-ul se face automat, 
 
 ## Coperțile
 Pe site, titlul stă peste imagine, deci coperțile nu au titlul scris pe ele. Sunt afișe cu rubrica scrisă mare: `node unelte/coperta-stire.js <date.json> <iesire.jpg>`, cu `{ "titlu", "rubrica", "subtitlu", "data" }`. Detalii în `INSTRUCTIUNI.md`.
+
+## Coada de publicare (12.12.2026)
+- Știrile apar la 12–20 de minute una de alta (`EG_INTERVAL_MIN`/`EG_INTERVAL_MAX` în `inc/import.php`).
+- O știre care ar apărea la mai mult de 6 ore după momentul dorit rămâne ciornă (`EG_INTARZIERE_MAX`), cu meta `_eg_expirat`.
+- La actualizarea la 2.11.0, coada veche a fost reluată o singură dată (`eg_import_curata_coada`): articolele programate de mult au trecut pe ciornă, celelalte au fost reprogramate de acum. Jurnalul importului arată câte.
