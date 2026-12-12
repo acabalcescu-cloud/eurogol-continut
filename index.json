@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-12-12-stire-niczuly-sepsi-un-an-si-jumatate-fara-meci.json",
+    "cronici/2026-12-12-stire-trevisani-chivu-inter-100-puncte-esposito.json",
+    "cronici/2026-12-12-stire-fcsb-boman-halmstad-negocieri-fundas-dreapta.json",
     "cronici/2026-12-12-stire-reghecampf-neaga-plecari-boutoutaou-batubinsika-labonne-arad.json",
     "cronici/2026-12-12-stire-cebotaru-derby-urile-nu-se-joaca-se-castiga-lefter.json",
     "cronici/2026-12-12-stire-bbc-lamine-yamal-risc-epuizare-minute-flick.json",
@@ -196,10 +199,7 @@
     "cronici/2026-12-10-stire-courtois-arbitraj-laliga-champions-rajatabla.json",
     "cronici/2026-12-10-stire-mourinho-pressing-arsenal-analiza-bbc.json",
     "cronici/2026-12-10-stire-nistor-reziliere-u-cluj-poli-timisoara-ianuarie.json",
-    "cronici/2026-12-09-stire-razvan-marin-aek-galatasaray-3-3-buruk-rota.json",
-    "cronici/2026-12-10-stire-nicolescu-stadion-dinamo-2029-primaria.json",
-    "cronici/2026-12-10-stire-mihalcea-uta-depunctare-te-afecteaza.json",
-    "cronici/2026-12-10-stire-robert-nita-cfr-intelegere-jucatori-faliment.json"
+    "cronici/2026-12-09-stire-razvan-marin-aek-galatasaray-3-3-buruk-rota.json"
   ],
   "actualizate": [
     "cronici/2026-12-11-stire-zavaleanu-cfr-14-milioane-insolventa.json",
