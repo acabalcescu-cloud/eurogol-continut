@@ -466,11 +466,12 @@ if ( ! defined( 'EG_INTARZIERE_MAX' ) ) {
  */
 add_action( EG_IMPORT_HOOK, 'eg_import_curata_coada', 5 );
 function eg_import_curata_coada() {
-	if ( get_option( 'eg_coada_curatata' ) ) {
+	// v2: a doua trecere, cu data din id-ul articolului (prima a folosit data ultimei modificări, schimbată de alte rutine).
+	if ( get_option( 'eg_coada_curatata_v2' ) ) {
 		return;
 	}
-	if ( ! get_option( 'eg_coada_inceput' ) ) {
-		update_option( 'eg_coada_inceput', time(), false );
+	if ( ! get_option( 'eg_coada_inceput_v2' ) ) {
+		update_option( 'eg_coada_inceput_v2', time(), false );
 		delete_option( 'eg_ultima_publicare' ); // coada pornește de acum
 	}
 	// Pe bucăți de câte 200, ca rularea să nu depășească timpul maxim al serverului; restul la următorul import (5 minute).
@@ -485,12 +486,12 @@ function eg_import_curata_coada() {
 			'suppress_filters' => true,
 			'meta_query'       => array(
 				array( 'key' => '_eg_id', 'compare' => 'EXISTS' ),
-				array( 'key' => '_eg_coada_reluata', 'compare' => 'NOT EXISTS' ),
+				array( 'key' => '_eg_coada_reluata_v2', 'compare' => 'NOT EXISTS' ),
 			),
 		)
 	);
 	if ( ! $ids ) {
-		update_option( 'eg_coada_curatata', time(), false );
+		update_option( 'eg_coada_curatata_v2', time(), false );
 		eg_import_jurnal( 'Coada reluată complet: ' . (int) get_option( 'eg_coada_ciorne', 0 ) . ' articole vechi trecute pe ciornă, ' . (int) get_option( 'eg_coada_reprogramate', 0 ) . ' reprogramate în ritmul nou.' );
 		return;
 	}
@@ -499,12 +500,14 @@ function eg_import_curata_coada() {
 	$reprog = 0;
 	foreach ( $ids as $id ) {
 		$p = get_post( $id );
-		update_post_meta( $id, '_eg_coada_reluata', '1' );
+		update_post_meta( $id, '_eg_coada_reluata_v2', '1' );
 		if ( get_post_meta( $id, '_eg_video', true ) ) {
 			continue; // articolele video au ora lor, nu stau la coada știrilor
 		}
-		// Momentul în care știrea a intrat la coadă = data importului (ultima modificare a articolului programat).
-		$intrat = strtotime( $p->post_modified_gmt . ' UTC' );
+		// Ziua în care a fost scrisă știrea = data din id („2026-11-27-stire-…”), considerată la 23:59, ora României.
+		$eg_id  = (string) get_post_meta( $id, '_eg_id', true );
+		$zi     = preg_match( '/^(\d{4}-\d{2}-\d{2})-/', $eg_id, $m ) ? date_create( $m[1] . ' 23:59:59', $tz ) : null;
+		$intrat = $zi ? $zi->getTimestamp() : strtotime( $p->post_modified_gmt . ' UTC' );
 		if ( eg_import_slot( null, $tz, false )->getTimestamp() - $intrat > EG_INTARZIERE_MAX ) {
 			update_post_meta( $id, '_eg_expirat', '1' );
 			wp_update_post( array( 'ID' => $id, 'post_status' => 'draft' ) );
