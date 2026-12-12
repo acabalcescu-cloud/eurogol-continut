@@ -1,5 +1,7 @@
 {
   "cronici": [
+    "cronici/2026-12-12-stire-nistor-comisioane-convocari-nationala.json",
+    "cronici/2026-12-12-stire-mm-stoica-padurariu-craiova-fenomenal-mora.json",
     "cronici/2026-12-12-stire-sumudica-ramane-cfr-doar-cu-lotul-intreg.json",
     "cronici/2026-12-12-stire-corriere-chivu-banchi-aparare-inter.json",
     "cronici/2026-12-12-stire-kroos-vinicius-banca-mourinho-echilibru.json",
@@ -197,9 +199,7 @@
     "cronici/2026-12-10-stire-carlos-mora-gol-kairat-dedicat-sotiei-craioveanu.json",
     "cronici/2026-12-10-stire-coelho-kairat-viroza-sa-ne-depasim-limitele.json",
     "cronici/2026-12-10-stire-romanchuk-suspendat-copenhaga-screciu-craiova.json",
-    "cronici/2026-12-10-stire-mantog-editorial-craiova-semifinala-conference-balaci-cartu.json",
-    "cronici/2026-12-10-stire-dragus-accidentare-menisc-antrenament-fcsb.json",
-    "cronici/2026-12-10-stire-cosmescu-craiova-puncte-programate-noroc.json"
+    "cronici/2026-12-10-stire-mantog-editorial-craiova-semifinala-conference-balaci-cartu.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-puscas-note-u-cluj-cfr-nicio-sansa-europa.json",
