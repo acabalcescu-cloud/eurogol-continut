@@ -523,6 +523,50 @@ function eg_import_curata_coada() {
 	eg_import_jurnal( 'Coada: ' . $ciorne . ' articole vechi pe ciornă, ' . $reprog . ' reprogramate (bucată de ' . count( $ids ) . ').' );
 }
 
+/**
+ * O singură dată (12.12.2026, v3): prima trecere a curățării a pus pe ciornă și știri scrise azi.
+ * Le readuce la coadă pe cele încă proaspete (data dorită în ultimele EG_INTARZIERE_MAX), în ordinea datei dorite.
+ */
+add_action( EG_IMPORT_HOOK, 'eg_import_recupereaza_azi', 6 );
+function eg_import_recupereaza_azi() {
+	if ( get_option( 'eg_recuperat_azi' ) ) {
+		return;
+	}
+	update_option( 'eg_recuperat_azi', time(), false );
+	$tz   = wp_timezone();
+	$azi  = wp_date( 'Y-m-d' );
+	$ieri = wp_date( 'Y-m-d', time() - DAY_IN_SECONDS );
+	$ids  = get_posts( array( 'post_type' => 'post', 'post_status' => 'draft', 'posts_per_page' => 300, 'fields' => 'ids', 'suppress_filters' => true, 'meta_key' => '_eg_expirat', 'meta_value' => '1' ) );
+	$lista = array();
+	foreach ( $ids as $id ) {
+		$eg_id = (string) get_post_meta( $id, '_eg_id', true );
+		if ( 0 !== strpos( $eg_id, $azi ) && 0 !== strpos( $eg_id, $ieri ) ) {
+			continue;
+		}
+		$art = eg_import_json( (string) get_post_meta( $id, '_eg_cale', true ) );
+		if ( is_wp_error( $art ) || empty( $art['data_publicare'] ) || 'draft' === ( $art['status'] ?? '' ) ) {
+			continue;
+		}
+		$dorit = date_create( $art['data_publicare'], $tz );
+		if ( $dorit && time() - $dorit->getTimestamp() <= EG_INTARZIERE_MAX ) {
+			$lista[ $id ] = $dorit->getTimestamp();
+		}
+	}
+	asort( $lista );
+	$n = 0;
+	foreach ( $lista as $id => $dorit ) {
+		$slot = eg_import_slot( new DateTimeImmutable( '@' . $dorit ), $tz, false );
+		if ( $slot->getTimestamp() - $dorit > EG_INTARZIERE_MAX ) {
+			continue;
+		}
+		$loc = eg_import_slot( new DateTimeImmutable( '@' . $dorit ), $tz )->format( 'Y-m-d H:i:s' );
+		delete_post_meta( $id, '_eg_expirat' );
+		wp_update_post( array( 'ID' => $id, 'post_status' => 'future', 'edit_date' => true, 'post_date' => $loc, 'post_date_gmt' => get_gmt_from_date( $loc ) ) );
+		$n++;
+	}
+	eg_import_jurnal( 'Recuperate la coadă: ' . $n . ' știri de azi puse pe ciornă de prima curățare.' );
+}
+
 function eg_import_articol( $art, $cale ) {
 	if ( empty( $art['id'] ) || empty( $art['titlu'] ) ) {
 		return new WP_Error( 'eg_camp', 'lipsește id sau titlu' );
