@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 
 DIR = os.path.expanduser('~/.config/redactie')
 CONFIG = os.path.join(DIR, 'motor.json')
@@ -30,7 +31,9 @@ IMPLICIT = {
     'publicare_directa_local': False,
     'ollama': 'http://localhost:11434',
     'model_local': 'qwen3.5:27b-q4_K_M',
+    'model_claude': 'sonnet',   # rutinele pe abonament folosesc Sonnet (nu Opus), 13.12.2026
     'pauza_limita_ore': 3,
+    'prioritate_ps': True,
     'rutine': {},
 }
 # Mesajele lui `claude -p` când abonamentul nu mai permite rulări (limita de 5 ore sau cea săptămânală).
@@ -208,6 +211,49 @@ def _executa(comanda, env, cwd, timeout):
         return f'Eroare la pornire: {e}'
 
 
+# --- Prioritatea Poveștilor Științei (George, 13.12.2026) -------------------------------------------
+# Cât timp o rutină PS scrie articole cu modelul local, rutinele EuroGol (eg.*) și FotbalRomânesc (fr.*)
+# care ar folosi același model nu pornesc (sar peste rulare) și se reiau singure la următoarea programare,
+# după ce articolele PS au fost scrise și urcate. Starea: ~/.config/redactie/prioritate-ps/<rutina>.json.
+PRIO = os.path.join(DIR, 'prioritate-ps')
+ALTELE = os.path.join(DIR, 'ruleaza-altele')
+PRIO_VALABIL = 4 * 3600      # o blocare mai veche de 4 ore se ignoră (rutina PS a murit fără să o elibereze)
+ALTELE_VALABIL = 2 * 3600
+
+
+def _fisiere_proaspete(director, valabil):
+    try:
+        return [f for f in os.listdir(director) if time.time() - os.path.getmtime(os.path.join(director, f)) < valabil]
+    except OSError:
+        return []
+
+
+def prioritate_ps_activa():
+    return bool(_fisiere_proaspete(PRIO, PRIO_VALABIL))
+
+
+def prioritate_ps_ia(nume):
+    os.makedirs(PRIO, exist_ok=True)
+    with open(os.path.join(PRIO, nume + '.json'), 'w') as f:
+        f.write(time.strftime('%Y-%m-%d %H:%M'))
+    _jurnal(f'{nume}: prioritate PS pornită; rutinele EuroGol/FotbalRomânesc pe modelul local fac pauză.')
+
+
+def prioritate_ps_elibereaza(nume):
+    try:
+        os.remove(os.path.join(PRIO, nume + '.json'))
+    except OSError:
+        return
+    _jurnal(f'{nume}: prioritate PS încheiată; rutinele EuroGol/FotbalRomânesc se reiau la următoarea programare.')
+
+
+def asteapta_altele(maxim=900):
+    """Așteaptă (cel mult `maxim` secunde) ca rulările EuroGol/FotbalRomânesc deja pornite să se termine."""
+    start = time.time()
+    while _fisiere_proaspete(ALTELE, ALTELE_VALABIL) and time.time() - start < maxim:
+        time.sleep(20)
+
+
 def ollama_merge(server):
     try:
         r = subprocess.run(['curl', '-s', '--max-time', '5', server.rstrip('/') + '/api/version'], capture_output=True, text=True)
@@ -216,7 +262,7 @@ def ollama_merge(server):
         return False
 
 
-def ruleaza(comanda, rutina, cwd, timeout=3600, ciorne=CIORNE_GENERIC, model_fortat=''):
+def _ruleaza(comanda, rutina, cwd, timeout=3600, ciorne=CIORNE_GENERIC, model_fortat=''):
     """Rulează comanda `claude -p ...` cu motorul rutinei. Întoarce (raport, motor_folosit).
     model_fortat: rulează pe modelul local dat, indiferent de configurație (ex. comutarea veche .stare-mac/model-local.txt)."""
     cfg = config()
@@ -229,6 +275,8 @@ def ruleaza(comanda, rutina, cwd, timeout=3600, ciorne=CIORNE_GENERIC, model_for
     if m == 'auto' and limita_pana_la():
         m = 'local'
     if m in ('claude', 'auto'):
+        if '--model' not in comanda:
+            comanda = comanda + ['--model', cfg.get('model_claude') or IMPLICIT['model_claude']]
         raport = _executa(_cu_caffeinate(comanda), _env_baza(), cwd, timeout)
         prima = raport.splitlines()[0] if raport else ''
         if not e_limita(prima if len(raport) > 400 else raport):
@@ -245,6 +293,27 @@ def ruleaza(comanda, rutina, cwd, timeout=3600, ciorne=CIORNE_GENERIC, model_for
     comanda_l, env = pregateste_local(comanda, model, server, ciorne)
     _jurnal(f'{rutina}: rulez cu modelul local {model}.')
     return _executa(comanda_l, env, cwd, timeout), 'local'
+
+
+def ruleaza(comanda, rutina, cwd, timeout=3600, ciorne=CIORNE_GENERIC, model_fortat=''):
+    """Ca _ruleaza, dar cu prioritatea PS: eg.* și fr.* pe modelul local sar peste rulare cât timp scrie PS."""
+    altele = rutina.split('.')[0] in ('eg', 'fr')
+    if not altele:
+        return _ruleaza(comanda, rutina, cwd, timeout, ciorne, model_fortat)
+    cfg = config()
+    if cfg.get('prioritate_ps', True) and prioritate_ps_activa() and (model_fortat or motor(rutina, cfg) in ('local', 'auto')):
+        _jurnal(f'{rutina}: pauză, Poveștile Științei au prioritate la modelul local.')
+        return 'Nimic nou (pauză: Poveștile Științei au prioritate la modelul local)', 'pauza'
+    os.makedirs(ALTELE, exist_ok=True)
+    semn = os.path.join(ALTELE, f'{rutina}-{os.getpid()}.json')
+    open(semn, 'w').write(time.strftime('%Y-%m-%d %H:%M'))
+    try:
+        return _ruleaza(comanda, rutina, cwd, timeout, ciorne, model_fortat)
+    finally:
+        try:
+            os.remove(semn)
+        except OSError:
+            pass
 
 
 if __name__ == '__main__':
