@@ -289,6 +289,36 @@ function eg_fb_trimite_unul( $imediat ) {
 	return true;
 }
 
+/**
+ * Postare manuală pe Facebook a unui articol anume, oricât de vechi (din Facebook Eurogol → lista de articole).
+ * Nu atinge coada automată și nu postează pe Instagram. Întoarce true dacă a postat.
+ */
+function eg_fb_posteaza_articol( $p ) {
+	$s = eg_fb_setari();
+	if ( ! $p || 'publish' !== $p->post_status || ! $s['token'] || ! $s['pagina_id'] ) {
+		return false;
+	}
+	$mesaj = html_entity_decode( get_the_title( $p ), ENT_QUOTES, 'UTF-8' );
+	if ( has_excerpt( $p ) ) {
+		$mesaj .= "\n\n" . html_entity_decode( wp_strip_all_tags( $p->post_excerpt ), ENT_QUOTES, 'UTF-8' );
+	}
+	$img = get_the_post_thumbnail_url( $p, 'full' );
+	if ( $img ) {
+		$mesaj .= "\n\n👉 Citește articolul: " . get_permalink( $p ) . "\n\n" . implode( ' ', eg_fb_hashtaguri( $p ) );
+		$r      = eg_fb_cerere( 'POST', $s['pagina_id'] . '/photos', array( 'url' => $img, 'caption' => $mesaj, 'access_token' => $s['token'] ) );
+	} else {
+		$mesaj .= "\n\n" . implode( ' ', eg_fb_hashtaguri( $p ) );
+		$r      = eg_fb_cerere( 'POST', $s['pagina_id'] . '/feed', array( 'message' => $mesaj, 'link' => get_permalink( $p ), 'access_token' => $s['token'] ) );
+	}
+	if ( is_wp_error( $r ) ) {
+		eg_fb_jurnal( 'eroare la postarea manuală a „' . get_the_title( $p ) . '”: ' . $r->get_error_message() );
+		return false;
+	}
+	update_post_meta( $p->ID, '_eg_fb_post', $r['id'] ?? 'trimis' );
+	eg_fb_jurnal( 'postat manual „' . get_the_title( $p ) . '”.' );
+	return true;
+}
+
 /* ---------- Instagram (prin pagina de Facebook) ---------- */
 
 /** Caută contul de Instagram profesional legat de pagină; întoarce numele de utilizator, '' sau WP_Error. */
@@ -423,6 +453,10 @@ function eg_fb_pagina() {
 			$pid = absint( $_POST['post_id'] ?? 0 );
 			$pp  = $pid ? get_post( $pid ) : null;
 			$mesaj = ( $pp && eg_ig_posteaza( $pp, true ) ) ? 'Am postat din nou pe Instagram: „' . get_the_title( $pp ) . '”.' : 'Nu s-a putut posta pe Instagram; vezi jurnalul din Instrumente → Import Eurogol.';
+		} elseif ( 'fb_din_nou' === $a && $s['token'] ) {
+			$pid   = absint( $_POST['post_id'] ?? 0 );
+			$pp    = $pid ? get_post( $pid ) : null;
+			$mesaj = ( $pp && eg_fb_posteaza_articol( $pp ) ) ? 'Am postat pe Facebook: „' . get_the_title( $pp ) . '”.' : 'Nu s-a putut posta pe Facebook; vezi jurnalul din Instrumente → Import Eurogol.';
 		} elseif ( 'deconecteaza' === $a ) {
 			delete_option( 'eg_fb' );
 			delete_option( 'eg_fb_coada' );
@@ -490,6 +524,13 @@ function eg_fb_pagina() {
 					<td><textarea readonly rows="7" style="width:100%"><?php echo esc_textarea( function_exists( 'eg_ig_text' ) ? eg_ig_text( $pp ) : '' ); ?></textarea></td>
 					<td style="width:200px">
 						<?php if ( $post_ig ) : ?><p>✅ postat <?php echo $cand ? esc_html( wp_date( 'Y-m-d H:i', $cand ) ) : ''; ?></p><?php else : ?><p>nepostat</p><?php endif; ?>
+						<?php $post_fb = get_post_meta( $pp->ID, '_eg_fb_post', true ); ?>
+						<p><?php echo $post_fb ? '✅ pe Facebook' : 'nepostat pe Facebook'; ?></p>
+						<form method="post">
+							<?php wp_nonce_field( 'eg_fb' ); ?>
+							<input type="hidden" name="post_id" value="<?php echo (int) $pp->ID; ?>">
+							<button class="button" name="eg_fb_actiune" value="fb_din_nou" onclick="return confirm('Postezi acest articol pe pagina de Facebook?');"><?php echo $post_fb ? 'Postează din nou pe Facebook' : 'Postează pe Facebook'; ?></button>
+						</form>
 						<form method="post">
 							<?php wp_nonce_field( 'eg_fb' ); ?>
 							<input type="hidden" name="post_id" value="<?php echo (int) $pp->ID; ?>">
