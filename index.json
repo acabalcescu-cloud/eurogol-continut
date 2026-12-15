@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-15-poveste-jucator-nicolae-ungureanu.json",
     "cronici/2026-12-13-stire-marca-morata-florentino-aperribay-liga-opt-echipe.json",
     "cronici/2026-12-13-stire-inter-torino-3-3-chivu-24-goluri-2004.json",
     "cronici/2026-12-13-stire-danciulescu-fcsb-nu-impresioneaza-formula-standard.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-11-stire-ioanitoaia-depunctari-legea-insolventei-fcsb.json",
     "cronici/2026-12-11-stire-cartu-play-off-18-echipe-hagi.json",
     "cronici/2026-12-11-stire-arena-nationala-acoperis-functional-finala-2028.json",
-    "cronici/2026-12-11-stire-gutea-pirvu-voluntari-dinamo-transfer.json",
-    "cronici/2026-12-11-stire-dragus-apropiati-menisc-sepsi-marica-extrema.json"
+    "cronici/2026-12-11-stire-gutea-pirvu-voluntari-dinamo-transfer.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-iordanescu-qpr-watford-3-2-cadouri.json",
