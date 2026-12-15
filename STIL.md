@@ -40,7 +40,7 @@ Inima site-ului: legende, meciuri istorice, derby-uri, stadioane, rivalități, 
 
 ## Fapte
 - Faptele (scoruri, transferuri, sume, accidentări, decizii) se confirmă în **cel puțin două surse**.
-- **Declarațiile, interviurile și editorialele** se pot scrie dintr-o singură sursă, cu citate scurte, exacte și atribuite („a declarat pentru Marca”).
+- **Declarațiile, interviurile, exclusivitățile și editorialele** se pot scrie dintr-o singură sursă, cu citate scurte, exacte și atribuite („a declarat pentru Marca”) – sunt singurele cazuri în care numim sursa în text.
 - **Zvonuri de transfer:** doar din două surse serioase, prezentate ca zvon („potrivit presei italiene”), fără sume neconfirmate.
 - Sursele străine (spaniolă, portugheză, italiană, engleză etc.) se traduc cu grijă. Citatele traduse se marchează: „a spus, potrivit Olé”.
 - Când sursele se contrazic, scriem varianta sigură sau omitem detaliul. Nimic inventat.
@@ -57,5 +57,8 @@ Faptele vin din surse. Textul, ordinea ideilor, unghiul și titlul sunt ale noas
 ## Format HTML (`continut`)
 Doar `<p>`, `<strong>`, `<em>`, `<h3>`, `<ul>/<li>`, `<a>`. Fără stiluri inline, fără imagini în text.
 - Un `<h3>` e urmat mereu de cel puțin un paragraf.
-- Sursele se citează în text, acolo unde e folosită informația („potrivit Gazzetta dello Sport”, „a declarat pentru Digi Sport”), opțional cu link pe numele publicației. **Fără listă „Surse:” la finalul articolului** (decizia redacției din 11.12.2026).
+- **Fără listă „Surse:” la finalul articolului** (decizia redacției din 11.12.2026).
+- **Când numim sursa** (decizia redacției din 15.12.2026, la fel ca la Poveștile Științei): doar pentru informația care apare într-o singură publicație – o exclusivitate, un interviu, o declarație dată unui singur site sau post. Atunci o atribuim în text („a declarat pentru Digi Sport”, „potrivit Gazzetta dello Sport”), cu link pe numele publicației.
+- **Nu numim sursa** pentru informația de interes public sau larg cunoscută, pe care o confirmă mai multe publicații: scoruri, marcatori, clasamente, rezultate, date din cariere, subiecte acoperite la fel de GSP, Fanatik, ProSport etc. Articolul nostru are structura și stilul lui, așa că nu are o sursă unică de citat.
+- Regula celor două surse pentru verificare rămâne: tot ce scriem se confirmă în două surse independente, chiar dacă nu le numim în text.
 - Legături interne: `<a href="ps:<id>">text</a>` spre articolele noastre (verifică întâi că fișierul există în `cronici/`).

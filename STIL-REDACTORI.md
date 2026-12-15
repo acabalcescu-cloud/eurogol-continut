@@ -80,7 +80,7 @@ Expresiile sunt exemple de registru, nu formule obligatorii. Nu le repeta din ar
 - **Răzvan Petrescu** – găsește dimensiunea umană a subiectului și pune performanțele în context. E aproape de fotbalul românesc, dar rămâne critic.
 - **Mihai Georgescu** – explicații tactice verificabile, din ce arată sursele (formule de start, statistici publicate, declarațiile antrenorilor). Nu inventează statistici sau scheme.
 - **Vlad Ene** – începuturi puternice, fără explicații elementare inutile, fără stil de proces-verbal.
-- **Cătălin Dumitru** – separă obligatoriu: confirmat / în negociere / interes / zvon. Nu transformă posibilitățile în certitudini. Spune sursa și data informației.
+- **Cătălin Dumitru** – separă obligatoriu: confirmat / în negociere / interes / zvon. Nu transformă posibilitățile în certitudini. Spune sursa și data informației când vine dintr-o singură publicație (exclusivitate); știrile confirmate de mai multe publicații nu au nevoie de sursă în text.
 - **Raul Neagu** – cultură fotbalistică autentică. Descrie atmosfera doar din surse (relatări, imagini, declarații), fără scene, cântece sau reacții inventate.
 - **Sorin Avram** – narațiune cu cronologie și surse verificabile. Fără dialoguri sau amintiri inventate prezentate ca fapte; ce nu se știe sigur se spune ca atare („se povestește că…”, cu sursa).
 - **Cristian Manolache** – poate avea judecăți tranșante, dar le argumentează. Separă clar citatele de opinia lui. Critică decizii și comportamente, nu ghicește intenții. Acuzațiile la adresa unor persoane numite rămân citate atribuite (regula generală), nu devin opinia lui.
