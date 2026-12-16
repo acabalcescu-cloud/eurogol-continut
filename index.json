@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-16-video-atletico-madrid-valencia.json",
+    "cronici/2026-12-16-video-juventus-monza.json",
+    "cronici/2026-12-16-video-hoffenheim-bayern.json",
+    "cronici/2026-12-16-video-napoli-milan.json",
+    "cronici/2026-12-16-video-real-madrid-osasuna.json",
     "cronici/2026-12-16-poveste-jucator-mircea-irimescu.json",
     "cronici/2026-12-16-poveste-jucator-ladislau-boloni.json",
     "cronici/2026-12-16-video-malaga-barcelona.json",
@@ -194,12 +199,7 @@
     "cronici/2026-12-11-stire-u-cluj-gutea-compagno-lukic-constantea.json",
     "cronici/2026-12-11-stire-burca-fcsb-sepsi-fotbal-total-motivatie.json",
     "cronici/2026-12-11-stire-craiova-traseu-champions-league-cap-de-serie.json",
-    "cronici/2026-12-11-stire-camora-cfr-visator-sumudica-mesaj.json",
-    "cronici/2026-12-11-stire-constantea-nistor-plecare-lucrurile-sunt-clare.json",
-    "cronici/2026-12-11-stire-arbitri-fifa-2027-george-roman-radu-petrescu-var.json",
-    "cronici/2026-12-11-stire-inter-thuram-zielinski-fara-leziuni-torino.json",
-    "cronici/2026-12-11-stire-wirtz-jucatorul-lunii-noiembrie-liverpool.json",
-    "cronici/2026-12-11-stire-premier-league-noua-echipe-nicio-victorie-europa.json"
+    "cronici/2026-12-11-stire-camora-cfr-visator-sumudica-mesaj.json"
   ],
   "actualizate": [
     "cronici/2026-12-16-video-otelul-petrolul.json",
