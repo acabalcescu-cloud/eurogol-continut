@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-16-poveste-jucator-marin-dragnea.json",
     "cronici/2026-12-16-video-atletico-madrid-valencia.json",
     "cronici/2026-12-16-video-juventus-monza.json",
     "cronici/2026-12-16-video-hoffenheim-bayern.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-11-stire-zavaleanu-cfr-14-milioane-insolventa.json",
     "cronici/2026-12-11-stire-u-cluj-gutea-compagno-lukic-constantea.json",
     "cronici/2026-12-11-stire-burca-fcsb-sepsi-fotbal-total-motivatie.json",
-    "cronici/2026-12-11-stire-craiova-traseu-champions-league-cap-de-serie.json",
-    "cronici/2026-12-11-stire-camora-cfr-visator-sumudica-mesaj.json"
+    "cronici/2026-12-11-stire-craiova-traseu-champions-league-cap-de-serie.json"
   ],
   "actualizate": [
     "cronici/2026-12-16-video-otelul-petrolul.json",
