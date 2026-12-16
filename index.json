@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-16-video-malaga-barcelona.json",
+    "cronici/2026-12-16-video-csikszereda-farul.json",
+    "cronici/2026-12-16-video-corvinul-botosani.json",
+    "cronici/2026-12-16-video-fcsb-sepsi.json",
+    "cronici/2026-12-16-video-u-cluj-cfr-cluj.json",
     "cronici/2026-12-16-poveste-jucator-aurel-ticleanu.json",
     "cronici/2026-12-16-video-lazio-roma.json",
     "cronici/2026-12-16-video-inter-torino.json",
@@ -194,14 +199,10 @@
     "cronici/2026-12-11-stire-wirtz-jucatorul-lunii-noiembrie-liverpool.json",
     "cronici/2026-12-11-stire-premier-league-noua-echipe-nicio-victorie-europa.json",
     "cronici/2026-12-11-stire-cfr-cluj-tribunal-roata-faget-contestatie-respinsa.json",
-    "cronici/2026-12-11-stire-reghecampf-play-off-cupe-europene-regula-u21.json",
-    "cronici/2026-12-11-stire-armstrong-rangers-dinamo-doua-milioane.json",
-    "cronici/2026-12-11-stire-farul-sedinta-sabau-alibec-marica.json",
-    "cronici/2026-12-11-stire-dani-coman-rotaru-multumiri-amanare-arges-craiova.json",
-    "cronici/2026-12-11-stire-dan-sucu-genoa-a-cap-23-la-suta.json",
-    "cronici/2026-12-11-stire-reghecampf-nu-pleaca-mc-alger-grupele-champions-league.json"
+    "cronici/2026-12-11-stire-reghecampf-play-off-cupe-europene-regula-u21.json"
   ],
   "actualizate": [
+    "cronici/2026-12-16-video-otelul-petrolul.json",
     "cronici/2026-12-13-stire-palmeiras-mamelodi-penalty-abel-ferreira-justo-invingator.json",
     "cronici/2026-12-12-stire-udinese-frosinone-2-3-monterisi-fara-birligea.json",
     "cronici/2026-12-12-stire-sumudica-patru-jucatori-au-plans-vestiar-cfr.json",
