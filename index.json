@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-16-poveste-jucator-mircea-irimescu.json",
     "cronici/2026-12-16-poveste-jucator-ladislau-boloni.json",
     "cronici/2026-12-16-video-malaga-barcelona.json",
     "cronici/2026-12-16-video-csikszereda-farul.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-11-stire-arbitri-fifa-2027-george-roman-radu-petrescu-var.json",
     "cronici/2026-12-11-stire-inter-thuram-zielinski-fara-leziuni-torino.json",
     "cronici/2026-12-11-stire-wirtz-jucatorul-lunii-noiembrie-liverpool.json",
-    "cronici/2026-12-11-stire-premier-league-noua-echipe-nicio-victorie-europa.json",
-    "cronici/2026-12-11-stire-cfr-cluj-tribunal-roata-faget-contestatie-respinsa.json"
+    "cronici/2026-12-11-stire-premier-league-noua-echipe-nicio-victorie-europa.json"
   ],
   "actualizate": [
     "cronici/2026-12-16-video-otelul-petrolul.json",
