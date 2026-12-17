@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-17-video-bologna-palermo.json",
+    "cronici/2026-12-17-video-arosa-atletico-madrid.json",
+    "cronici/2026-12-17-video-crystal-palace-sunderland.json",
+    "cronici/2026-12-17-video-zaragoza-barcelona.json",
+    "cronici/2026-12-17-video-espanyol-celta.json",
     "cronici/2026-12-17-poveste-jucator-bogdan-lobont.json",
     "cronici/2026-12-17-video-manchester-city-bradford.json",
     "cronici/2026-12-17-video-liverpool-bournemouth.json",
@@ -194,12 +199,7 @@
     "cronici/2026-12-11-stire-arteta-monstrul-pe-care-l-am-creat-arsenal-bournemouth.json",
     "cronici/2026-12-11-stire-joaquin-papa-flamengo-independiente-del-valle-bielsa.json",
     "cronici/2026-12-11-stire-goian-craiova-titlu-rotaru.json",
-    "cronici/2026-12-11-stire-kairat-coelho-mironica-pulhac-exagerari.json",
-    "cronici/2026-12-11-stire-goian-becali-vestiar-cu-ou-si-otet.json",
-    "cronici/2026-12-11-stire-kahn-bayern-ceasul-autosuficienta.json",
-    "cronici/2026-12-11-stire-rodrygo-revine-antrenamente-real-madrid.json",
-    "cronici/2026-12-11-stire-abel-ferreira-miguel-cardoso-palmeiras-mamelodi.json",
-    "cronici/2026-12-11-stire-flick-contract-2031-pas-cu-pas-barcelona.json"
+    "cronici/2026-12-11-stire-kairat-coelho-mironica-pulhac-exagerari.json"
   ],
   "actualizate": [
     "cronici/2026-12-10-stire-arteta-real-madrid-ciudat-konsa-mbappe.json",
