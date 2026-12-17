@@ -47,7 +47,13 @@ OFICIALE = {
 # Canale verificate după adresă (numele „Superliga” e folosit și de canale străine sau neoficiale).
 OFICIALE_URL = {
     '@superligaromaniei',   # Superliga România – canalul oficial al ligii (rezumate „… | REZUMAT”)
-    '@digisportoficial', '@primasporttv',
+    '@digisportoficial', '@primasporttv', '@orangesportromania',
+    # Competiții, federații și televiziuni (verificate după adresă, 17.12.2026)
+    '@ligue1', '@theefl', '@rfefutbol', '@cbssportsgolazoeurope',
+    # Canalele oficiale ale cluburilor
+    '@arsenal', '@realmadrid', '@liverpoolfc', '@acmilan', '@inter', '@juventus', '@fcbarcelona',
+    '@atleticodemadrid', '@avfcofficial', '@leedsunited', '@sunderlandafc', '@brentfordfc', '@sevillafc',
+    '@deportivoalaves1921',
 }
 
 
