@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-17-poveste-jucator-bogdan-lobont.json",
     "cronici/2026-12-17-video-manchester-city-bradford.json",
     "cronici/2026-12-17-video-liverpool-bournemouth.json",
     "cronici/2026-12-17-video-psg-mamelodi-sundowns.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-11-stire-kahn-bayern-ceasul-autosuficienta.json",
     "cronici/2026-12-11-stire-rodrygo-revine-antrenamente-real-madrid.json",
     "cronici/2026-12-11-stire-abel-ferreira-miguel-cardoso-palmeiras-mamelodi.json",
-    "cronici/2026-12-11-stire-flick-contract-2031-pas-cu-pas-barcelona.json",
-    "cronici/2026-12-11-stire-navi-pillay-fifa-infantino-situatie-alarmanta.json"
+    "cronici/2026-12-11-stire-flick-contract-2031-pas-cu-pas-barcelona.json"
   ],
   "actualizate": [
     "cronici/2026-12-10-stire-arteta-real-madrid-ciudat-konsa-mbappe.json",
