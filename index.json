@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-17-video-girona-alaves.json",
+    "cronici/2026-12-17-video-rayo-majadahonda-osasuna.json",
+    "cronici/2026-12-17-video-reus-real-sociedad.json",
+    "cronici/2026-12-17-video-sant-andreu-valencia.json",
     "cronici/2026-12-17-poveste-jucator-florentin-petre.json",
     "cronici/2026-12-17-poveste-jucator-cosmin-contra.json",
     "cronici/2026-12-17-poveste-jucator-cristian-chivu.json",
@@ -195,13 +199,19 @@
     "cronici/2026-12-11-stire-eberl-lewandowski-bayern-kane.json",
     "cronici/2026-12-11-stire-branchini-allegri-spania-real-madrid-napoli.json",
     "cronici/2026-12-11-stire-gabriel-jesus-branchini-palmeiras-barcelona.json",
-    "cronici/2026-12-11-stire-frf-precizari-depunctari-comisie-independenta-insolventa.json",
-    "cronici/2026-12-11-stire-cordea-vandut-zavaleanu-yunnan-yukun-creditori.json",
-    "cronici/2026-12-11-stire-mora-stevanovic-echipa-etapei-conference-league-copenhaga.json",
-    "cronici/2026-12-11-stire-haaland-barcelona-inviabil-salariu-sport.json",
-    "cronici/2026-12-11-stire-arteta-monstrul-pe-care-l-am-creat-arsenal-bournemouth.json"
+    "cronici/2026-12-11-stire-frf-precizari-depunctari-comisie-independenta-insolventa.json"
   ],
   "actualizate": [
+    "cronici/2026-12-11-stire-celtic-hogh-omonia-penalty-oneill-no-10.json",
+    "cronici/2026-12-11-stire-echeverri-prestianni-benfica-ofi-6-1-prieteni.json",
+    "cronici/2026-12-10-stire-ionut-radu-celta-marseille-1-1-parada-67.json",
+    "cronici/2026-12-12-stire-iordanescu-qpr-watford-3-2-cadouri.json",
+    "cronici/2026-12-10-stire-hapoel-juventus-1-5-giulesti-ekhator-kolo-muani.json",
+    "cronici/2026-12-11-stire-camarda-primul-gol-milan-sunderland-3-0-amorim.json",
+    "cronici/2026-12-11-stire-corbu-lech-poznan-ferencvaros-prima-infrangere.json",
+    "cronici/2026-12-11-stire-hurzeler-brighton-monaco-2-2-am-aruncat-victoria.json",
+    "cronici/2026-12-11-stire-plzen-kovac-bournemouth-3-2.json",
+    "cronici/2026-12-11-stire-sarri-samardzic-atalanta-riga-craiova.json",
     "cronici/2026-12-10-stire-arteta-real-madrid-ciudat-konsa-mbappe.json",
     "cronici/2026-12-10-stire-mourinho-arsenal-real-2-4-jucatorii-sa-vorbeasca.json",
     "cronici/2026-12-10-stire-mourinho-pressing-arsenal-analiza-bbc.json",
@@ -239,7 +249,6 @@
     "cronici/2026-12-09-stire-palmeiras-toluca-2-1-sosa-intercontinentala.json",
     "cronici/2026-12-09-stire-kubiak-slavia-bayern-santier-debut-romania.json",
     "cronici/2026-12-09-stire-kompany-bayern-slavia-3-5-fcsb.json",
-    "cronici/2026-12-12-stire-iordanescu-qpr-watford-3-2-cadouri.json",
     "cronici/2026-12-12-stire-inter-bisseck-exclus-lot-torino-comunicat.json",
     "cronici/2026-12-13-stire-garita-oferte-turcia-china-nimic-din-romania.json",
     "cronici/2026-12-09-stire-manea-ianis-hagi-nu-am-oferta-scrisa-interes-real.json",
