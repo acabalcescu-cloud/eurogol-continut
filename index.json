@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-17-poveste-jucator-romulus-gabor.json",
     "cronici/2026-12-17-poveste-jucator-marcel-coras.json",
     "cronici/2026-12-16-poveste-jucator-ionel-augustin.json",
     "cronici/2026-12-16-poveste-jucator-marin-dragnea.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-11-stire-studiu-fotbalisti-risc-dublu-boala-neuronului-motor.json",
     "cronici/2026-12-11-stire-craiova-coeficient-romania-79-la-suta.json",
     "cronici/2026-12-11-stire-inter-chivu-pastore-club-vinovat-marotta.json",
-    "cronici/2026-12-11-stire-zavaleanu-cfr-14-milioane-insolventa.json",
-    "cronici/2026-12-11-stire-u-cluj-gutea-compagno-lukic-constantea.json"
+    "cronici/2026-12-11-stire-zavaleanu-cfr-14-milioane-insolventa.json"
   ],
   "actualizate": [
     "cronici/2026-12-16-video-otelul-petrolul.json",
