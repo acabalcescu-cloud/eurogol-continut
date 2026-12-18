@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-18-poveste-jucator-ionel-ganea.json",
     "cronici/2026-12-18-video-fleetwood-everton.json",
     "cronici/2026-12-18-video-panathinaikos-brighton.json",
     "cronici/2026-12-18-video-ajax-getafe.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-11-stire-mm-stoica-fcsb-titlu-fundatia-ngezana.json",
     "cronici/2026-12-11-stire-sandoi-al-hamlawi-cinci-jucatori-craiova-plecare.json",
     "cronici/2026-12-11-stire-mm-stoica-erlingmark-costicea-fcsb.json",
-    "cronici/2026-12-11-stire-tresoldi-bayern-club-brugge-ianuarie.json",
-    "cronici/2026-12-11-stire-yuri-alberto-corinthians-audienta-fara-acord.json"
+    "cronici/2026-12-11-stire-tresoldi-bayern-club-brugge-ianuarie.json"
   ],
   "actualizate": [
     "cronici/2026-12-11-stire-celtic-hogh-omonia-penalty-oneill-no-10.json",
