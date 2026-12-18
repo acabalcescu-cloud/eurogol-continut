@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-18-video-cfr-cluj-corvinul.json",
     "cronici/2026-12-18-poveste-jucator-razvan-rat.json",
     "cronici/2026-12-18-poveste-jucator-eduard-stancioiu.json",
     "cronici/2026-12-18-poveste-jucator-marius-popa.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-mm-stoica-becali-singurul-hegemonia-craiovei.json",
     "cronici/2026-12-12-stire-puscas-note-u-cluj-cfr-nicio-sansa-europa.json",
     "cronici/2026-12-12-stire-ganso-pleaca-fluminense-santos-neymar.json",
-    "cronici/2026-12-12-stire-sumudica-statistici-m-am-imbolnavit-u-cluj-cfr.json",
-    "cronici/2026-12-12-stire-nistor-ramas-bun-cluj-arena-regret-trofeu.json"
+    "cronici/2026-12-12-stire-sumudica-statistici-m-am-imbolnavit-u-cluj-cfr.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
