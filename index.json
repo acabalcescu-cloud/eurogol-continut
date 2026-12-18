@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-18-poveste-jucator-catalin-hildan.json",
     "cronici/2026-12-17-poveste-jucator-erik-lincar.json",
     "cronici/2026-12-17-video-girona-alaves.json",
     "cronici/2026-12-17-video-rayo-majadahonda-osasuna.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-11-stire-zavaleanu-varga-vine-cu-bani-cfr.json",
     "cronici/2026-12-11-stire-de-bruyne-psv-napoli-dennis-man.json",
     "cronici/2026-12-11-stire-eberl-lewandowski-bayern-kane.json",
-    "cronici/2026-12-11-stire-branchini-allegri-spania-real-madrid-napoli.json",
-    "cronici/2026-12-11-stire-gabriel-jesus-branchini-palmeiras-barcelona.json"
+    "cronici/2026-12-11-stire-branchini-allegri-spania-real-madrid-napoli.json"
   ],
   "actualizate": [
     "cronici/2026-12-11-stire-celtic-hogh-omonia-penalty-oneill-no-10.json",
