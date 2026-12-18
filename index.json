@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-18-video-granada-athletic.json",
+    "cronici/2026-12-18-video-pafos-hearts.json",
+    "cronici/2026-12-18-video-crvena-zvezda-trabzonspor.json",
+    "cronici/2026-12-18-video-monaco-lincoln-red-imps.json",
+    "cronici/2026-12-18-video-atalanta-mjallby.json",
     "cronici/2026-12-18-poveste-jucator-ionel-ganea.json",
     "cronici/2026-12-18-video-fleetwood-everton.json",
     "cronici/2026-12-18-video-panathinaikos-brighton.json",
@@ -194,14 +199,10 @@
     "cronici/2026-12-12-stire-nistor-ramas-bun-cluj-arena-regret-trofeu.json",
     "cronici/2026-12-12-stire-codrea-gol-derby-u-cluj-cfr-ii-batem.json",
     "cronici/2026-12-12-stire-mutu-craiova-va-domina-urmatorii-ani.json",
-    "cronici/2026-12-12-stire-bbc-calcul-depunctare-manchester-city.json",
-    "cronici/2026-12-12-stire-yuri-alberto-liber-instanta-corinthians.json",
-    "cronici/2026-12-11-stire-mm-stoica-fcsb-titlu-fundatia-ngezana.json",
-    "cronici/2026-12-11-stire-sandoi-al-hamlawi-cinci-jucatori-craiova-plecare.json",
-    "cronici/2026-12-11-stire-mm-stoica-erlingmark-costicea-fcsb.json",
-    "cronici/2026-12-11-stire-tresoldi-bayern-club-brugge-ianuarie.json"
+    "cronici/2026-12-12-stire-bbc-calcul-depunctare-manchester-city.json"
   ],
   "actualizate": [
+    "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
     "cronici/2026-12-11-stire-celtic-hogh-omonia-penalty-oneill-no-10.json",
     "cronici/2026-12-11-stire-echeverri-prestianni-benfica-ofi-6-1-prieteni.json",
     "cronici/2026-12-10-stire-ionut-radu-celta-marseille-1-1-parada-67.json",
