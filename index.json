@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-18-video-fleetwood-everton.json",
+    "cronici/2026-12-18-video-panathinaikos-brighton.json",
+    "cronici/2026-12-18-video-ajax-getafe.json",
+    "cronici/2026-12-18-video-real-avila-real-madrid.json",
     "cronici/2026-12-18-poveste-jucator-laurentiu-rosu.json",
     "cronici/2026-12-18-poveste-jucator-adrian-mutu.json",
     "cronici/2026-12-18-poveste-jucator-catalin-hildan.json",
@@ -195,11 +199,7 @@
     "cronici/2026-12-11-stire-sandoi-al-hamlawi-cinci-jucatori-craiova-plecare.json",
     "cronici/2026-12-11-stire-mm-stoica-erlingmark-costicea-fcsb.json",
     "cronici/2026-12-11-stire-tresoldi-bayern-club-brugge-ianuarie.json",
-    "cronici/2026-12-11-stire-yuri-alberto-corinthians-audienta-fara-acord.json",
-    "cronici/2026-12-11-stire-cardoso-evangelista-tricou-palmeiras-mamelodi.json",
-    "cronici/2026-12-11-stire-mm-stoica-sefia-lpf-ridicol.json",
-    "cronici/2026-12-11-stire-zavaleanu-varga-vine-cu-bani-cfr.json",
-    "cronici/2026-12-11-stire-de-bruyne-psv-napoli-dennis-man.json"
+    "cronici/2026-12-11-stire-yuri-alberto-corinthians-audienta-fara-acord.json"
   ],
   "actualizate": [
     "cronici/2026-12-11-stire-celtic-hogh-omonia-penalty-oneill-no-10.json",
