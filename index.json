@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-19-video-sassuolo-parma.json",
+    "cronici/2026-12-19-video-sevilla-racing.json",
+    "cronici/2026-12-19-video-botosani-fcsb.json",
+    "cronici/2026-12-19-video-petrolul-voluntari.json",
     "cronici/2026-12-19-poveste-jucator-paul-codrea.json",
     "cronici/2026-12-19-video-brentford-newcastle.json",
     "cronici/2026-12-19-video-versailles-nantes.json",
@@ -195,11 +199,7 @@
     "cronici/2026-12-12-stire-bergomi-inter-chivu-fara-marcator-pur.json",
     "cronici/2026-12-12-stire-vochin-editorial-chiribici-licenta-a.json",
     "cronici/2026-12-12-stire-stanciu-idol-olic-tricou-radoi.json",
-    "cronici/2026-12-12-stire-udinese-frosinone-2-3-monterisi-fara-birligea.json",
-    "cronici/2026-12-12-stire-marian-iancu-cfr-gata-povestea-craiova-campioana.json",
-    "cronici/2026-12-12-stire-mm-stoica-boutoutaou-greu-de-vandut-accidentare.json",
-    "cronici/2026-12-11-stire-ilie-dumitrescu-reghecampf-auda-asta-e-nivelul.json",
-    "cronici/2026-12-12-stire-petrolul-tudor-sousa-mesaj-antrenament.json"
+    "cronici/2026-12-12-stire-udinese-frosinone-2-3-monterisi-fara-birligea.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
