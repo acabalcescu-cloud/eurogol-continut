@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-19-poveste-jucator-mirel-radoi.json",
     "cronici/2026-12-19-poveste-jucator-stefan-radu.json",
     "cronici/2026-12-19-poveste-jucator-cosmin-moti.json",
     "cronici/2026-12-19-video-frosinone-lazio.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-slot-luis-diaz-greseala-liverpool-campion.json",
     "cronici/2026-12-12-stire-fcsb-sepsi-cifre-lpf-goluri-de-la-distanta.json",
     "cronici/2026-12-12-stire-sumudica-parcare-jandarmi-scandari-rasiste-u-cluj.json",
-    "cronici/2026-12-12-stire-mendonca-yuri-alberto-usa-din-spate-corinthians.json",
-    "cronici/2026-12-12-stire-joaquin-papa-flamengo-oficial-fara-cv-curaj.json"
+    "cronici/2026-12-12-stire-mendonca-yuri-alberto-usa-din-spate-corinthians.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
