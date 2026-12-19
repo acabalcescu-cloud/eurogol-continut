@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-19-poveste-jucator-sorin-ghionea.json",
     "cronici/2026-12-19-poveste-jucator-cristian-sapunaru.json",
     "cronici/2026-12-18-poveste-jucator-gabriel-tamas.json",
     "cronici/2026-12-18-video-cfr-cluj-corvinul.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-fica-cfr-tas-puncte-inapoi-play-out.json",
     "cronici/2026-12-12-stire-lampard-coventry-plangere-premier-league-old-trafford.json",
     "cronici/2026-12-12-stire-repubblica-chivu-simeone-inter-vara-2027.json",
-    "cronici/2026-12-12-stire-mm-stoica-becali-singurul-hegemonia-craiovei.json",
-    "cronici/2026-12-12-stire-puscas-note-u-cluj-cfr-nicio-sansa-europa.json"
+    "cronici/2026-12-12-stire-mm-stoica-becali-singurul-hegemonia-craiovei.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
