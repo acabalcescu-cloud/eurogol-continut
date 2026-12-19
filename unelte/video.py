@@ -53,7 +53,7 @@ OFICIALE_URL = {
     # Canalele oficiale ale cluburilor
     '@arsenal', '@realmadrid', '@liverpoolfc', '@acmilan', '@inter', '@juventus', '@fcbarcelona',
     '@atleticodemadrid', '@avfcofficial', '@leedsunited', '@sunderlandafc', '@brentfordfc', '@sevillafc',
-    '@deportivoalaves1921',
+    '@deportivoalaves1921', '@ogcnice', '@fcnantes', '@beinsportsusa',
 }
 
 
