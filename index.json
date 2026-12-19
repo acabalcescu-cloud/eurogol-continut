@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-19-video-frosinone-lazio.json",
+    "cronici/2026-12-19-video-bayern-werder-bremen.json",
+    "cronici/2026-12-19-video-lecce-inter.json",
+    "cronici/2026-12-19-video-farul-fc-arges.json",
     "cronici/2026-12-19-poveste-jucator-dorin-goian.json",
     "cronici/2026-12-19-poveste-jucator-sorin-ghionea.json",
     "cronici/2026-12-19-poveste-jucator-cristian-sapunaru.json",
@@ -195,11 +199,7 @@
     "cronici/2026-12-12-stire-mendonca-yuri-alberto-usa-din-spate-corinthians.json",
     "cronici/2026-12-12-stire-joaquin-papa-flamengo-oficial-fara-cv-curaj.json",
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
-    "cronici/2026-12-12-stire-spinazzola-allegri-stima-napoli-milan.json",
-    "cronici/2026-12-12-stire-sumudica-ironii-tortita-jacuzzi-boc-cluj-arena.json",
-    "cronici/2026-12-12-stire-fica-cfr-tas-puncte-inapoi-play-out.json",
-    "cronici/2026-12-12-stire-lampard-coventry-plangere-premier-league-old-trafford.json",
-    "cronici/2026-12-12-stire-repubblica-chivu-simeone-inter-vara-2027.json"
+    "cronici/2026-12-12-stire-spinazzola-allegri-stima-napoli-milan.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
