@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-19-poveste-jucator-paul-codrea.json",
     "cronici/2026-12-19-video-brentford-newcastle.json",
     "cronici/2026-12-19-video-versailles-nantes.json",
     "cronici/2026-12-19-video-nice-toulouse.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-marian-iancu-cfr-gata-povestea-craiova-campioana.json",
     "cronici/2026-12-12-stire-mm-stoica-boutoutaou-greu-de-vandut-accidentare.json",
     "cronici/2026-12-11-stire-ilie-dumitrescu-reghecampf-auda-asta-e-nivelul.json",
-    "cronici/2026-12-12-stire-petrolul-tudor-sousa-mesaj-antrenament.json",
-    "cronici/2026-12-12-stire-fcsb-oferta-zalazar-boca-imprumut.json"
+    "cronici/2026-12-12-stire-petrolul-tudor-sousa-mesaj-antrenament.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
