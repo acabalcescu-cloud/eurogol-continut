@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-20-poveste-jucator-adrian-cristea.json",
     "cronici/2026-12-20-poveste-jucator-banel-nicolita.json",
     "cronici/2026-12-19-poveste-jucator-razvan-cocis.json",
     "cronici/2026-12-19-video-sassuolo-parma.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-hossu-longin-hagi-mustata-1998.json",
     "cronici/2026-12-12-stire-calhanoglu-inter-prelungire-2029.json",
     "cronici/2026-12-12-stire-liverpool-iraola-lot-ianuarie-fundasi-bbc.json",
-    "cronici/2026-12-12-stire-bergomi-inter-chivu-fara-marcator-pur.json",
-    "cronici/2026-12-12-stire-vochin-editorial-chiribici-licenta-a.json"
+    "cronici/2026-12-12-stire-bergomi-inter-chivu-fara-marcator-pur.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
