@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-20-video-milan-como.json",
+    "cronici/2026-12-20-video-roma-juventus.json",
+    "cronici/2026-12-20-video-barcelona-real-sociedad.json",
+    "cronici/2026-12-20-video-leipzig-dortmund.json",
+    "cronici/2026-12-20-video-liverpool-tottenham.json",
     "cronici/2026-12-20-poveste-jucator-nicolae-dica.json",
     "cronici/2026-12-20-poveste-jucator-adrian-cristea.json",
     "cronici/2026-12-20-poveste-jucator-banel-nicolita.json",
@@ -194,12 +199,7 @@
     "cronici/2026-12-12-stire-reghecampf-neaga-plecari-boutoutaou-batubinsika-labonne-arad.json",
     "cronici/2026-12-12-stire-cebotaru-derby-urile-nu-se-joaca-se-castiga-lefter.json",
     "cronici/2026-12-12-stire-bbc-lamine-yamal-risc-epuizare-minute-flick.json",
-    "cronici/2026-12-12-stire-maresca-chelsea-nu-pot-vorbi-despre-plecare.json",
-    "cronici/2026-12-12-stire-barcelona-mayans-fundas-17-ani-flick.json",
-    "cronici/2026-12-12-stire-lloris-retragere-145-selectii-lafc.json",
-    "cronici/2026-12-12-stire-hossu-longin-hagi-mustata-1998.json",
-    "cronici/2026-12-12-stire-calhanoglu-inter-prelungire-2029.json",
-    "cronici/2026-12-12-stire-liverpool-iraola-lot-ianuarie-fundasi-bbc.json"
+    "cronici/2026-12-12-stire-maresca-chelsea-nu-pot-vorbi-despre-plecare.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
