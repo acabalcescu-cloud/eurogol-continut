@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-20-poveste-jucator-costel-pantilimon.json",
     "cronici/2026-12-20-video-bournemouth-coventry.json",
     "cronici/2026-12-20-video-fiorentina-bologna.json",
     "cronici/2026-12-20-poveste-jucator-daniel-niculae.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-ilie-dumitrescu-cfr-biliboc-sfait-vanzari.json",
     "cronici/2026-12-12-stire-giovanni-becali-basceanu-farul-imprumut.json",
     "cronici/2026-12-12-stire-puscas-aproape-revenire-dinamo-antalya.json",
-    "cronici/2026-12-12-stire-brian-cristian-usr-insolventa-model-de-business.json",
-    "cronici/2026-12-12-stire-joaquin-papa-flamengo-stil-de-joc-pezzolano.json"
+    "cronici/2026-12-12-stire-brian-cristian-usr-insolventa-model-de-business.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
