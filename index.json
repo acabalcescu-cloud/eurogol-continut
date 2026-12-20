@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-20-poveste-jucator-marius-niculae.json",
     "cronici/2026-12-20-video-leeds-fulham.json",
     "cronici/2026-12-20-video-manchester-city-hull.json",
     "cronici/2026-12-20-video-leverkusen-frankfurt.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-joaquin-papa-flamengo-stil-de-joc-pezzolano.json",
     "cronici/2026-12-12-stire-giovanni-becali-cfr-dezmembrata-biliboc-u-cluj.json",
     "cronici/2026-12-12-stire-bisseck-accident-lamborghini-milano-inter-torino.json",
-    "cronici/2026-12-12-stire-craioveanu-reghecampf-craiova-rautate-respect.json",
-    "cronici/2026-12-12-stire-niczuly-sepsi-un-an-si-jumatate-fara-meci.json"
+    "cronici/2026-12-12-stire-craioveanu-reghecampf-craiova-rautate-respect.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
