@@ -1,5 +1,9 @@
 {
   "cronici": [
+    "cronici/2026-12-20-video-freiburg-stuttgart.json",
+    "cronici/2026-12-20-video-arsenal-manchester-united.json",
+    "cronici/2026-12-20-video-celta-atletico-madrid.json",
+    "cronici/2026-12-20-video-uta-u-cluj.json",
     "cronici/2026-12-20-poveste-jucator-costel-pantilimon.json",
     "cronici/2026-12-20-video-bournemouth-coventry.json",
     "cronici/2026-12-20-video-fiorentina-bologna.json",
@@ -195,11 +199,7 @@
     "cronici/2026-12-12-stire-pancu-depunctari-datorii-regula-u18-hagi.json",
     "cronici/2026-12-12-stire-kopic-nuno-campos-incredere-stadion-dinamo.json",
     "cronici/2026-12-12-stire-csikszereda-szalay-magyar-szabo-plecari-salarii.json",
-    "cronici/2026-12-12-stire-marica-am-fost-naiv-onoare.json",
-    "cronici/2026-12-12-stire-ilie-dumitrescu-cfr-biliboc-sfait-vanzari.json",
-    "cronici/2026-12-12-stire-giovanni-becali-basceanu-farul-imprumut.json",
-    "cronici/2026-12-12-stire-puscas-aproape-revenire-dinamo-antalya.json",
-    "cronici/2026-12-12-stire-brian-cristian-usr-insolventa-model-de-business.json"
+    "cronici/2026-12-12-stire-marica-am-fost-naiv-onoare.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
