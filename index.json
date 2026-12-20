@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-20-poveste-jucator-ciprian-marica.json",
     "cronici/2026-12-20-video-milan-como.json",
     "cronici/2026-12-20-video-roma-juventus.json",
     "cronici/2026-12-20-video-barcelona-real-sociedad.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-fcsb-boman-halmstad-negocieri-fundas-dreapta.json",
     "cronici/2026-12-12-stire-reghecampf-neaga-plecari-boutoutaou-batubinsika-labonne-arad.json",
     "cronici/2026-12-12-stire-cebotaru-derby-urile-nu-se-joaca-se-castiga-lefter.json",
-    "cronici/2026-12-12-stire-bbc-lamine-yamal-risc-epuizare-minute-flick.json",
-    "cronici/2026-12-12-stire-maresca-chelsea-nu-pot-vorbi-despre-plecare.json"
+    "cronici/2026-12-12-stire-bbc-lamine-yamal-risc-epuizare-minute-flick.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
