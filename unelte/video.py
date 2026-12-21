@@ -19,6 +19,7 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
+# Canalele LaLiga sunt excluse (21.12.2026): LaLiga blochează afișarea clipurilor pe eurogol.ro.
 # Canale oficiale (numele exact întors de oEmbed „author_name”, comparat fără diacritice și majuscule).
 OFICIALE = {
     # România
@@ -30,7 +31,7 @@ OFICIALE = {
     'antena sport', 'pro tv', 'protv',
     # Competiții și ligi
     'uefa', 'uefa champions league', 'uefa europa league', 'uefa conference league', 'fifa',
-    'premier league', 'laliga', 'laliga easports', 'la liga', 'serie a', 'lega serie a', 'bundesliga', 'ligue 1',
+    'premier league', 'serie a', 'lega serie a', 'bundesliga', 'ligue 1',
     'ligue 1 mcdonalds', 'ligue 1 uber eats', 'conmebol', 'conmebol libertadores', 'conmebol sudamericana',
     # Federații naționale (Europa)
     'federation francaise de football', 'england', 'figc azzurri e azzurre', 'royal belgian football association',
@@ -40,7 +41,7 @@ OFICIALE = {
     # Televiziuni cu drepturi
     'dazn', 'dazn football', 'dazn italia', 'dazn espana', 'sky sports', 'sky sport', 'bt sport', 'tnt sports', 'cbs sports golazo',
     'espn', 'espn fc', 'nbc sports', 'beinsports', 'bein sports', 'canal+ sport', 'movistar plus+', 'sport tv',
-    'eleven sports', 'ge tv', 'globo esporte', 'corinthians tv', 'laliga ea sports', 'bein sports turkiye', 'tnt sports brasil', 'santostv', 'flamengo tv', 'tv cruzeiro | cruzeiro esporte clube', 'tyc sports', 'espn brasil', 'cazetv',
+    'eleven sports', 'ge tv', 'globo esporte', 'corinthians tv', 'bein sports turkiye', 'tnt sports brasil', 'santostv', 'flamengo tv', 'tv cruzeiro | cruzeiro esporte clube', 'tyc sports', 'espn brasil', 'cazetv',
 }
 
 
