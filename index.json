@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-21-poveste-jucator-ovidiu-hoban.json",
     "cronici/2026-12-21-video-rayo-vallecano-malaga.json",
     "cronici/2026-12-21-video-venezia-monza.json",
     "cronici/2026-12-21-video-mainz-koln.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-sabau-farul-nu-am-avut-atacanti-tot-campionatul.json",
     "cronici/2026-12-12-stire-csikszereda-farul-2-1-dedicatie-pirvulescu.json",
     "cronici/2026-12-12-stire-mm-stoica-plecari-fcsb-mai-bine-ca-pleaca.json",
-    "cronici/2026-12-12-stire-sumudica-patru-jucatori-au-plans-vestiar-cfr.json",
-    "cronici/2026-12-12-stire-manchester-city-impozite-emailuri-tax-policy.json"
+    "cronici/2026-12-12-stire-sumudica-patru-jucatori-au-plans-vestiar-cfr.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
