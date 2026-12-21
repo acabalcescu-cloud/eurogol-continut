@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-21-poveste-jucator-vlad-chiriches.json",
     "cronici/2026-12-21-poveste-jucator-alexandru-matel.json",
     "cronici/2026-12-21-poveste-jucator-silviu-lung-jr.json",
     "cronici/2026-12-20-poveste-jucator-ciprian-tatarusanu.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-goian-mm-stoica-telefon-gust-amar.json",
     "cronici/2026-12-12-stire-cartu-coelho-prelungire-contract-optimi.json",
     "cronici/2026-12-12-stire-mancini-roma-lesiune-glezna-derby-lazio.json",
-    "cronici/2026-12-12-stire-gustavo-gomez-palmeiras-capitan-mamelodi.json",
-    "cronici/2026-12-12-stire-pancu-depunctari-datorii-regula-u18-hagi.json"
+    "cronici/2026-12-12-stire-gustavo-gomez-palmeiras-capitan-mamelodi.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
