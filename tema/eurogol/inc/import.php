@@ -10,6 +10,8 @@
  * Articolul JSON: { id, titlu, rezumat, continut (HTML), categorie, etichete[], imagine | imagine_url,
  *                   data_publicare ("AAAA-LL-ZZ hh:mm", ora României), status ("draft" = ciornă),
  *                   autor: { login, nume }, actualizat, tip: "video" + video_url }
+ * Retragere (prin „actualizate”, cu „actualizat” nou): "status": "sters" → coș, "status": "draft" → ciornă;
+ * "video": "" → scoate rezumatul video de pe articol.
  * Legăturile interne <a href="ps:<id>"> (sau "eg:<id>") devin linkuri spre articolul nostru, după ce acesta e publicat.
  *
  * Manual: Instrumente → Import Eurogol, sau POST /wp-json/eg/v1/import (administratori).
@@ -184,6 +186,27 @@ function eg_import_ruleaza( $limita = 15 ) {
 		}
 		if ( get_post_meta( $post_id, '_eg_actualizat', true ) === $art['actualizat'] ) {
 			continue;
+		}
+		// Retragere din depozit: „status”: „sters” → coș, „status”: „draft” → ciornă.
+		$stare_noua = (string) ( $art['status'] ?? '' );
+		if ( 'sters' === $stare_noua || 'draft' === $stare_noua ) {
+			$titlu = get_the_title( $post_id );
+			update_post_meta( $post_id, '_eg_actualizat', $art['actualizat'] );
+			if ( 'sters' === $stare_noua ) {
+				wp_trash_post( $post_id );
+				eg_import_jurnal( 'Mutat la coș: ' . $titlu );
+			} else {
+				wp_update_post( array( 'ID' => $post_id, 'post_status' => 'draft' ) );
+				eg_import_jurnal( 'Trecut pe ciornă: ' . $titlu );
+			}
+			$rez['actualizate']++;
+			continue;
+		}
+		// Rezumat video scos: „video”: "" (sau null) → se șterge clipul de pe articol.
+		if ( array_key_exists( 'video', $art ) && empty( $art['video'] ) ) {
+			delete_post_meta( $post_id, '_eg_video_rezumat' );
+			delete_post_meta( $post_id, '_eg_video_sursa' );
+			wp_remove_object_terms( $post_id, 'video', 'post_tag' );
 		}
 		wp_update_post(
 			wp_slash(
