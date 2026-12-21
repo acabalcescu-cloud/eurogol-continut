@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-21-poveste-jucator-dragos-grigore.json",
     "cronici/2026-12-21-poveste-jucator-steliano-filip.json",
     "cronici/2026-12-21-video-union-berlin-hoffenheim.json",
     "cronici/2026-12-21-video-schalke-gladbach.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-gasperini-derby-lazio-nu-e-decisiv-gattuso.json",
     "cronici/2026-12-12-stire-chipciu-mesaj-nistor-oamenii-sa-creada.json",
     "cronici/2026-12-12-stire-nuno-campos-voluntari-fara-revansa-absente.json",
-    "cronici/2026-12-12-stire-sumudica-oferta-braun-sfait-hematom-biliboc.json",
-    "cronici/2026-12-12-stire-alibec-asteapta-telefonul-farul-plecare.json"
+    "cronici/2026-12-12-stire-sumudica-oferta-braun-sfait-hematom-biliboc.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
