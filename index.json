@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-21-poveste-jucator-valerica-gaman.json",
     "cronici/2026-12-21-video-genoa-udinese.json",
     "cronici/2026-12-21-video-sunderland-crystal-palace.json",
     "cronici/2026-12-21-video-deportivo-real-madrid.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-nistor-comisioane-convocari-nationala.json",
     "cronici/2026-12-12-stire-mm-stoica-padurariu-craiova-fenomenal-mora.json",
     "cronici/2026-12-12-stire-sumudica-ramane-cfr-doar-cu-lotul-intreg.json",
-    "cronici/2026-12-12-stire-corriere-chivu-banchi-aparare-inter.json",
-    "cronici/2026-12-12-stire-kroos-vinicius-banca-mourinho-echilibru.json"
+    "cronici/2026-12-12-stire-corriere-chivu-banchi-aparare-inter.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
