@@ -1,5 +1,10 @@
 {
   "cronici": [
+    "cronici/2026-12-21-video-genoa-udinese.json",
+    "cronici/2026-12-21-video-sunderland-crystal-palace.json",
+    "cronici/2026-12-21-video-deportivo-real-madrid.json",
+    "cronici/2026-12-21-video-atalanta-napoli.json",
+    "cronici/2026-12-21-video-dinamo-rapid.json",
     "cronici/2026-12-21-poveste-jucator-vlad-chiriches.json",
     "cronici/2026-12-21-poveste-jucator-alexandru-matel.json",
     "cronici/2026-12-21-poveste-jucator-silviu-lung-jr.json",
@@ -194,12 +199,7 @@
     "cronici/2026-12-12-stire-mm-stoica-padurariu-craiova-fenomenal-mora.json",
     "cronici/2026-12-12-stire-sumudica-ramane-cfr-doar-cu-lotul-intreg.json",
     "cronici/2026-12-12-stire-corriere-chivu-banchi-aparare-inter.json",
-    "cronici/2026-12-12-stire-kroos-vinicius-banca-mourinho-echilibru.json",
-    "cronici/2026-12-12-stire-eberl-musiala-rettig-daca-taceai.json",
-    "cronici/2026-12-12-stire-goian-mm-stoica-telefon-gust-amar.json",
-    "cronici/2026-12-12-stire-cartu-coelho-prelungire-contract-optimi.json",
-    "cronici/2026-12-12-stire-mancini-roma-lesiune-glezna-derby-lazio.json",
-    "cronici/2026-12-12-stire-gustavo-gomez-palmeiras-capitan-mamelodi.json"
+    "cronici/2026-12-12-stire-kroos-vinicius-banca-mourinho-echilibru.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
