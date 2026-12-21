@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-21-poveste-jucator-silviu-lung-jr.json",
     "cronici/2026-12-20-poveste-jucator-ciprian-tatarusanu.json",
     "cronici/2026-12-20-video-freiburg-stuttgart.json",
     "cronici/2026-12-20-video-arsenal-manchester-united.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-mancini-roma-lesiune-glezna-derby-lazio.json",
     "cronici/2026-12-12-stire-gustavo-gomez-palmeiras-capitan-mamelodi.json",
     "cronici/2026-12-12-stire-pancu-depunctari-datorii-regula-u18-hagi.json",
-    "cronici/2026-12-12-stire-kopic-nuno-campos-incredere-stadion-dinamo.json",
-    "cronici/2026-12-12-stire-csikszereda-szalay-magyar-szabo-plecari-salarii.json"
+    "cronici/2026-12-12-stire-kopic-nuno-campos-incredere-stadion-dinamo.json"
   ],
   "actualizate": [
     "cronici/2026-12-12-stire-borza-corum-amedspor-0-4-jurnalisti-burak-yilmaz.json",
