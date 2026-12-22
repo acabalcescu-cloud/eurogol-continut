@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-22-video-rayo-vallecano-malaga.json",
     "cronici/2026-12-22-poveste-jucator-lucian-sanmartean.json",
     "cronici/2026-12-22-video-athletic-betis.json",
     "cronici/2026-12-22-video-chelsea-aston-villa.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-pancu-rapid-singura-echipa-care-a-dominat-craiova.json",
     "cronici/2026-12-12-stire-corvinul-botosani-2-1-yeboah-sase-victorii.json",
     "cronici/2026-12-12-stire-nicolescu-bani-publici-concurenta-neloiala-ministere.json",
-    "cronici/2026-12-12-stire-vochin-gica-popescu-farul-banderola-management.json",
-    "cronici/2026-12-12-stire-levante-alaves-3-3-ratkov-toni-martinez-triplete.json"
+    "cronici/2026-12-12-stire-vochin-gica-popescu-farul-banderola-management.json"
   ],
   "actualizate": [
     "cronici/2026-11-22-video-barcelona-villarreal.json",
