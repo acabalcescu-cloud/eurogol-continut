@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-22-poveste-jucator-gabriel-torje.json",
     "cronici/2026-12-22-poveste-jucator-nicolae-stanciu.json",
     "cronici/2026-12-22-poveste-jucator-mihai-pintilii.json",
     "cronici/2026-12-21-poveste-jucator-alexandru-chipciu.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-simeone-de-ce-sa-fiu-rau-julian-alvarez-valencia.json",
     "cronici/2026-12-12-stire-valentin-suciu-csikszereda-descatusare-stabilitate.json",
     "cronici/2026-12-12-stire-inter-bisseck-exclus-lot-torino-comunicat.json",
-    "cronici/2026-12-12-stire-ianis-hagi-integralist-alanyaspor-samsunspor-1-2.json",
-    "cronici/2026-12-12-stire-sabau-farul-nu-am-avut-atacanti-tot-campionatul.json"
+    "cronici/2026-12-12-stire-ianis-hagi-integralist-alanyaspor-samsunspor-1-2.json"
   ],
   "actualizate": [
     "cronici/2026-11-22-video-barcelona-villarreal.json",
