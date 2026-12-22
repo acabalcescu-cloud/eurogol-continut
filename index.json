@@ -1,5 +1,8 @@
 {
   "cronici": [
+    "cronici/2026-12-22-video-athletic-betis.json",
+    "cronici/2026-12-22-video-chelsea-aston-villa.json",
+    "cronici/2026-12-22-video-craiova-otelul.json",
     "cronici/2026-12-22-poveste-jucator-gabriel-torje.json",
     "cronici/2026-12-22-poveste-jucator-nicolae-stanciu.json",
     "cronici/2026-12-22-poveste-jucator-mihai-pintilii.json",
@@ -196,10 +199,7 @@
     "cronici/2026-12-12-stire-nicolescu-bani-publici-concurenta-neloiala-ministere.json",
     "cronici/2026-12-12-stire-vochin-gica-popescu-farul-banderola-management.json",
     "cronici/2026-12-12-stire-levante-alaves-3-3-ratkov-toni-martinez-triplete.json",
-    "cronici/2026-12-12-stire-simeone-de-ce-sa-fiu-rau-julian-alvarez-valencia.json",
-    "cronici/2026-12-12-stire-valentin-suciu-csikszereda-descatusare-stabilitate.json",
-    "cronici/2026-12-12-stire-inter-bisseck-exclus-lot-torino-comunicat.json",
-    "cronici/2026-12-12-stire-ianis-hagi-integralist-alanyaspor-samsunspor-1-2.json"
+    "cronici/2026-12-12-stire-simeone-de-ce-sa-fiu-rau-julian-alvarez-valencia.json"
   ],
   "actualizate": [
     "cronici/2026-11-22-video-barcelona-villarreal.json",
