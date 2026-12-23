@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-23-poveste-jucator-stefan-tarnovanu.json",
     "cronici/2026-12-23-poveste-jucator-horatiu-moldovan.json",
     "cronici/2026-12-23-video-inter-lazio.json",
     "cronici/2026-12-23-poveste-jucator-florin-nita.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-becali-dragus-caterinca-fcsb-sepsi.json",
     "cronici/2026-12-12-stire-radunovic-fcsb-o-saptamana-prelungire.json",
     "cronici/2026-12-12-stire-manchester-city-chelsea-3-3-colwill-var.json",
-    "cronici/2026-12-12-stire-malaga-barcelona-0-6-record-52-meciuri-fara-egal.json",
-    "cronici/2026-12-12-stire-dioszegi-pauza-fcsb-sepsi-liga-a-treia.json"
+    "cronici/2026-12-12-stire-malaga-barcelona-0-6-record-52-meciuri-fara-egal.json"
   ],
   "actualizate": [
     "cronici/2026-11-22-video-barcelona-villarreal.json",
