@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-23-poveste-jucator-florin-andone.json",
     "cronici/2026-12-22-poveste-jucator-claudiu-keseru.json",
     "cronici/2026-12-22-video-al-jazira-al-gharafa.json",
     "cronici/2026-12-22-poveste-jucator-denis-alibec.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-tavi-popescu-eliminat-levadiakos-asteras.json",
     "cronici/2026-12-12-stire-lecce-sassuolo-0-1-thorstvedt-daversa.json",
     "cronici/2026-12-12-stire-fulham-brentford-0-2-brentford-urca-pe-4.json",
-    "cronici/2026-12-12-stire-liverpool-leeds-0-0-iraola-huiduieli-anfield.json",
-    "cronici/2026-12-12-stire-mm-stoica-radunovic-pierdere-stoian-dica.json"
+    "cronici/2026-12-12-stire-liverpool-leeds-0-0-iraola-huiduieli-anfield.json"
   ],
   "actualizate": [
     "cronici/2026-11-22-video-barcelona-villarreal.json",
