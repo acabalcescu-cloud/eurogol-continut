@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-23-poveste-jucator-radu-dragusin.json",
     "cronici/2026-12-23-poveste-jucator-andrei-ratiu.json",
     "cronici/2026-12-23-poveste-jucator-stefan-tarnovanu.json",
     "cronici/2026-12-23-poveste-jucator-horatiu-moldovan.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-becali-tanase-revine-fcsb-impresari-30000.json",
     "cronici/2026-12-12-stire-burca-sepsi-fcsb-lipsa-de-curaj-teren.json",
     "cronici/2026-12-12-stire-becali-dragus-caterinca-fcsb-sepsi.json",
-    "cronici/2026-12-12-stire-radunovic-fcsb-o-saptamana-prelungire.json",
-    "cronici/2026-12-12-stire-manchester-city-chelsea-3-3-colwill-var.json"
+    "cronici/2026-12-12-stire-radunovic-fcsb-o-saptamana-prelungire.json"
   ],
   "actualizate": [
     "cronici/2026-12-23-poveste-jucator-andrei-ratiu.json",
