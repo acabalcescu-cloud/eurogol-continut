@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-24-poveste-jucator-marius-marin.json",
     "cronici/2026-12-24-poveste-jucator-bogdan-racovitan.json",
     "cronici/2026-12-24-poveste-jucator-vasile-mogos.json",
     "cronici/2026-12-24-poveste-jucator-andrei-burca.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-13-stire-burnham-manchester-city-54-intalniri-dosar.json",
     "cronici/2026-12-13-stire-iasi-stadion-nationala-provincie-fara-bani.json",
     "cronici/2026-12-13-stire-xabi-alonso-am-vazut-impingerea-guehi-emegha.json",
-    "cronici/2026-12-12-stire-becali-mana-de-fier-transferuri-braun.json",
-    "cronici/2026-12-12-stire-iordanescu-qpr-watford-3-2-cadouri.json"
+    "cronici/2026-12-12-stire-becali-mana-de-fier-transferuri-braun.json"
   ],
   "actualizate": [
     "cronici/2026-12-23-poveste-jucator-andrei-ratiu.json",
