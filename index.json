@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-24-poveste-jucator-andrei-burca.json",
     "cronici/2026-12-24-poveste-jucator-nicusor-bancu.json",
     "cronici/2026-12-24-poveste-jucator-ionut-nedelcearu.json",
     "cronici/2026-12-23-poveste-jucator-adrian-rus.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-12-stire-becali-mana-de-fier-transferuri-braun.json",
     "cronici/2026-12-12-stire-iordanescu-qpr-watford-3-2-cadouri.json",
     "cronici/2026-12-12-stire-cretu-fcsb-contract-pana-la-vara-tiktok.json",
-    "cronici/2026-12-12-stire-ilie-dumitrescu-florin-maxim-top-trei-corvinul.json",
-    "cronici/2026-12-12-stire-becali-tanase-revine-fcsb-impresari-30000.json"
+    "cronici/2026-12-12-stire-ilie-dumitrescu-florin-maxim-top-trei-corvinul.json"
   ],
   "actualizate": [
     "cronici/2026-12-23-poveste-jucator-andrei-ratiu.json",
