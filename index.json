@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-24-poveste-jucator-ianis-hagi.json",
     "cronici/2026-12-24-poveste-jucator-alexandru-cicaldau.json",
     "cronici/2026-12-24-poveste-jucator-marius-marin.json",
     "cronici/2026-12-24-poveste-jucator-bogdan-racovitan.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-13-stire-psv-oferta-noua-de-bruyne-napoli-dennis-man.json",
     "cronici/2026-12-13-stire-garita-oferte-turcia-china-nimic-din-romania.json",
     "cronici/2026-12-13-stire-burnham-manchester-city-54-intalniri-dosar.json",
-    "cronici/2026-12-13-stire-iasi-stadion-nationala-provincie-fara-bani.json",
-    "cronici/2026-12-13-stire-xabi-alonso-am-vazut-impingerea-guehi-emegha.json"
+    "cronici/2026-12-13-stire-iasi-stadion-nationala-provincie-fara-bani.json"
   ],
   "actualizate": [
     "cronici/2026-12-24-poveste-jucator-marius-marin.json",
