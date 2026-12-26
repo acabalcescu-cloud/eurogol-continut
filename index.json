@@ -1,5 +1,6 @@
 {
   "cronici": [
+    "cronici/2026-12-26-poveste-jucator-daniel-birligea.json",
     "cronici/2026-12-26-poveste-jucator-dennis-man.json",
     "cronici/2026-12-25-poveste-jucator-denis-dragus.json",
     "cronici/2026-12-25-poveste-jucator-florinel-coman.json",
@@ -198,8 +199,7 @@
     "cronici/2026-12-13-stire-becali-mm-stoica-spalat-pe-maini-boutoutaou.json",
     "cronici/2026-12-13-stire-becali-dobre-manevra-rapid-suporteri.json",
     "cronici/2026-12-13-stire-cartu-raspuns-criticii-craiova-sunt-rautati.json",
-    "cronici/2026-12-13-stire-river-campioana-clausura-penalty-beltran-ponzio.json",
-    "cronici/2026-12-13-stire-palmeiras-mamelodi-penalty-abel-ferreira-justo-invingator.json"
+    "cronici/2026-12-13-stire-river-campioana-clausura-penalty-beltran-ponzio.json"
   ],
   "actualizate": [
     "cronici/2026-12-24-poveste-jucator-marius-marin.json",
