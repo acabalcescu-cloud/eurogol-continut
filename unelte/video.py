@@ -19,6 +19,7 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
+# NBC Sports e exclus (27.12.2026): clipurile nu sunt disponibile în România.
 # Canalele LaLiga sunt excluse (21.12.2026): LaLiga blochează afișarea clipurilor pe eurogol.ro.
 # Canale oficiale (numele exact întors de oEmbed „author_name”, comparat fără diacritice și majuscule).
 OFICIALE = {
@@ -40,7 +41,7 @@ OFICIALE = {
     'brasileirao', 'liga profesional de futbol', 'liga portugal', 'eredivisie', 'super lig', 'trendyol super lig',
     # Televiziuni cu drepturi
     'dazn', 'dazn football', 'dazn italia', 'dazn espana', 'sky sports', 'sky sport', 'bt sport', 'tnt sports', 'cbs sports golazo',
-    'espn', 'espn fc', 'nbc sports', 'beinsports', 'bein sports', 'canal+ sport', 'movistar plus+', 'sport tv',
+    'espn', 'espn fc', 'beinsports', 'bein sports', 'canal+ sport', 'movistar plus+', 'sport tv',
     'eleven sports', 'ge tv', 'globo esporte', 'corinthians tv', 'bein sports turkiye', 'tnt sports brasil', 'santostv', 'flamengo tv', 'tv cruzeiro | cruzeiro esporte clube', 'tyc sports', 'espn brasil', 'cazetv',
 }
 
