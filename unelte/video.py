@@ -19,6 +19,7 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
+# ESPN, DAZN, ge tv/Globo excluse (28.12.2026, verificat pe telefon: blocate în România); scoase preventiv și Sky, BT, TNT Sports, Canal+, Movistar, Sport TV, Eleven, TyC, ESPN Brasil.
 # CBS Sports Golazo - Europe exclus (28.12.2026): clipuri blocate în România.
 # CBS Sports Golazo (SUA) și beIN SPORTS USA sunt excluse (28.12.2026): clipuri blocate în România.
 # NBC Sports e exclus (27.12.2026): clipurile nu sunt disponibile în România.
@@ -42,9 +43,8 @@ OFICIALE = {
     'sefutbol', 'fpf', 'portugal', 'hns', 'hrvatski nogometni savez', 'faw', 'cymru football', 'fa of ireland', 'laczy nas pilka', 'laczy nas pilka tv', 'fudbalski savez srbije',
     'brasileirao', 'liga profesional de futbol', 'liga portugal', 'eredivisie', 'super lig', 'trendyol super lig',
     # Televiziuni cu drepturi
-    'dazn', 'dazn football', 'dazn italia', 'dazn espana', 'sky sports', 'sky sport', 'bt sport', 'tnt sports',
-    'espn', 'espn fc', 'beinsports', 'bein sports', 'canal+ sport', 'movistar plus+', 'sport tv',
-    'eleven sports', 'ge tv', 'globo esporte', 'corinthians tv', 'bein sports turkiye', 'tnt sports brasil', 'santostv', 'flamengo tv', 'tv cruzeiro | cruzeiro esporte clube', 'tyc sports', 'espn brasil', 'cazetv',
+    'beinsports', 'bein sports',
+    'corinthians tv', 'bein sports turkiye', 'tnt sports brasil', 'santostv', 'flamengo tv', 'tv cruzeiro | cruzeiro esporte clube', 'cazetv',
 }
 
 
