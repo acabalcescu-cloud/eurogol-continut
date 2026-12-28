@@ -19,6 +19,7 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
+# CBS Sports Golazo (SUA) și beIN SPORTS USA sunt excluse (28.12.2026): clipuri blocate în România.
 # NBC Sports e exclus (27.12.2026): clipurile nu sunt disponibile în România.
 # Canalele LaLiga sunt excluse (21.12.2026): LaLiga blochează afișarea clipurilor pe eurogol.ro.
 # Canale oficiale (numele exact întors de oEmbed „author_name”, comparat fără diacritice și majuscule).
@@ -40,7 +41,7 @@ OFICIALE = {
     'sefutbol', 'fpf', 'portugal', 'hns', 'hrvatski nogometni savez', 'faw', 'cymru football', 'fa of ireland', 'laczy nas pilka', 'laczy nas pilka tv', 'fudbalski savez srbije',
     'brasileirao', 'liga profesional de futbol', 'liga portugal', 'eredivisie', 'super lig', 'trendyol super lig',
     # Televiziuni cu drepturi
-    'dazn', 'dazn football', 'dazn italia', 'dazn espana', 'sky sports', 'sky sport', 'bt sport', 'tnt sports', 'cbs sports golazo',
+    'dazn', 'dazn football', 'dazn italia', 'dazn espana', 'sky sports', 'sky sport', 'bt sport', 'tnt sports',
     'espn', 'espn fc', 'beinsports', 'bein sports', 'canal+ sport', 'movistar plus+', 'sport tv',
     'eleven sports', 'ge tv', 'globo esporte', 'corinthians tv', 'bein sports turkiye', 'tnt sports brasil', 'santostv', 'flamengo tv', 'tv cruzeiro | cruzeiro esporte clube', 'tyc sports', 'espn brasil', 'cazetv',
 }
@@ -55,7 +56,7 @@ OFICIALE_URL = {
     # Canalele oficiale ale cluburilor
     '@arsenal', '@realmadrid', '@liverpoolfc', '@acmilan', '@inter', '@juventus', '@fcbarcelona',
     '@atleticodemadrid', '@avfcofficial', '@leedsunited', '@sunderlandafc', '@brentfordfc', '@sevillafc',
-    '@deportivoalaves1921', '@ogcnice', '@fcnantes', '@beinsportsusa',
+    '@deportivoalaves1921', '@ogcnice', '@fcnantes',
 }
 
 
