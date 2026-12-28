@@ -19,6 +19,7 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
+# CBS Sports Golazo - Europe exclus (28.12.2026): clipuri blocate în România.
 # CBS Sports Golazo (SUA) și beIN SPORTS USA sunt excluse (28.12.2026): clipuri blocate în România.
 # NBC Sports e exclus (27.12.2026): clipurile nu sunt disponibile în România.
 # Canalele LaLiga sunt excluse (21.12.2026): LaLiga blochează afișarea clipurilor pe eurogol.ro.
@@ -52,7 +53,7 @@ OFICIALE_URL = {
     '@superligaromaniei',   # Superliga România – canalul oficial al ligii (rezumate „… | REZUMAT”)
     '@digisportoficial', '@primasporttv', '@orangesportromania',
     # Competiții, federații și televiziuni (verificate după adresă, 17.12.2026)
-    '@ligue1', '@theefl', '@rfefutbol', '@cbssportsgolazoeurope',
+    '@ligue1', '@theefl', '@rfefutbol',
     # Canalele oficiale ale cluburilor
     '@arsenal', '@realmadrid', '@liverpoolfc', '@acmilan', '@inter', '@juventus', '@fcbarcelona',
     '@atleticodemadrid', '@avfcofficial', '@leedsunited', '@sunderlandafc', '@brentfordfc', '@sevillafc',
