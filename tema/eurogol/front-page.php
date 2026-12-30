@@ -36,7 +36,7 @@ $vazute = wp_list_pluck( $sus->posts, 'ID' );
 	<?php endif; ?>
 <?php endif; ?>
 
-<?php eg_sectiune_video( 8 ); ?>
+<?php eg_sectiune_video( 4 ); ?>
 
 <div class="eg-doua-coloane">
 	<div class="eg-continut">
@@ -58,7 +58,7 @@ $vazute = wp_list_pluck( $sus->posts, 'ID' );
 		// La final, tot ce n-a apărut încă: cele mai noi articole, din toate categoriile.
 		$rest = new WP_Query(
 			array(
-				'posts_per_page'      => 12,
+				'posts_per_page'      => 8,
 				'post__not_in'        => $vazute,
 				'category__not_in'    => eg_povesti_cat() ? array( eg_povesti_cat() ) : array(),
 				'ignore_sticky_posts' => true,

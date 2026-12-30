@@ -31,6 +31,7 @@ Tema WordPress a site-ului eurogol.ro, scrisă de la zero, fără temă părinte
 - Legăturile `ps:<id>` / `eg:<id>` devin linkuri reale abia după ce articolul-țintă e publicat; până atunci rămâne doar textul.
 - Lista `actualizate` din `index.json` înlocuiește textul articolelor publicate, când câmpul `actualizat` se schimbă.
 - Retragere (2.12.0): un articol din `actualizate` cu `actualizat` nou și `"status": "sters"` e mutat la coș, iar cu `"status": "draft"` trece pe ciornă; `"video": ""` scoate rezumatul video (și eticheta Video).
+- Prima pagină (2.13.0): fiecare secțiune are 4 carduri cu titlul pe imagine (2 rânduri) și 4 orizontale; secțiunea Video are 4 carduri.
 
 Manual: Instrumente → Import Eurogol → „Importă acum”, sau `POST /wp-json/eg/v1/import` (administratori).
 

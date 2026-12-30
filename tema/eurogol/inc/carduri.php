@@ -113,10 +113,10 @@ function eg_butoane_categorii( $cats ) {
 	echo '</nav>';
 }
 
-/** Articolele unei secțiuni: primele 8 cu titlul peste imagine (2 pe rând), restul orizontale (imagine stânga, titlu dreapta). */
+/** Articolele unei secțiuni: primele 4 cu titlul peste imagine (2 pe rând), restul orizontale (imagine stânga, titlu dreapta). */
 function eg_grila_sectiune( $posts ) {
-	$sus = array_slice( $posts, 0, 8 );
-	$jos = array_slice( $posts, 8 );
+	$sus = array_slice( $posts, 0, 4 );
+	$jos = array_slice( $posts, 4 );
 	if ( $sus ) {
 		echo '<div class="eg-grila-coperte">';
 		foreach ( $sus as $p ) {
@@ -133,8 +133,8 @@ function eg_grila_sectiune( $posts ) {
 	}
 }
 
-/** O secțiune a primei pagini: titlu, 8 carduri cu titlul pe imagine, 4 orizontale, butoane. Nu apare dacă nu are articole. */
-function eg_sectiune( $slugs, $titlu, $exclude = array(), $numar = 12, $clasa = '' ) {
+/** O secțiune a primei pagini: titlu, 4 carduri cu titlul pe imagine, 4 orizontale, butoane. Nu apare dacă nu are articole. */
+function eg_sectiune( $slugs, $titlu, $exclude = array(), $numar = 8, $clasa = '' ) {
 	$cats = array();
 	foreach ( array_map( 'trim', explode( ',', $slugs ) ) as $s ) {
 		$c = get_category_by_slug( $s );
@@ -249,7 +249,7 @@ function eg_povesti_lista( $numar = 8, $clasa = 'eg-povesti-bloc' ) {
 
 
 /** Secțiunea „Video: goluri și rezumate” de pe prima pagină: articolele cu clip oficial (cele mai noi întâi). */
-function eg_sectiune_video( $numar = 8 ) {
+function eg_sectiune_video( $numar = 4 ) {
 	$q = new WP_Query(
 		array(
 			'posts_per_page'      => $numar,
